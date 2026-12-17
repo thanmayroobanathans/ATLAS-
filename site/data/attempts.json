@@ -1,5 +1,239 @@
 [
  {
+  "at": "2026-12-17T06:16:23.143441+00:00",
+  "url": "http://international.ase.ro/",
+  "host": "international.ase.ro",
+  "outcome": "ok",
+  "http": 200,
+  "detail": "",
+  "live": true
+ },
+ {
+  "at": "2026-12-17T06:16:12.178156+00:00",
+  "url": "https://resurseumane.ase.ro/legislatie-interna-asea/",
+  "host": "resurseumane.ase.ro",
+  "outcome": "ok",
+  "http": 200,
+  "detail": "",
+  "live": true
+ },
+ {
+  "at": "2026-12-17T06:16:09.146344+00:00",
+  "url": "https://www.uibk.ac.at/international/",
+  "host": "www.uibk.ac.at",
+  "outcome": "ok",
+  "http": 200,
+  "detail": "",
+  "live": true
+ },
+ {
+  "at": "2026-12-17T06:16:06.779489+00:00",
+  "url": "https://www.uibk.ac.at/de/international/",
+  "host": "www.uibk.ac.at",
+  "outcome": "ok",
+  "http": 200,
+  "detail": "",
+  "live": true
+ },
+ {
+  "at": "2026-12-17T06:16:02.022796+00:00",
+  "url": "https://www.bam.ac.ir/download_category/student-services/",
+  "host": "www.bam.ac.ir",
+  "outcome": "ok",
+  "http": 200,
+  "detail": "",
+  "live": true
+ },
+ {
+  "at": "2026-12-17T06:16:00.057303+00:00",
+  "url": "https://www.bam.ac.ir/presidency-and-offices/presidential-and-international-office/",
+  "host": "www.bam.ac.ir",
+  "outcome": "ok",
+  "http": 200,
+  "detail": "",
+  "live": true
+ },
+ {
+  "at": "2026-12-17T06:15:36.237546+00:00",
+  "url": "https://english.semnan.ac.ir/-Manager-of-International-Scientific-Collaborations-Office",
+  "host": "english.semnan.ac.ir",
+  "outcome": "ok",
+  "http": 200,
+  "detail": "",
+  "live": true
+ },
+ {
+  "at": "2026-12-17T06:15:34.119412+00:00",
+  "url": "https://english.semnan.ac.ir/Semnan-University-International-Students-Office",
+  "host": "english.semnan.ac.ir",
+  "outcome": "ok",
+  "http": 200,
+  "detail": "",
+  "live": true
+ },
+ {
+  "at": "2026-12-17T06:15:31.203822+00:00",
+  "url": "https://www.rrcat.gov.in/hrd/ProjectWork_Training_Opper.html",
+  "host": "www.rrcat.gov.in",
+  "outcome": "ok",
+  "http": 200,
+  "detail": "",
+  "live": true
+ },
+ {
+  "at": "2026-12-17T06:15:28.222332+00:00",
+  "url": "https://www.cict2026.iiitk.ac.in/",
+  "host": "www.cict2026.iiitk.ac.in",
+  "outcome": "ok",
+  "http": 200,
+  "detail": "",
+  "live": true
+ },
+ {
+  "at": "2026-12-17T06:15:26.102267+00:00",
+  "url": "https://iiitk.ac.in/Project-Recruitments/page",
+  "host": "iiitk.ac.in",
+  "outcome": "ok",
+  "http": 200,
+  "detail": "",
+  "live": true
+ },
+ {
+  "at": "2026-12-17T06:15:23.816508+00:00",
+  "url": "https://www.taibahu.edu.sa/e-service/e-recruitment-system",
+  "host": "www.taibahu.edu.sa",
+  "outcome": "ok",
+  "http": 200,
+  "detail": "",
+  "live": true
+ },
+ {
+  "at": "2026-12-17T06:15:21.835159+00:00",
+  "url": "https://www.taibahu.edu.sa/admission-and-study/admission/international-student-admissions",
+  "host": "www.taibahu.edu.sa",
+  "outcome": "ok",
+  "http": 200,
+  "detail": "",
+  "live": true
+ },
+ {
+  "at": "2026-12-17T06:15:03.173738+00:00",
+  "url": "https://www.upv.es/entidades/vpec/acreditaciones-internacionales/",
+  "host": "www.upv.es",
+  "outcome": "ok",
+  "http": 200,
+  "detail": "",
+  "live": true
+ },
+ {
+  "at": "2026-12-17T06:14:58.871676+00:00",
+  "url": "https://www.upv.es/admision/internacional/",
+  "host": "www.upv.es",
+  "outcome": "ok",
+  "http": 200,
+  "detail": "",
+  "live": true
+ },
+ {
+  "at": "2026-12-17T06:14:44.868268+00:00",
+  "url": "https://api.lever.co/v0/postings/palantir?mode=json",
+  "host": "api.lever.co",
+  "outcome": "ok",
+  "http": 200,
+  "detail": "312 postings on the board; 48 internship-titled kept",
+  "live": true
+ },
+ {
+  "at": "2026-12-17T06:14:41.514477+00:00",
+  "url": "https://boards-api.greenhouse.io/v1/boards/spacex/jobs?content=true",
+  "host": "boards-api.greenhouse.io",
+  "outcome": "ok",
+  "http": 200,
+  "detail": "3554 postings on the board; 21 internship-titled kept",
+  "live": true
+ },
+ {
+  "at": "2026-12-17T06:14:27.452677+00:00",
+  "url": "https://boards-api.greenhouse.io/v1/boards/anthropic/jobs?content=true",
+  "host": "boards-api.greenhouse.io",
+  "outcome": "ok",
+  "http": 200,
+  "detail": "719 postings on the board; 0 internship-titled kept",
+  "live": true
+ },
+ {
+  "at": "2026-12-17T06:14:22.143646+00:00",
+  "url": "https://ase.ro",
+  "host": "ase.ro",
+  "outcome": "ok",
+  "http": 200,
+  "detail": "",
+  "live": true
+ },
+ {
+  "at": "2026-12-17T06:14:19.443694+00:00",
+  "url": "https://www.hu-berlin.de/?set_language=en&cl=en",
+  "host": "www.hu-berlin.de",
+  "outcome": "network",
+  "http": null,
+  "detail": "network: robots.txt for www.hu-berlin.de could not be fetched (network: https://www.hu-berlin.de/robots.txt: The read operation timed out); nothing was retrieved",
+  "live": true
+ },
+ {
+  "at": "2026-12-17T06:13:14.052191+00:00",
+  "url": "https://www.xmu.edu.cn",
+  "host": "www.xmu.edu.cn",
+  "outcome": "ok",
+  "http": 200,
+  "detail": "",
+  "live": true
+ },
+ {
+  "at": "2026-12-17T06:13:10.366005+00:00",
+  "url": "https://bytedance.com",
+  "host": "bytedance.com",
+  "outcome": "ok",
+  "http": 200,
+  "detail": "",
+  "live": true
+ },
+ {
+  "at": "2026-12-17T06:13:04.789545+00:00",
+  "url": "https://www.jmu.edu.cn",
+  "host": "www.jmu.edu.cn",
+  "outcome": "robots",
+  "http": null,
+  "detail": "robots: cannot read robots.txt for www.jmu.edu.cn; skipping",
+  "live": true
+ },
+ {
+  "at": "2026-12-17T06:13:02.533210+00:00",
+  "url": "https://www.uibk.ac.at",
+  "host": "www.uibk.ac.at",
+  "outcome": "ok",
+  "http": 200,
+  "detail": "",
+  "live": true
+ },
+ {
+  "at": "2026-12-17T06:12:57.076343+00:00",
+  "url": "https://www.sjtu.edu.cn",
+  "host": "www.sjtu.edu.cn",
+  "outcome": "ok",
+  "http": 200,
+  "detail": "",
+  "live": true
+ },
+ {
+  "at": "2026-12-17T06:12:52.614131+00:00",
+  "url": "https://www.ox.ac.uk",
+  "host": "www.ox.ac.uk",
+  "outcome": "robots",
+  "http": null,
+  "detail": "robots: https://www.ox.ac.uk disallowed by robots.txt",
+  "live": true
+ },
+ {
   "at": "2026-12-17T06:05:11.303746+00:00",
   "url": "https://www.bam.ac.ir/download_category/student-services/",
   "host": "www.bam.ac.ir",

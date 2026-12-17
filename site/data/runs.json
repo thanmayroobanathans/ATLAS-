@@ -1,5 +1,136 @@
 [
  {
+  "started_at": "2026-12-17T06:12:49.974597+00:00",
+  "topic": "Quant Trade",
+  "where": "GitHub Actions",
+  "topic_expansion": {
+   "orgs_found": 8,
+   "sources_added": 4,
+   "no_website": 0,
+   "no_careers_link": 3,
+   "errors": [
+    "Quant Trade: University of Oxford: robots: https://www.ox.ac.uk disallowed by robots.txt",
+    "Quant Trade: Jimei University: robots: cannot read robots.txt for www.jmu.edu.cn; skipping",
+    "Quant Trade: Humboldt-Universität zu Berlin: network: robots.txt for www.hu-berlin.de could not be fetched (network: https://www.hu-berlin.de/robots.txt: The read operation timed out); nothing was retrieved"
+   ]
+  },
+  "found": 73,
+  "new": 2,
+  "updated": 71,
+  "errors": {},
+  "sources": {
+   "Anthropic (Greenhouse)": {
+    "found": 0,
+    "new": 0,
+    "updated": 0,
+    "error": ""
+   },
+   "SpaceX (Greenhouse)": {
+    "found": 21,
+    "new": 0,
+    "updated": 21,
+    "error": ""
+   },
+   "Palantir (Lever)": {
+    "found": 48,
+    "new": 0,
+    "updated": 48,
+    "error": ""
+   },
+   "Topic: Universitat Politècnica de València - Internacional (Abre en ventana nueva)": {
+    "found": 0,
+    "new": 0,
+    "updated": 0,
+    "error": ""
+   },
+   "Topic: Universitat Politècnica de València - Más información": {
+    "found": 0,
+    "new": 0,
+    "updated": 0,
+    "error": ""
+   },
+   "Topic: Taibah University - التقديم والقبول": {
+    "found": 0,
+    "new": 0,
+    "updated": 0,
+    "error": ""
+   },
+   "Topic: Taibah University - التوظيف الإلكتروني": {
+    "found": 0,
+    "new": 0,
+    "updated": 0,
+    "error": ""
+   },
+   "Topic: Indian Institute of Information Technology Design and Manufacturing, Kurnool - Advertisement for Interns to work on IKS project “Nyayashaastras for Computer Science Engineers” and “ Finding the": {
+    "found": 0,
+    "new": 0,
+    "updated": 0,
+    "error": ""
+   },
+   "Topic: Indian Institute of Information Technology Design and Manufacturing, Kurnool - 10th IEEE International Conference on Information and Communication 2026": {
+    "found": 0,
+    "new": 0,
+    "updated": 0,
+    "error": ""
+   },
+   "Topic: Raja Ramanna Centre for Advanced Technology - प्रोजेक्ट कार्य एवं प्रशिक्षण अवसर": {
+    "found": 2,
+    "new": 0,
+    "updated": 2,
+    "error": ""
+   },
+   "Topic: Semnan University - International students admission": {
+    "found": 0,
+    "new": 0,
+    "updated": 0,
+    "error": ""
+   },
+   "Topic: Semnan University - Manager of International Scientific Collaborations Office": {
+    "found": 0,
+    "new": 0,
+    "updated": 0,
+    "error": ""
+   },
+   "Topic: Higher Education Complex of Bam - دفتر ریاست و امور بین الملل": {
+    "found": 0,
+    "new": 0,
+    "updated": 0,
+    "error": ""
+   },
+   "Topic: Higher Education Complex of Bam - فرم ها و فایل های راهنما": {
+    "found": 0,
+    "new": 0,
+    "updated": 0,
+    "error": ""
+   },
+   "Topic: Universität Innsbruck - International studieren": {
+    "found": 0,
+    "new": 0,
+    "updated": 0,
+    "error": ""
+   },
+   "Topic: Universität Innsbruck - International": {
+    "found": 0,
+    "new": 0,
+    "updated": 0,
+    "error": ""
+   },
+   "Topic: Bucharest University of Economic Studies - Legislație internă ASE": {
+    "found": 2,
+    "new": 2,
+    "updated": 0,
+    "error": ""
+   },
+   "Topic: Bucharest University of Economic Studies - Relații Internaționale": {
+    "found": 0,
+    "new": 0,
+    "updated": 0,
+    "error": ""
+   }
+  },
+  "finished_at": "2026-12-17T06:16:23.195671+00:00"
+ },
+ {
   "started_at": "2026-12-17T06:01:34.559095+00:00",
   "topic": "perovskite solar cell research internship; thin film materials research internship",
   "where": "GitHub Actions",
