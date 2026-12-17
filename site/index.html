@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ATLAS · Opportunities found from official sources</title>
+<style>
+  :root { --bg:#f7f7f5; --card:#fff; --ink:#1d1f23; --muted:#666b73; --line:#e3e3df; --accent:#2457c5; --good:#1d7a46; --warn:#a55b00; --bad:#b3261e; }
+  @media (prefers-color-scheme: dark) { :root { --bg:#141518; --card:#1d1f23; --ink:#ececec; --muted:#9aa0a8; --line:#2d3036; --accent:#7aa2ff; --good:#5fc58a; --warn:#e8a54a; --bad:#ff8a80; } }
+  * { box-sizing: border-box; }
+  body { margin:0; font:15px/1.5 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; background:var(--bg); color:var(--ink); }
+  /* watermark hook: put the logo file at site/watermark.jpg and it shows centred, very faint, behind everything */
+  body::before { content:""; position:fixed; inset:0; background:url("watermark.jpg") center/min(66vw,250px) no-repeat; opacity:.16; pointer-events:none; z-index:0; }
+  main, header { position:relative; z-index:1; max-width:980px; margin:0 auto; padding:16px; }
+  header h1 { margin:8px 0 2px; font-size:24px; } header p { margin:0; color:var(--muted); }
+  .bar { display:flex; gap:8px; flex-wrap:wrap; margin:14px 0; }
+  input, select { font:inherit; padding:9px 11px; border:1px solid var(--line); border-radius:8px; background:var(--card); color:var(--ink); }
+  input[type=search] { flex:1; min-width:200px; }
+  .btn { display:inline-block; padding:9px 14px; border-radius:8px; background:var(--accent); color:#fff; text-decoration:none; font-weight:600; }
+  .tabs { display:flex; gap:4px; border-bottom:1px solid var(--line); margin-top:10px; overflow-x:auto; }
+  .tabs button { font:inherit; background:none; border:0; padding:8px 12px; color:var(--muted); cursor:pointer; border-bottom:2px solid transparent; white-space:nowrap; }
+  .tabs button[aria-selected=true] { color:var(--ink); border-color:var(--accent); font-weight:600; }
+  .card { background:var(--card); border:1px solid var(--line); border-radius:10px; padding:14px; margin:10px 0; }
+  .card h3 { margin:0 0 4px; font-size:16px; } .muted { color:var(--muted); } .small { font-size:13px; }
+  .chip { display:inline-block; font-size:12px; padding:1px 8px; border-radius:99px; border:1px solid var(--line); margin-right:4px; }
+  .live { color:var(--good); border-color:var(--good); } .notlive { color:var(--warn); border-color:var(--warn); }
+  .ok { color:var(--good); } .fail { color:var(--bad); }
+  blockquote { margin:6px 0; padding:4px 10px; border-left:3px solid var(--line); color:var(--muted); font-size:13px; }
+  details summary { cursor:pointer; color:var(--accent); margin-top:6px; }
+  table { width:100%; border-collapse:collapse; font-size:13px; } td, th { padding:6px; border-bottom:1px solid var(--line); text-align:left; vertical-align:top; word-break:break-word; }
+  .empty { text-align:center; padding:30px 10px; color:var(--muted); }
+  ol li { margin:4px 0; }
+</style>
+</head>
+<body>
+<header>
+  <h1>ATLAS</h1>
+  <p>Internship and research opportunities retrieved from official public sources. Every record shows where it came from and when. Nothing here is invented.</p>
+  <div class="bar">
+    <a class="btn" id="runlink" href="#" target="_blank" rel="noopener">Search a topic</a>
+    <span class="muted small" id="lastrun"></span>
+  </div>
+  <div class="tabs" role="tablist">
+    <button role="tab" data-t="opps" aria-selected="true">Opportunities</button>
+    <button role="tab" data-t="runs" aria-selected="false">Runs</button>
+    <button role="tab" data-t="sources" aria-selected="false">Sources</button>
+    <button role="tab" data-t="attempts" aria-selected="false">Retrieval log</button>
+    <button role="tab" data-t="how" aria-selected="false">How to search</button>
+  </div>
+</header>
+<main>
+  <section id="opps">
+    <div class="bar">
+      <input type="search" id="q" placeholder="Filter: title, organisation, location, requirement…">
+      <select id="cat"><option value="">All kinds</option><option value="confirmed">Advertised vacancy</option><option value="interest">Open application</option><option value="research">Research enquiry</option><option value="speculative">Speculative</option></select>
+      <select id="mode"><option value="">Any work mode</option><option>remote</option><option>hybrid</option><option>onsite</option></select>
+    </div>
+    <div id="opplist"></div>
+  </section>
+  <section id="runs" hidden></section>
+  <section id="sources" hidden></section>
+  <section id="attempts" hidden></section>
+  <section id="how" hidden>
+    <div class="card">
+      <h3>Search a topic</h3>
+      <ol>
+        <li>Tap <strong>Search a topic</strong> at the top. It opens this repository's Discover workflow on GitHub (you must be signed in as the owner).</li>
+        <li>Tap <strong>Run workflow</strong>, type a topic such as <em>perovskite solar cell research internship</em>, and confirm.</li>
+        <li>After a few minutes, reload this page. The <strong>Runs</strong> tab shows what was searched, what was found and what failed.</li>
+      </ol>
+      <p class="muted small">How it works: the topic is searched in OpenAlex to find institutions publishing on it; their official websites come from OpenAlex/ROR; only careers or internship links on the same official domain are followed. Starter job boards (Greenhouse, Lever, Ashby) are read too. robots.txt and rate limits are respected, logins and blocks are never bypassed, and every attempt is logged. A posting is kept only if its title says it is an internship (or the page invites student applications), and requirements are shown with the exact text they were read from.</p>
+      <p class="muted small">Discovery also runs once a day on its own. This page is public: it holds only public postings and fetch logs, never your profile.</p>
+    </div>
+  </section>
+</main>
+<script>
+const REPO = "thanmayroobanathans/ATLAS-";
+document.getElementById("runlink").href = `https://github.com/${REPO}/actions/workflows/discover.yml`;
+const $ = (id) => document.getElementById(id);
+const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;" }[c]));
+const when = (d) => d ? new Date(d).toLocaleString() : "—";
+const safeUrl = (u) => /^https?:\/\//i.test(u || "") ? u : "#";
+const KIND = { confirmed:"Advertised vacancy", interest:"Open application (no specific vacancy)", research:"Research enquiry (not a vacancy)", speculative:"Speculative (no vacancy listed)" };
+async function load(name) { try { const r = await fetch(`data/${name}.json`, { cache:"no-store" }); return r.ok ? r.json() : []; } catch { return []; } }
+
+document.querySelectorAll(".tabs button").forEach((b) => b.onclick = () => {
+  document.querySelectorAll(".tabs button").forEach((x) => x.setAttribute("aria-selected", x === b));
+  document.querySelectorAll("main > section").forEach((s) => s.hidden = s.id !== b.dataset.t);
+});
+
+let OPPS = [];
+function renderOpps() {
+  const q = $("q").value.toLowerCase().trim(), cat = $("cat").value, mode = $("mode").value;
+  const list = OPPS.filter((o) => (!cat || o.category === cat) && (!mode || o.remote_mode === mode) &&
+    (!q || JSON.stringify([o.title, o.company, o.location, o.description, o.requirements.map((r) => r.excerpt)]).toLowerCase().includes(q)));
+  $("opplist").innerHTML = list.length ? list.map((o) => `
+    <article class="card">
+      <h3><a href="${esc(safeUrl(o.url))}" target="_blank" rel="noopener">${esc(o.title)}</a></h3>
+      <div>${esc(o.company)}${o.location ? " · " + esc(o.location) : ""}${o.remote_mode ? " · " + esc(o.remote_mode) : ""}</div>
+      <div class="small" style="margin-top:4px">
+        <span class="chip ${o.live ? "live" : "notlive"}">${o.live ? "retrieved live" : "not live-retrieved"}</span>
+        <span class="chip">${esc(KIND[o.category] || o.category)}</span><span class="chip">${esc(o.source)}</span>
+      </div>
+      <div class="small muted" style="margin-top:4px">Official source: <a href="${esc(safeUrl(o.source_url))}" target="_blank" rel="noopener">${esc(o.source_url)}</a><br>
+        Retrieved ${when(o.retrieved_at)} · first seen ${when(o.first_seen_at)} · last seen ${when(o.last_seen_at)}${o.posted_at ? " · posted " + when(o.posted_at) : ""}</div>
+      ${o.apply_url ? `<div class="small" style="margin-top:4px"><a href="${esc(safeUrl(o.apply_url))}" target="_blank" rel="noopener">Apply on the official page</a> (ATLAS never applies for you)</div>` : ""}
+      <details><summary>Requirements and evidence (${o.requirements.length})</summary>
+        ${o.requirements.length ? o.requirements.map((r) => `<div style="margin-top:6px"><strong>${esc(r.kind)}</strong> <span class="muted small">${esc(r.level)} · ${esc(r.status)} · ${esc(r.confidence)} confidence</span>
+          <div class="small">${esc(typeof r.value === "object" ? JSON.stringify(r.value) : r.value)}</div><blockquote>“${esc(r.excerpt)}”</blockquote></div>`).join("")
+          : `<p class="muted small">No requirements could be read from the source text.</p>`}
+      </details>
+      ${o.description ? `<details><summary>Posting text as retrieved</summary><p class="small" style="white-space:pre-wrap">${esc(o.description)}</p></details>` : ""}
+    </article>`).join("")
+    : `<div class="empty">${OPPS.length ? "Nothing matches these filters." : "No opportunities stored yet. Run a search (see “How to search”), or wait for the daily run. The Runs and Retrieval log tabs show what was tried and why anything failed."}</div>`;
+}
+["q", "cat", "mode"].forEach((id) => $(id).oninput = renderOpps);
+
+(async () => {
+  const [opps, runs, sources, attempts] = await Promise.all(["opportunities", "runs", "sources", "attempts"].map(load));
+  OPPS = opps; renderOpps();
+  $("lastrun").textContent = runs[0] ? `Last run ${when(runs[0].finished_at || runs[0].started_at)} · ${opps.length} opportunities stored` : "No discovery run yet";
+  $("runs").innerHTML = runs.length ? runs.map((r) => `<div class="card">
+      <h3>${r.topic ? "Topic: " + esc(r.topic) : "Scheduled run (all sources)"}</h3>
+      <div class="small muted">${when(r.started_at)} → ${when(r.finished_at)} · ${esc(r.where)}</div>
+      <div>Found ${r.found ?? 0} · new ${r.new ?? 0} · already known ${r.updated ?? 0} · sources failed ${Object.keys(r.errors || {}).length}</div>
+      ${r.topic_expansion ? `<div class="small">Topic step: ${r.topic_expansion.orgs_found} organisations found, ${r.topic_expansion.sources_added} careers pages added, ${r.topic_expansion.no_website} without website, ${r.topic_expansion.no_careers_link} without a careers link${(r.topic_expansion.errors || []).length ? `<br><span class="fail">${r.topic_expansion.errors.map(esc).join("<br>")}</span>` : ""}</div>` : ""}
+      <details><summary>Per source</summary><table>${Object.entries(r.sources || {}).map(([n, s]) => `<tr><td>${esc(n)}</td><td>${s.error ? `<span class="fail">${esc(s.error)}</span>` : `<span class="ok">ok</span>: ${s.found} found, ${s.new} new`}</td></tr>`).join("")}</table></details>
+    </div>`).join("") : `<div class="empty">No runs yet.</div>`;
+  $("sources").innerHTML = sources.length ? `<div class="card"><table><tr><th>Source</th><th>Found via</th><th>Last result</th></tr>${sources.map((s) => `<tr><td>${esc(s.name)}<br><span class="muted">${esc(s.kind)} · ${/^https?:/.test(s.url || "") ? `<a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.url)}</a>` : esc(s.url)}</span></td><td>${esc(s.found_via)}</td><td>${esc(s.last_status || "never run")}<br><span class="muted">${when(s.last_run_at)}</span></td></tr>`).join("")}</table></div>` : `<div class="empty">No sources yet.</div>`;
+  const okN = attempts.filter((a) => a.outcome === "ok").length;
+  $("attempts").innerHTML = attempts.length ? `<p class="muted small">${okN} successful and ${attempts.length - okN} failed retrievals (latest 500).</p><div class="card"><table><tr><th>When</th><th>Result</th><th>Address</th></tr>${attempts.map((a) => `<tr><td>${when(a.at)}</td><td class="${a.outcome === "ok" ? "ok" : "fail"}">${esc(a.outcome)}${a.http ? " " + a.http : ""}${a.live ? "" : " (not live)"}</td><td>${esc(a.url)}${a.detail ? `<div class="muted">${esc(a.detail)}</div>` : ""}</td></tr>`).join("")}</table></div>` : `<div class="empty">No retrievals recorded yet.</div>`;
+})();
+</script>
+</body>
+</html>
