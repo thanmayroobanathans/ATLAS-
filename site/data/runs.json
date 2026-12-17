@@ -1,5 +1,118 @@
 [
  {
+  "started_at": "2026-12-17T05:30:18.355099+00:00",
+  "topic": "perovskite solar cell research internship; thin film materials research internship",
+  "where": "GitHub Actions",
+  "topic_expansion": {
+   "orgs_found": 16,
+   "sources_added": 11,
+   "no_website": 0,
+   "no_careers_link": 4,
+   "errors": [
+    "perovskite solar cell research internship: Bangladesh University of Engineering and Technology: network: robots.txt for www.buet.ac.bd could not be fetched (network: https://www.buet.ac.bd/robots.txt: illegal header line: bytearray(b'engine X: nginx')); nothing was retrieved",
+    "perovskite solar cell research internship: University of Babylon: network: robots.txt for www.uobabylon.edu.iq could not be fetched (network: https://www.uobabylon.edu.iq/robots.txt: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)); nothing was retrieved",
+    "perovskite solar cell research internship: University of Lomé: network: robots.txt for univ-lome.tg could not be fetched (network: https://univ-lome.tg/robots.txt: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)); nothing was retrieved",
+    "thin film materials research internship: University of Mazandaran: network: robots.txt for umz.ac.ir could not be fetched (network: https://umz.ac.ir/robots.txt: timed out); nothing was retrieved",
+    "thin film materials research internship: China Tobacco: network: robots.txt for www.tobacco.gov.cn could not be fetched (network: cannot resolve www.tobacco.gov.cn: [Errno -3] Temporary failure in name resolution); nothing was retrieved",
+    "thin film materials research internship: Moscow Institute of Physics and Technology: network: robots.txt for mipt.ru could not be fetched (network: https://mipt.ru/robots.txt: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)); nothing was retrieved"
+   ]
+  },
+  "found": 71,
+  "new": 2,
+  "updated": 69,
+  "errors": {
+   "Topic: Higher Education Complex of Bam - دفتر ریاست و امور بین الملل": "network: robots.txt for www.bam.ac.ir could not be fetched (network: https://www.bam.ac.ir/robots.txt: _ssl.c:994: The handshake operation timed out); nothing was retrieved",
+   "Topic: Higher Education Complex of Bam - فرم ها و فایل های راهنما": "network: robots.txt for www.bam.ac.ir could not be fetched (network: https://www.bam.ac.ir/robots.txt: _ssl.c:994: The handshake operation timed out); nothing was retrieved"
+  },
+  "sources": {
+   "Anthropic (Greenhouse)": {
+    "found": 0,
+    "new": 0,
+    "updated": 0,
+    "error": ""
+   },
+   "SpaceX (Greenhouse)": {
+    "found": 21,
+    "new": 0,
+    "updated": 21,
+    "error": ""
+   },
+   "Palantir (Lever)": {
+    "found": 48,
+    "new": 0,
+    "updated": 48,
+    "error": ""
+   },
+   "Topic: Universitat Politècnica de València - Internacional (Abre en ventana nueva)": {
+    "found": 0,
+    "new": 0,
+    "updated": 0,
+    "error": ""
+   },
+   "Topic: Universitat Politècnica de València - Más información": {
+    "found": 0,
+    "new": 0,
+    "updated": 0,
+    "error": ""
+   },
+   "Topic: Taibah University - التقديم والقبول": {
+    "found": 0,
+    "new": 0,
+    "updated": 0,
+    "error": ""
+   },
+   "Topic: Taibah University - التوظيف الإلكتروني": {
+    "found": 0,
+    "new": 0,
+    "updated": 0,
+    "error": ""
+   },
+   "Topic: Indian Institute of Information Technology Design and Manufacturing, Kurnool - Advertisement for Interns to work on IKS project “Nyayashaastras for Computer Science Engineers” and “ Finding the": {
+    "found": 0,
+    "new": 0,
+    "updated": 0,
+    "error": ""
+   },
+   "Topic: Indian Institute of Information Technology Design and Manufacturing, Kurnool - 10th IEEE International Conference on Information and Communication 2026": {
+    "found": 0,
+    "new": 0,
+    "updated": 0,
+    "error": ""
+   },
+   "Topic: Raja Ramanna Centre for Advanced Technology - प्रोजेक्ट कार्य एवं प्रशिक्षण अवसर": {
+    "found": 2,
+    "new": 2,
+    "updated": 0,
+    "error": ""
+   },
+   "Topic: Semnan University - International students admission": {
+    "found": 0,
+    "new": 0,
+    "updated": 0,
+    "error": ""
+   },
+   "Topic: Semnan University - Manager of International Scientific Collaborations Office": {
+    "found": 0,
+    "new": 0,
+    "updated": 0,
+    "error": ""
+   },
+   "Topic: Higher Education Complex of Bam - دفتر ریاست و امور بین الملل": {
+    "found": 0,
+    "new": 0,
+    "updated": 0,
+    "error": "network: robots.txt for www.bam.ac.ir could not be fetched (network: https://www.bam.ac.ir/robots.txt: _ssl.c:994: The handshake operation timed out); nothing was retrieved"
+   },
+   "Topic: Higher Education Complex of Bam - فرم ها و فایل های راهنما": {
+    "found": 0,
+    "new": 0,
+    "updated": 0,
+    "error": "network: robots.txt for www.bam.ac.ir could not be fetched (network: https://www.bam.ac.ir/robots.txt: _ssl.c:994: The handshake operation timed out); nothing was retrieved"
+   }
+  },
+  "finished_at": "2026-12-17T05:34:37.317332+00:00"
+ },
+ {
   "started_at": "2026-12-17T05:26:27.500773+00:00",
   "topic": "",
   "where": "GitHub Actions",
