@@ -1,0 +1,7 @@
+{
+ "type": "not-a-posting",
+ "expect_posting": false,
+ "fields": {},
+ "provenance": "synthetic-fixture",
+ "url": "https://careers.fixture.example/11_not_a_posting"
+}

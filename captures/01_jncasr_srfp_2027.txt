@@ -1,0 +1,25 @@
+#url: https://www.jncasr.ac.in/academic/fandeprogrammes/srfp/
+#company: Jawaharlal Nehru Centre for Advanced Scientific Research
+#website: https://www.jncasr.ac.in
+#title: Summer Research Fellowship Programme (SRFP)-2027
+#location: Bengaluru, Karnataka, India
+#apply_url: https://srfp.aitchnu.tech/
+#read: cloud browser, 2026-12-17
+#area: research;physical-materials-engineering-sciences
+#windows: summer_2027
+The Summer Research Fellowship Programme (SRFP) is one of the flagship programmes of JNCASR, initiated in 1991. The programme provides undergraduate and postgraduate students in Science and Engineering with an opportunity to undertake two months of research training under the guidance of scientists at the Centre and other premier institutes in the country in areas of their interest during April to July.
+Selected students receive a fellowship of ₹12,500 per month, along with travel support.
+Eligibility Criteria:
+Students pursuing undergraduate or postgraduate programmes in Science, Engineering, Pharmacy, Technology, Medicine, Agriculture or Veterinary Sciences are eligible to apply.
+Applicants must have secured at least 65% marks in aggregate as well as in their core/main subjects (excluding languages) and in both Class X and Class XII or equivalent examinations.
+Applicants must have secured at least 60% in the previous semesters of their qualifying degree programme, as applicable at the time of application.
+Only students who have studied Mathematics in both Class X and Class XII are eligible to apply.
+Engineering Sciences: First, second or third year of B.S./B.E./B.Tech. (4-year programme).
+Materials Sciences: First, second or third year of B.S./B.E./B.Tech. (4-year programme).
+Physical Sciences: First, second or third year of B.S./B.E./B.Tech. (4-year programme).
+Application Fee: Rs. 500/- is to be paid through Razorpay Payment Gateway.
+Referee Recommendation letter: Upon submission of the application, the referee chosen by the candidate will receive an auto-generated email with a link that must be filled out and submitted.
+#page: https://srfp.aitchnu.tech/landing
+Application for SRFP 2027 open. Deadline: 15 Jan 2027.
+Summer Research Fellowship Programme (SRFP)-2027. Science and engineering students at the bachelor's and master's levels are placed for two months (April - July) of training in the areas of their interest. Selection is based on merit.
+Applicants must have secured at least 65% marks in aggregate as well as in their core/main subjects (excluding languages) and in both Class X and Class XII or equivalent examinations.

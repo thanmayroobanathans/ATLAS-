@@ -1,0 +1,46 @@
+{
+ "type": "different-structure-headings",
+ "reference_date": "2026-12-01",
+ "fields": {
+  "graduation_year": [
+   {
+    "value": {
+     "allowed": [
+      2028,
+      2029
+     ]
+    },
+    "level": "mandatory"
+   }
+  ],
+  "citizenship": [
+   {
+    "value": {
+     "countries": [
+      "india"
+     ],
+     "regions": []
+    },
+    "level": "mandatory"
+   }
+  ],
+  "duration": [
+   {
+    "value": {
+     "weeks_min": 10,
+     "weeks_max": 10
+    }
+   }
+  ],
+  "deadline": [
+   {
+    "value": {
+     "date": "2027-02-28"
+    }
+   }
+  ]
+ },
+ "provenance": "synthetic-fixture",
+ "expect_posting": true,
+ "url": "https://careers.fixture.example/02_headings_and_lists"
+}

@@ -1,0 +1,14 @@
+#url: https://job-boards.greenhouse.io/anthropic/jobs/5183044008
+#company: Anthropic
+#website: https://www.anthropic.com
+#title: Anthropic Fellows Program, AI Safety & Security
+#location: London, UK; Ontario, CAN; Remote-Friendly, United States; San Francisco, CA
+#apply_url: https://job-boards.greenhouse.io/anthropic/jobs/5183044008
+#read: cloud browser, 2026-12-17 (read in the 5B pass)
+#area: ai-research
+#windows: winter_2026_27
+Applications are now open for our January cohort - apply here by October 30. We review applications on a rolling basis.
+The program is 4 months full-time.
+Candidates must be: Fluent in Python programming; Available to work full-time on the Fellows program.
+To participate in the Fellows program, you must have work authorization in the US, UK, or Canada and be located in that country during the program.
+We are not currently able to sponsor visas for fellows.

@@ -1,0 +1,14 @@
+PASS  import an official page; it is labelled 'pasted by you', never live
+PASS  track an opportunity from its profile and land in its workspace
+PASS  a checklist item cannot be completed without a note, and the note is kept
+PASS  ATLAS cannot set 'applied' and 'ready to apply' is refused while items are open
+PASS  referees: add, change status, persists after reload
+PASS  recording 'applied' needs the confirmation box and a note; then outcome can be recorded
+PASS  contributions: add, update status, persists after reload, delete
+PASS  profile facts change the assessment (CGPA moves from unclear to a real result)
+PASS  live discovery: adding a source and running it reports the true outcome
+PASS  API failure: server unreachable and server error are shown with a retry
+PASS  a tampered or expired token returns to the login screen
+PASS  a brand-new user sees honest empty states and cannot see the other user's records
+PASS  no JavaScript errors during the mutating flow
+13/13 passed

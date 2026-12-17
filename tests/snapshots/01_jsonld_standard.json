@@ -1,0 +1,44 @@
+{
+ "type": "jsonld-structured",
+ "reference_date": "2026-12-01",
+ "fields": {
+  "academic_year": [
+   {
+    "value": {
+     "allowed": [
+      2,
+      3
+     ]
+    },
+    "level": "mandatory"
+   }
+  ],
+  "cgpa": [
+   {
+    "value": {
+     "min": 8.0,
+     "scale": 10.0
+    },
+    "level": "mandatory"
+   }
+  ],
+  "duration": [
+   {
+    "value": {
+     "weeks_min": 12,
+     "weeks_max": 12
+    }
+   }
+  ],
+  "deadline": [
+   {
+    "value": {
+     "date": "2027-01-15"
+    }
+   }
+  ]
+ },
+ "provenance": "synthetic-fixture",
+ "expect_posting": true,
+ "url": "https://careers.fixture.example/01_jsonld_standard"
+}

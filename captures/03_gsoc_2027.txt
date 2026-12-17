@@ -1,0 +1,23 @@
+#url: https://developers.google.com/open-source/gsoc/timeline
+#company: Google Summer of Code
+#website: https://developers.google.com
+#title: Google Summer of Code 2027
+#location: Remote
+#apply_url: https://summerofcode.withgoogle.com/
+#read: cloud browser, 2026-12-17
+#area: software-engineering;open-source
+#windows: summer_2027
+#note: timeline items printed under the heading '2027 Timeline' are written here with the heading year attached
+Google Summer of Code (GSoC) is a program where mentoring organizations and contributors collaborate on open source projects during a designated coding period. Coding projects are 8-22 weeks; about 75% are 12 weeks.
+2027 Timeline: March 15, 2027 - 18:00 UTC: GSoC contributor application period begins.
+2027 Timeline: March 30, 2027 - 18:00 UTC: GSoC contributor application deadline.
+2027 Timeline: April 29, 2027: Accepted GSoC contributor projects announced.
+2027 Timeline: May 24, 2027: Coding officially begins.
+2027 Timeline: February 18 - March 14, 2027: Potential GSoC contributors discuss application ideas with mentoring organizations.
+#page: https://summerofcode.withgoogle.com/rules
+Requirements. To participate in the Program, a GSoC Contributor must: be eighteen (18) years of age or older upon registration for the Program;
+for the duration of the Program, be eligible to work in the country in which they reside;
+not be an Organization Administrator or Mentor in the Program; and be a student or a beginner to open source software development.
+A GSoC Contributor may not participate in the Program if they have previously participated as a GSoC Student or GSoC Contributor in Google Summer of Code two (2) or more times.
+Each GSoC Contributor may submit up to two (2) Project Proposals; however, only one (1) Project Proposal may be accepted per GSoC Contributor.
+Participants must follow the policies of the Organization, including any guidelines and/or policies regarding the usage of AI tools and/or agents; and publish their Project code in a publicly accessible location under an Open Source Initiative approved license.

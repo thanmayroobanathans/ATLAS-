@@ -1,0 +1,27 @@
+#url: https://fellowship.mlh.com/programs/open-source
+#company: Major League Hacking
+#website: https://www.mlh.com
+#title: Open Source | MLH Fellowship
+#location: Remote
+#apply_url: https://fellowship.mlh.com/apply
+#read: cloud browser, 2026-12-17
+#area: software-engineering;open-source
+#windows: winter_2026_27
+#note: same batch, hours, eligibility and application form as the MLH Software Engineering track
+The MLH Fellowship is a 12-week internship alternative for aspiring software engineers. Instead of interning at a single company, on the Open Source Track, you'll contribute to the type of Open Source projects that every company depends on.
+Spring 2027: Jan 25 – Apr 16, 2027. Monday, Wednesday, and Friday. 20 Hours per Week.
+Participants receive an educational stipend to offset costs during select programs.
+Program Eligibility:
+You are over the age of 18.
+You are able to commit at least 20 hours per week to this program for the full 12 weeks.
+You can communicate proficiently in English, both written and spoken.
+You are willing to be online during normal business hours in ET, PT, GMT, or IST.
+You reside in a country not embargoed by the United States.
+You know how to code proficiently in at least one programming language.
+You have access to a video call quality Internet connection for remote collaboration.
+This program is open to both current and non-students with any educational background.
+Fellowship applications are processed on a rolling basis and close a few weeks before the start of each batch.
+Step 2. Complete your interviews. Speak to one of our program coordinators & talk through some code with one of our mentors.
+#page: https://www.tfaforms.com/4956119
+Spring 2027 Software Engineering: Starts January 25th, 2027
+Deadline for Applicants from all regions: January 4th, 2027

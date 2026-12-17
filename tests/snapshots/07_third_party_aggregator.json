@@ -1,0 +1,31 @@
+{
+ "type": "third-party",
+ "reference_date": "2026-12-01",
+ "fields": {
+  "academic_year": [
+   {
+    "value": {
+     "disallowed": [
+      1
+     ]
+    },
+    "level": "mandatory"
+   }
+  ],
+  "work_authorisation": [
+   {
+    "value": {
+     "countries": [],
+     "regions": [
+      "europe"
+     ],
+     "sponsorship": null
+    },
+    "level": "mandatory"
+   }
+  ]
+ },
+ "provenance": "synthetic-fixture",
+ "expect_posting": true,
+ "url": "https://careers.fixture.example/07_third_party_aggregator"
+}

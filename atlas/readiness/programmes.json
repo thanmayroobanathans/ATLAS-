@@ -1,0 +1,318 @@
+{
+ "_note": "Curated from official pages read on 2026-12-17 (captures/). Every task and expectation cites the page and a quote that is also in the stored capture. Nothing here is a claim about the student.",
+ "https://www.jncasr.ac.in/academic/fandeprogrammes/srfp/": {
+  "tasks": [
+   {
+    "key": "marks_aggregate",
+    "kind": "document",
+    "text": "Collect mark sheets showing aggregate and core-subject percentages (at least 65%) and enter them in your profile.",
+    "source_url": "https://www.jncasr.ac.in/academic/fandeprogrammes/srfp/",
+    "quote": "at least 65% marks in aggregate as well as in their core/main subjects",
+    "days_before_deadline": 21
+   },
+   {
+    "key": "marks_class_x_xii",
+    "kind": "document",
+    "text": "Confirm Class X and Class XII percentages are each at least 65% and that Mathematics was studied in both.",
+    "source_url": "https://www.jncasr.ac.in/academic/fandeprogrammes/srfp/",
+    "quote": "Only students who have studied Mathematics in both Class X and Class XII are eligible to apply.",
+    "days_before_deadline": 21
+   },
+   {
+    "key": "marks_semesters",
+    "kind": "document",
+    "text": "Confirm marks in previous semesters are at least 60%.",
+    "source_url": "https://www.jncasr.ac.in/academic/fandeprogrammes/srfp/",
+    "quote": "at least 60% in the previous semesters",
+    "days_before_deadline": 21
+   },
+   {
+    "key": "referee",
+    "kind": "document",
+    "text": "Choose a referee and tell them to expect an automated email with a recommendation link after you submit.",
+    "source_url": "https://www.jncasr.ac.in/academic/fandeprogrammes/srfp/",
+    "quote": "the referee chosen by the candidate will receive an auto-generated email",
+    "days_before_deadline": 21
+   },
+   {
+    "key": "fee",
+    "kind": "document",
+    "text": "Arrange the Rs. 500 application fee (paid by you through the portal's payment gateway; ATLAS never pays).",
+    "source_url": "https://www.jncasr.ac.in/academic/fandeprogrammes/srfp/",
+    "quote": "Application Fee: Rs. 500/- is to be paid through Razorpay Payment Gateway.",
+    "days_before_deadline": 7
+   },
+   {
+    "key": "calendar",
+    "kind": "decision",
+    "text": "Check the April-July placement against your VIT academic calendar and any other summer plan (GSoC coding starts 24 May).",
+    "source_url": "https://www.jncasr.ac.in/academic/fandeprogrammes/srfp/",
+    "quote": "two months of research training ... during April to July",
+    "days_before_deadline": 14
+   },
+   {
+    "key": "official_check",
+    "kind": "confirm",
+    "text": "Re-read the official portal on the day you apply: deadline and eligibility must match the stored capture.",
+    "source_url": "https://srfp.aitchnu.tech/landing",
+    "quote": "Application for SRFP 2027 open. Deadline: 15 Jan 2027.",
+    "days_before_deadline": 1
+   }
+  ],
+  "capability": [
+   {
+    "id": "research_interest",
+    "text": "The programme places students with scientists for research training in their areas of interest.",
+    "skills": [
+     "materials",
+     "physics"
+    ],
+    "needs": "a short written account of one materials/solar-cell question you can discuss",
+    "source_url": "https://www.jncasr.ac.in/academic/fandeprogrammes/srfp/",
+    "quote": "two months of research training under the guidance of scientists"
+   }
+  ],
+  "preparation": [
+   {
+    "id": "note",
+    "text": "Write a one to two page note on how an external magnetic or electric field could change current extraction in a solar cell: the equations you can state (ideal-diode law, carrier continuity and drift-diffusion, the Lorentz force on carriers), one testable prediction, and what you could not resolve. A reviewer reads this before any marks.",
+    "builds_on": "Solar-cell field-effect research (theory)",
+    "kind": "advice",
+    "label": "ATLAS advice: not stated by the organisation"
+   },
+   {
+    "id": "notebook",
+    "text": "Back the note with one short, runnable Python notebook that reproduces a textbook result (for example an ideal-diode I-V curve with series resistance), with a README. It shows you can compute, not only read.",
+    "builds_on": "Solar-cell field-effect research (theory)",
+    "kind": "advice",
+    "label": "ATLAS advice: not stated by the organisation"
+   },
+   {
+    "id": "tcad",
+    "text": "If your Sentaurus TCAD set-up from the tyre project can model a semiconductor junction, one reproducible junction simulation shows tool competence that few first-years have. Do this only if the set-up already exists; do not start a new tool for it.",
+    "builds_on": "Tyre bulk temperature (TCAD)",
+    "kind": "advice",
+    "label": "ATLAS advice: not stated by the organisation"
+   }
+  ]
+ },
+ "https://fellowship.mlh.com/programs/software-engineering": {
+  "tasks": [
+   {
+    "key": "apply_by",
+    "kind": "confirm",
+    "text": "Applications for Spring 2027 close on 4 Jan 2027 (the application page, reached from MLH's own apply link, shows the form host tfaforms.com). Re-open the apply link on the day you apply and confirm the date still matches. The form takes about 30-45 minutes and can be saved and resumed.",
+    "source_url": "https://www.tfaforms.com/4956119",
+    "quote": "Deadline for Applicants from all regions: January 4th, 2027",
+    "days_before_deadline": 3
+   },
+   {
+    "key": "time_decision",
+    "kind": "decision",
+    "text": "Decide whether you can give 20 hours per week (Mon/Wed/Fri) for 12 weeks alongside your VIT Winter Semester, before you spend 30-45 minutes on the form.",
+    "source_url": "https://fellowship.mlh.com/programs/software-engineering",
+    "quote": "20 Hours per Week",
+    "days_before_deadline": 13
+   },
+   {
+    "key": "public_code",
+    "kind": "prepare",
+    "text": "Have at least one public repository that shows you code proficiently, which the programme requires; you should be able to explain every part of it.",
+    "source_url": "https://fellowship.mlh.com/programs/software-engineering",
+    "quote": "You know how to code proficiently in at least one programming language.",
+    "days_before_deadline": 7
+   }
+  ],
+  "capability": [
+   {
+    "id": "code",
+    "text": "Code proficiently in at least one programming language.",
+    "skills": [
+     "python",
+     "javascript"
+    ],
+    "needs": "a public repository you can explain line by line",
+    "source_url": "https://fellowship.mlh.com/programs/software-engineering",
+    "quote": "You know how to code proficiently in at least one programming language."
+   }
+  ],
+  "preparation": [
+   {
+    "id": "lead_repo",
+    "text": "Make pitwall-f1 your lead repository. ATLAS ran its test suite here: the core tests pass, and the only failures and skips came from optional extras (pyarrow, torch, xgboost, pymc). Check that the README says which extras each test group needs and gives one command that runs the core suite, so a stranger or a mentor can reproduce your result in minutes.",
+    "builds_on": "pitwall-f1",
+    "kind": "advice",
+    "label": "ATLAS advice: not stated by the organisation"
+   },
+   {
+    "id": "licence",
+    "text": "Finance-Tracker had no LICENSE file when ATLAS inspected it. Add one (or decide to keep it private) before you point anyone at it as open-source work.",
+    "builds_on": "PFMS (Finance-Tracker)",
+    "kind": "advice",
+    "label": "ATLAS advice: not stated by the organisation"
+   },
+   {
+    "id": "explain",
+    "text": "Pick one module of pitwall-f1 and write down, without notes, what each function does and why. Interviews and mentors test understanding of your own code, not its size.",
+    "builds_on": "pitwall-f1",
+    "kind": "advice",
+    "label": "ATLAS advice: not stated by the organisation"
+   }
+  ]
+ },
+ "https://developers.google.com/open-source/gsoc/timeline": {
+  "tasks": [
+   {
+    "key": "orgs_announced",
+    "kind": "prepare",
+    "text": "Accepted organisations are announced: shortlist two or three and read their contribution guides.",
+    "source_url": "https://developers.google.com/open-source/gsoc/timeline",
+    "quote": "Potential GSoC contributors discuss application ideas with mentoring organizations",
+    "due": "2027-02-18"
+   },
+   {
+    "key": "first_contribution",
+    "kind": "prepare",
+    "text": "Get one small contribution reviewed in an organisation you will apply to, during the discussion period (18 Feb - 14 Mar).",
+    "source_url": "https://developers.google.com/open-source/gsoc/timeline",
+    "quote": "February 18 - March 14, 2027",
+    "due": "2027-03-14"
+   },
+   {
+    "key": "proposal_draft",
+    "kind": "prepare",
+    "text": "Write your proposal and ask the mentors for feedback before the window opens (15 Mar). Up to two proposals may be submitted.",
+    "source_url": "https://summerofcode.withgoogle.com/rules",
+    "quote": "may submit up to two (2) Project Proposals",
+    "due": "2027-03-14"
+   },
+   {
+    "key": "rules_check",
+    "kind": "confirm",
+    "text": "Confirm you meet the rules: 18 or older, eligible to work in your country of residence, a student or beginner to open source, fewer than two previous GSoC participations.",
+    "source_url": "https://summerofcode.withgoogle.com/rules",
+    "quote": "be a student or a beginner to open source software development",
+    "due": "2027-03-14"
+   },
+   {
+    "key": "summer_decision",
+    "kind": "decision",
+    "text": "Reconcile the 24 May coding start with any SRFP placement (April-July).",
+    "source_url": "https://developers.google.com/open-source/gsoc/timeline",
+    "quote": "May 24, 2027: Coding officially begins.",
+    "due": "2027-03-14"
+   }
+  ],
+  "capability": [
+   {
+    "id": "oss_code",
+    "text": "Work on an open-source organisation's code and publish it under an OSI-approved licence.",
+    "skills": [
+     "python",
+     "git",
+     "javascript"
+    ],
+    "needs": "merged or reviewed pull requests in a real project",
+    "source_url": "https://summerofcode.withgoogle.com/rules",
+    "quote": "publish their Project code in a publicly accessible location under an Open Source Initiative approved license."
+   },
+   {
+    "id": "proposal",
+    "text": "Write a project proposal accepted by a mentoring organisation.",
+    "skills": [
+     "writing"
+    ],
+    "needs": "a proposal draft reviewed by mentors",
+    "source_url": "https://summerofcode.withgoogle.com/rules",
+    "quote": "Each GSoC Contributor may submit up to two (2) Project Proposals"
+   }
+  ],
+  "preparation": [
+   {
+    "id": "lead_repo",
+    "text": "Make pitwall-f1 your lead repository. ATLAS ran its test suite here: the core tests pass, and the only failures and skips came from optional extras (pyarrow, torch, xgboost, pymc). Check that the README says which extras each test group needs and gives one command that runs the core suite, so a stranger or a mentor can reproduce your result in minutes.",
+    "builds_on": "pitwall-f1",
+    "kind": "advice",
+    "label": "ATLAS advice: not stated by the organisation"
+   },
+   {
+    "id": "licence",
+    "text": "Finance-Tracker had no LICENSE file when ATLAS inspected it. Add one (or decide to keep it private) before you point anyone at it as open-source work.",
+    "builds_on": "PFMS (Finance-Tracker)",
+    "kind": "advice",
+    "label": "ATLAS advice: not stated by the organisation"
+   },
+   {
+    "id": "first_pr",
+    "text": "During the discussion period (18 Feb - 14 Mar) get one small pull request reviewed in an organisation you will apply to. Until then, practise the same loop on your own repository: issue, branch, pull request, review, merge, using pitwall-f1's CONTRIBUTING.md.",
+    "builds_on": "pitwall-f1",
+    "kind": "advice",
+    "label": "ATLAS advice: not stated by the organisation"
+   }
+  ]
+ },
+ "https://fellowship.mlh.com/programs/open-source": {
+  "tasks": [
+   {
+    "key": "apply_by",
+    "kind": "confirm",
+    "text": "Applications for Spring 2027 close on 4 Jan 2027 (the application page, reached from MLH's own apply link, shows the form host tfaforms.com). Re-open the apply link on the day you apply and confirm the date still matches. The form takes about 30-45 minutes and can be saved and resumed.",
+    "source_url": "https://www.tfaforms.com/4956119",
+    "quote": "Deadline for Applicants from all regions: January 4th, 2027",
+    "days_before_deadline": 3
+   },
+   {
+    "key": "time_decision",
+    "kind": "decision",
+    "text": "Decide whether you can give 20 hours per week (Mon/Wed/Fri) for 12 weeks alongside your VIT Winter Semester, before you spend 30-45 minutes on the form.",
+    "source_url": "https://fellowship.mlh.com/programs/open-source",
+    "quote": "20 Hours per Week",
+    "days_before_deadline": 13
+   },
+   {
+    "key": "public_code",
+    "kind": "prepare",
+    "text": "Have at least one public repository that shows you code proficiently. Step 2 of the process is an interview where you talk through code with a mentor, so be ready to explain every part of it.",
+    "source_url": "https://fellowship.mlh.com/programs/open-source",
+    "quote": "talk through some code with one of our mentors",
+    "days_before_deadline": 7
+   }
+  ],
+  "capability": [
+   {
+    "id": "code",
+    "text": "Code proficiently in at least one programming language.",
+    "skills": [
+     "python",
+     "javascript"
+    ],
+    "needs": "a public repository you can explain line by line",
+    "source_url": "https://fellowship.mlh.com/programs/open-source",
+    "quote": "You know how to code proficiently in at least one programming language."
+   }
+  ],
+  "preparation": [
+   {
+    "id": "lead_repo",
+    "text": "Make pitwall-f1 your lead repository. ATLAS ran its test suite here: the core tests pass, and the only failures and skips came from optional extras (pyarrow, torch, xgboost, pymc). Check that the README says which extras each test group needs and gives one command that runs the core suite, so a stranger or a mentor can reproduce your result in minutes.",
+    "builds_on": "pitwall-f1",
+    "kind": "advice",
+    "label": "ATLAS advice: not stated by the organisation"
+   },
+   {
+    "id": "licence",
+    "text": "Finance-Tracker had no LICENSE file when ATLAS inspected it. Add one (or decide to keep it private) before you point anyone at it as open-source work.",
+    "builds_on": "PFMS (Finance-Tracker)",
+    "kind": "advice",
+    "label": "ATLAS advice: not stated by the organisation"
+   },
+   {
+    "id": "explain",
+    "text": "Pick one module of pitwall-f1 and write down, without notes, what each function does and why. Interviews and mentors test understanding of your own code, not its size.",
+    "builds_on": "pitwall-f1",
+    "kind": "advice",
+    "label": "ATLAS advice: not stated by the organisation"
+   }
+  ]
+ }
+}

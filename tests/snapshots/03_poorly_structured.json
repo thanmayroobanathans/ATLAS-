@@ -1,0 +1,33 @@
+{
+ "type": "poorly-structured-prose",
+ "reference_date": "2026-12-01",
+ "fields": {
+  "academic_year": [
+   {
+    "value": {
+     "min": 3
+    },
+    "level": "mandatory"
+   }
+  ],
+  "cgpa": [
+   {
+    "value": {
+     "min": 7.5,
+     "scale": 10.0
+    },
+    "level": "mandatory"
+   }
+  ],
+  "deadline": [
+   {
+    "value": {
+     "date": "2027-03-01"
+    }
+   }
+  ]
+ },
+ "provenance": "synthetic-fixture",
+ "expect_posting": true,
+ "url": "https://careers.fixture.example/03_poorly_structured"
+}

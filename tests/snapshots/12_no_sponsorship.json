@@ -1,0 +1,40 @@
+{
+ "type": "negative-phrasing",
+ "reference_date": "2026-12-01",
+ "fields": {
+  "citizenship": [
+   {
+    "value": {
+     "countries": [
+      "india"
+     ],
+     "regions": []
+    },
+    "level": "mandatory"
+   }
+  ],
+  "work_authorisation": [
+   {
+    "value": {
+     "countries": [],
+     "regions": [],
+     "sponsorship": false
+    },
+    "level": "mandatory"
+   },
+   {
+    "value": {
+     "countries": [
+      "india"
+     ],
+     "regions": [],
+     "sponsorship": null
+    },
+    "level": "mandatory"
+   }
+  ]
+ },
+ "provenance": "synthetic-fixture",
+ "expect_posting": true,
+ "url": "https://careers.fixture.example/12_no_sponsorship"
+}

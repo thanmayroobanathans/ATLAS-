@@ -1,0 +1,27 @@
+{
+ "type": "changed-content-after",
+ "reference_date": "2026-12-01",
+ "fields": {
+  "academic_year": [
+   {
+    "value": {
+     "allowed": [
+      2,
+      3
+     ]
+    },
+    "level": "mandatory"
+   }
+  ],
+  "deadline": [
+   {
+    "value": {
+     "date": "2027-02-28"
+    }
+   }
+  ]
+ },
+ "provenance": "synthetic-fixture",
+ "expect_posting": true,
+ "url": "https://careers.fixture.example/14_changed_content_v2"
+}

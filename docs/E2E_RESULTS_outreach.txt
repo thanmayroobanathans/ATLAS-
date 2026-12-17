@@ -1,0 +1,15 @@
+Outreach browser test (headless Chrome vs throwaway DB, fake sources, fake Gmail; no real network or email)
+PASS  sign in
+PASS  existing screens still open from the nav, and Outreach is listed
+PASS  empty state, then create a campaign and run discovery: result is labelled not live
+PASS  research the official site: a published contact appears, with its source
+PASS  evidence check supports a message and a draft is written
+PASS  approval requires reading it; sending is blocked and explained while Gmail is not connected
+PASS  editing an approved message withdraws the approval
+PASS  connect Gmail (test double), approve again, send once after an explicit confirmation
+PASS  sent is not success: record a reply and outcome, results update
+PASS  suppression list: add a domain, then remove it
+PASS  no horizontal overflow at 820px and 390px on the outreach screens
+PASS  no console or page errors during the whole run
+
+12/12 passed

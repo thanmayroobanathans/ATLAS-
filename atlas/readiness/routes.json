@@ -1,0 +1,56 @@
+[
+ {
+  "id": "gsoc_contribution",
+  "kind": "open_source",
+  "evidence": "official",
+  "source_url": "https://developers.google.com/open-source/gsoc/timeline",
+  "quote": "Potential GSoC contributors discuss application ideas with mentoring organizations.",
+  "text": "GSoC contribution period (18 Feb - 14 Mar 2027): talk to accepted organisations and contribute before the 15-30 Mar application window.",
+  "next_action": "On 18 Feb read the accepted-organisation list and pick two or three with Python or JavaScript code."
+ },
+ {
+  "id": "mlh_open_source",
+  "kind": "open_source",
+  "evidence": "official",
+  "source_url": "https://fellowship.mlh.com/programs/open-source",
+  "quote": "contribute to the type of Open Source projects that every company depends on",
+  "text": "MLH Fellowship Open Source track, Spring 2027 (same 20 h/week and 4 Jan 2027 deadline as the Software Engineering track).",
+  "next_action": "Decide the time commitment first (see the MLH readiness items)."
+ },
+ {
+  "id": "srfp_host_institutes",
+  "kind": "research",
+  "evidence": "official",
+  "source_url": "https://www.jncasr.ac.in/academic/fandeprogrammes/srfp/",
+  "quote": "under the guidance of scientists at the Centre and other premier institutes in the country",
+  "text": "SRFP places students with scientists at JNCASR and other premier institutes: the application itself is the research route.",
+  "next_action": "Write the research note and choose your referee (see SRFP readiness items)."
+ },
+ {
+  "id": "own_research_faculty",
+  "kind": "research",
+  "evidence": "student_stated",
+  "source_url": "",
+  "quote": "",
+  "text": "Your own solar-cell field-effect research and the facility you told ATLAS about are your strongest research asset. ATLAS has seen no page or document about the facility and has contacted no one.",
+  "next_action": "You decide whether to approach your faculty; the one-page note above is the document to bring."
+ },
+ {
+  "id": "tifr_next_call",
+  "kind": "watch",
+  "evidence": "pattern",
+  "source_url": "https://mathweb.tifr.res.in/vsrp.html",
+  "quote": "Application deadline: March 06, 2026.",
+  "text": "TIFR School of Mathematics VSRP: the page shows only the 2026 cycle. A 2027 call is NOT announced; the 2026 window (application to 6 Mar, programme from 18 May) suggests checking in February 2027.",
+  "next_action": "Recheck the page in February 2027."
+ },
+ {
+  "id": "academies_next_call",
+  "kind": "watch",
+  "evidence": "pattern",
+  "source_url": "https://www.ias.ac.in/public/Resources/News/SRFP2027_Announcement.pdf",
+  "quote": "The last date for receipt of applications online is 30 November 2026.",
+  "text": "Science Academies SRFP closed on 30 Nov 2026 (announced 10 Sep 2026). The next call is not announced.",
+  "next_action": "Check the IAS site in September 2027."
+ }
+]

@@ -1,0 +1,24 @@
+{
+ "type": "expired",
+ "reference_date": "2026-08-01",
+ "fields": {
+  "deadline": [
+   {
+    "value": {
+     "date": "2026-09-30"
+    }
+   }
+  ],
+  "duration": [
+   {
+    "value": {
+     "weeks_min": 8,
+     "weeks_max": 8
+    }
+   }
+  ]
+ },
+ "provenance": "synthetic-fixture",
+ "expect_posting": true,
+ "url": "https://careers.fixture.example/06_expired_deadline"
+}

@@ -1,0 +1,8 @@
+{
+ "type": "failed-retrieval",
+ "retrieval_outcome": "blocked",
+ "expect_posting": false,
+ "fields": {},
+ "provenance": "synthetic-fixture",
+ "url": "https://careers.fixture.example/13_failed_retrieval"
+}

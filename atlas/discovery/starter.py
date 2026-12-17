@@ -1,0 +1,32 @@
+"""A small starter set of OFFICIAL public job boards, so discovery works on a fresh install without hand-configuring sources.
+
+These are the vendors' own public board APIs (Greenhouse, Lever, Ashby) for organisations whose board tokens are widely used.
+Nothing here is a result: the tokens are only where to LOOK. A wrong or retired token produces a recorded 404, never a made-up
+posting, and a board with no internship-titled posting legitimately yields nothing. The tokens could not be checked from the
+build sandbox (no network there); the first run on a connected device is what verifies them."""
+from __future__ import annotations
+
+from sqlalchemy import select
+from sqlalchemy.orm import Session
+
+from .. import models as m
+
+STARTER = [
+    ("greenhouse", "Anthropic (Greenhouse)", {"board": "anthropic", "company_name": "Anthropic", "website": "https://www.anthropic.com"}),
+    ("greenhouse", "Google DeepMind (Greenhouse)", {"board": "deepmind", "company_name": "Google DeepMind", "website": "https://deepmind.google"}),
+    ("greenhouse", "SpaceX (Greenhouse)", {"board": "spacex", "company_name": "SpaceX", "website": "https://www.spacex.com"}),
+    ("lever", "Palantir (Lever)", {"company": "palantir", "company_name": "Palantir", "website": "https://www.palantir.com"}),
+    ("ashby", "OpenAI (Ashby)", {"board": "openai", "company_name": "OpenAI", "website": "https://openai.com"}),
+]
+
+
+def seed_starter(db: Session, user_id: int) -> int:
+    """Add any starter source the user does not already have. Idempotent; never removes or edits anything. Returns how many were added."""
+    have = set(db.scalars(select(m.Source.name).where(m.Source.user_id == user_id)))
+    n = 0
+    for kind, name, cfg in STARTER:
+        if name not in have:
+            db.add(m.Source(user_id=user_id, kind=kind, name=name, config=dict(cfg)))
+            n += 1
+    db.flush()
+    return n
