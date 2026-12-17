@@ -1,5 +1,347 @@
 [
  {
+  "at": "2026-12-17T13:15:21.677224+00:00",
+  "url": "https://maher.ac.in/international-students-cell/international-delegations-visit/",
+  "host": "maher.ac.in",
+  "outcome": "ok",
+  "http": 200,
+  "detail": "",
+  "live": true
+ },
+ {
+  "at": "2026-12-17T13:15:19.612355+00:00",
+  "url": "https://maher.ac.in/international-students-cell/",
+  "host": "maher.ac.in",
+  "outcome": "ok",
+  "http": 200,
+  "detail": "",
+  "live": true
+ },
+ {
+  "at": "2026-12-17T13:15:16.541035+00:00",
+  "url": "https://www.chitkara.edu.in/international/",
+  "host": "www.chitkara.edu.in",
+  "outcome": "ok",
+  "http": 200,
+  "detail": "",
+  "live": true
+ },
+ {
+  "at": "2026-12-17T13:15:15.080267+00:00",
+  "url": "https://www.chitkara.edu.in/online/online-mba-in-international-finance-accounting-with-acca/",
+  "host": "www.chitkara.edu.in",
+  "outcome": "ok",
+  "http": 200,
+  "detail": "",
+  "live": true
+ },
+ {
+  "at": "2026-12-17T13:15:11.843571+00:00",
+  "url": "https://www.vit.edu/ICIP2027/",
+  "host": "www.vit.edu",
+  "outcome": "ok",
+  "http": 200,
+  "detail": "",
+  "live": true
+ },
+ {
+  "at": "2026-12-17T13:15:09.900583+00:00",
+  "url": "https://www.vit.edu/international-relations/",
+  "host": "www.vit.edu",
+  "outcome": "ok",
+  "http": 200,
+  "detail": "",
+  "live": true
+ },
+ {
+  "at": "2026-12-17T13:15:05.696462+00:00",
+  "url": "https://www.psgcas.ac.in/career/",
+  "host": "www.psgcas.ac.in",
+  "outcome": "ok",
+  "http": 200,
+  "detail": "",
+  "live": true
+ },
+ {
+  "at": "2026-12-17T13:15:03.392086+00:00",
+  "url": "https://laudea.psgcas.ac.in",
+  "host": "laudea.psgcas.ac.in",
+  "outcome": "ok",
+  "http": 200,
+  "detail": "",
+  "live": true
+ },
+ {
+  "at": "2026-12-17T13:15:01.061184+00:00",
+  "url": "https://sju.ac.in/career/",
+  "host": "sju.ac.in",
+  "outcome": "ok",
+  "http": 200,
+  "detail": "",
+  "live": true
+ },
+ {
+  "at": "2026-12-17T13:14:35.566566+00:00",
+  "url": "https://admissions.sju.ac.in/",
+  "host": "admissions.sju.ac.in",
+  "outcome": "robots",
+  "http": null,
+  "detail": "robots: https://admissions.sju.ac.in/ disallowed by robots.txt",
+  "live": true
+ },
+ {
+  "at": "2026-12-17T13:14:34.276382+00:00",
+  "url": "https://io.unp.ac.id/",
+  "host": "io.unp.ac.id",
+  "outcome": "network",
+  "http": null,
+  "detail": "network: robots.txt for io.unp.ac.id could not be fetched (network: https://io.unp.ac.id/robots.txt: timed out); nothing was retrieved",
+  "live": true
+ },
+ {
+  "at": "2026-12-17T13:13:30.670113+00:00",
+  "url": "https://www.unp.ac.id/unp-resmi-tutup-international-pre-service-teaching-program-mahasiswa-the-philippines-normal-university/",
+  "host": "www.unp.ac.id",
+  "outcome": "ok",
+  "http": 200,
+  "detail": "",
+  "live": true
+ },
+ {
+  "at": "2026-12-17T13:13:26.692121+00:00",
+  "url": "http://international.ase.ro/",
+  "host": "international.ase.ro",
+  "outcome": "ok",
+  "http": 200,
+  "detail": "",
+  "live": true
+ },
+ {
+  "at": "2026-12-17T13:13:15.615887+00:00",
+  "url": "https://resurseumane.ase.ro/legislatie-interna-asea/",
+  "host": "resurseumane.ase.ro",
+  "outcome": "ok",
+  "http": 200,
+  "detail": "",
+  "live": true
+ },
+ {
+  "at": "2026-12-17T13:13:12.592485+00:00",
+  "url": "https://www.uibk.ac.at/international/",
+  "host": "www.uibk.ac.at",
+  "outcome": "ok",
+  "http": 200,
+  "detail": "",
+  "live": true
+ },
+ {
+  "at": "2026-12-17T13:13:08.946246+00:00",
+  "url": "https://www.uibk.ac.at/de/international/",
+  "host": "www.uibk.ac.at",
+  "outcome": "ok",
+  "http": 200,
+  "detail": "",
+  "live": true
+ },
+ {
+  "at": "2026-12-17T13:13:05.575206+00:00",
+  "url": "https://www.bam.ac.ir/download_category/student-services/",
+  "host": "www.bam.ac.ir",
+  "outcome": "ok",
+  "http": 200,
+  "detail": "",
+  "live": true
+ },
+ {
+  "at": "2026-12-17T13:12:58.138006+00:00",
+  "url": "https://www.bam.ac.ir/presidency-and-offices/presidential-and-international-office/",
+  "host": "www.bam.ac.ir",
+  "outcome": "ok",
+  "http": 200,
+  "detail": "",
+  "live": true
+ },
+ {
+  "at": "2026-12-17T13:12:55.024249+00:00",
+  "url": "https://english.semnan.ac.ir/-Manager-of-International-Scientific-Collaborations-Office",
+  "host": "english.semnan.ac.ir",
+  "outcome": "ok",
+  "http": 200,
+  "detail": "",
+  "live": true
+ },
+ {
+  "at": "2026-12-17T13:12:53.050235+00:00",
+  "url": "https://english.semnan.ac.ir/Semnan-University-International-Students-Office",
+  "host": "english.semnan.ac.ir",
+  "outcome": "ok",
+  "http": 200,
+  "detail": "",
+  "live": true
+ },
+ {
+  "at": "2026-12-17T13:12:50.095191+00:00",
+  "url": "https://www.rrcat.gov.in/hrd/ProjectWork_Training_Opper.html",
+  "host": "www.rrcat.gov.in",
+  "outcome": "ok",
+  "http": 200,
+  "detail": "",
+  "live": true
+ },
+ {
+  "at": "2026-12-17T13:12:47.033536+00:00",
+  "url": "https://www.cict2026.iiitk.ac.in/",
+  "host": "www.cict2026.iiitk.ac.in",
+  "outcome": "ok",
+  "http": 200,
+  "detail": "",
+  "live": true
+ },
+ {
+  "at": "2026-12-17T13:12:44.895515+00:00",
+  "url": "https://iiitk.ac.in/Project-Recruitments/page",
+  "host": "iiitk.ac.in",
+  "outcome": "ok",
+  "http": 200,
+  "detail": "",
+  "live": true
+ },
+ {
+  "at": "2026-12-17T13:12:42.613441+00:00",
+  "url": "https://www.taibahu.edu.sa/e-service/e-recruitment-system",
+  "host": "www.taibahu.edu.sa",
+  "outcome": "ok",
+  "http": 200,
+  "detail": "",
+  "live": true
+ },
+ {
+  "at": "2026-12-17T13:12:41.794080+00:00",
+  "url": "https://www.taibahu.edu.sa/admission-and-study/admission/international-student-admissions",
+  "host": "www.taibahu.edu.sa",
+  "outcome": "ok",
+  "http": 200,
+  "detail": "",
+  "live": true
+ },
+ {
+  "at": "2026-12-17T13:12:25.517475+00:00",
+  "url": "https://www.upv.es/entidades/vpec/acreditaciones-internacionales/",
+  "host": "www.upv.es",
+  "outcome": "ok",
+  "http": 200,
+  "detail": "",
+  "live": true
+ },
+ {
+  "at": "2026-12-17T13:12:23.591319+00:00",
+  "url": "https://www.upv.es/admision/internacional/",
+  "host": "www.upv.es",
+  "outcome": "ok",
+  "http": 200,
+  "detail": "",
+  "live": true
+ },
+ {
+  "at": "2026-12-17T13:12:06.318353+00:00",
+  "url": "https://api.lever.co/v0/postings/palantir?mode=json",
+  "host": "api.lever.co",
+  "outcome": "ok",
+  "http": 200,
+  "detail": "312 postings on the board; 48 internship-titled kept",
+  "live": true
+ },
+ {
+  "at": "2026-12-17T13:12:02.718358+00:00",
+  "url": "https://boards-api.greenhouse.io/v1/boards/spacex/jobs?content=true",
+  "host": "boards-api.greenhouse.io",
+  "outcome": "ok",
+  "http": 200,
+  "detail": "3561 postings on the board; 21 internship-titled kept",
+  "live": true
+ },
+ {
+  "at": "2026-12-17T13:11:42.300334+00:00",
+  "url": "https://boards-api.greenhouse.io/v1/boards/anthropic/jobs?content=true",
+  "host": "boards-api.greenhouse.io",
+  "outcome": "ok",
+  "http": 200,
+  "detail": "719 postings on the board; 0 internship-titled kept",
+  "live": true
+ },
+ {
+  "at": "2026-12-17T13:11:35.982394+00:00",
+  "url": "https://maher.ac.in/",
+  "host": "maher.ac.in",
+  "outcome": "ok",
+  "http": 200,
+  "detail": "",
+  "live": true
+ },
+ {
+  "at": "2026-12-17T13:11:32.222531+00:00",
+  "url": "https://www.chitkara.edu.in",
+  "host": "www.chitkara.edu.in",
+  "outcome": "ok",
+  "http": 200,
+  "detail": "",
+  "live": true
+ },
+ {
+  "at": "2026-12-17T13:11:28.604569+00:00",
+  "url": "https://www.vit.edu",
+  "host": "www.vit.edu",
+  "outcome": "ok",
+  "http": 200,
+  "detail": "",
+  "live": true
+ },
+ {
+  "at": "2026-12-17T13:11:23.491036+00:00",
+  "url": "https://www.psgcas.ac.in",
+  "host": "www.psgcas.ac.in",
+  "outcome": "ok",
+  "http": 200,
+  "detail": "",
+  "live": true
+ },
+ {
+  "at": "2026-12-17T13:11:19.975711+00:00",
+  "url": "https://vnrvjiet.ac.in",
+  "host": "vnrvjiet.ac.in",
+  "outcome": "ok",
+  "http": 200,
+  "detail": "",
+  "live": true
+ },
+ {
+  "at": "2026-12-17T13:11:15.022534+00:00",
+  "url": "https://sju.ac.in/",
+  "host": "sju.ac.in",
+  "outcome": "ok",
+  "http": 200,
+  "detail": "",
+  "live": true
+ },
+ {
+  "at": "2026-12-17T13:10:48.178360+00:00",
+  "url": "https://tnau.ac.in",
+  "host": "tnau.ac.in",
+  "outcome": "network",
+  "http": null,
+  "detail": "network: robots.txt for tnau.ac.in could not be fetched (network: https://tnau.ac.in/robots.txt: timed out); nothing was retrieved",
+  "live": true
+ },
+ {
+  "at": "2026-12-17T13:09:42.950471+00:00",
+  "url": "https://www.unp.ac.id",
+  "host": "www.unp.ac.id",
+  "outcome": "ok",
+  "http": 200,
+  "detail": "",
+  "live": true
+ },
+ {
   "at": "2026-12-17T06:16:23.143441+00:00",
   "url": "http://international.ase.ro/",
   "host": "international.ase.ro",
