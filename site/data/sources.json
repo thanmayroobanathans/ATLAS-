@@ -1,0 +1,47 @@
+[
+ {
+  "name": "Anthropic (Greenhouse)",
+  "kind": "greenhouse",
+  "url": "anthropic",
+  "company": "Anthropic",
+  "found_via": "starter set",
+  "last_run_at": "2026-12-17T05:15:18.957101+00:00",
+  "last_status": "network: robots.txt for boards-api.greenhouse.io could not be fetched (network: https://boards-api.greenhouse.io/robots.txt: Error -3 while decompressing data: incorrect header check); nothing was retrieved"
+ },
+ {
+  "name": "Google DeepMind (Greenhouse)",
+  "kind": "greenhouse",
+  "url": "deepmind",
+  "company": "Google DeepMind",
+  "found_via": "starter set",
+  "last_run_at": "2026-12-17T05:15:18.958939+00:00",
+  "last_status": "network: robots.txt for boards-api.greenhouse.io could not be fetched (network: https://boards-api.greenhouse.io/robots.txt: Error -3 while decompressing data: incorrect header check); nothing was retrieved"
+ },
+ {
+  "name": "SpaceX (Greenhouse)",
+  "kind": "greenhouse",
+  "url": "spacex",
+  "company": "SpaceX",
+  "found_via": "starter set",
+  "last_run_at": "2026-12-17T05:15:18.959784+00:00",
+  "last_status": "network: robots.txt for boards-api.greenhouse.io could not be fetched (network: https://boards-api.greenhouse.io/robots.txt: Error -3 while decompressing data: incorrect header check); nothing was retrieved"
+ },
+ {
+  "name": "Palantir (Lever)",
+  "kind": "lever",
+  "url": "palantir",
+  "company": "Palantir",
+  "found_via": "starter set",
+  "last_run_at": "2026-12-17T05:15:28.669780+00:00",
+  "last_status": "network: https://api.lever.co/v0/postings/palantir?mode=json: Error -3 while decompressing data: incorrect header check"
+ },
+ {
+  "name": "OpenAI (Ashby)",
+  "kind": "ashby",
+  "url": "openai",
+  "company": "OpenAI",
+  "found_via": "starter set",
+  "last_run_at": "2026-12-17T05:15:28.805165+00:00",
+  "last_status": "robots: https://api.ashbyhq.com/posting-api/job-board/openai disallowed by robots.txt"
+ }
+]

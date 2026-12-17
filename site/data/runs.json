@@ -1,0 +1,50 @@
+[
+ {
+  "started_at": "2026-12-17T05:15:15.833624+00:00",
+  "topic": "",
+  "where": "GitHub Actions",
+  "found": 0,
+  "new": 0,
+  "updated": 0,
+  "errors": {
+   "Anthropic (Greenhouse)": "network: robots.txt for boards-api.greenhouse.io could not be fetched (network: https://boards-api.greenhouse.io/robots.txt: Error -3 while decompressing data: incorrect header check); nothing was retrieved",
+   "Google DeepMind (Greenhouse)": "network: robots.txt for boards-api.greenhouse.io could not be fetched (network: https://boards-api.greenhouse.io/robots.txt: Error -3 while decompressing data: incorrect header check); nothing was retrieved",
+   "SpaceX (Greenhouse)": "network: robots.txt for boards-api.greenhouse.io could not be fetched (network: https://boards-api.greenhouse.io/robots.txt: Error -3 while decompressing data: incorrect header check); nothing was retrieved",
+   "Palantir (Lever)": "network: https://api.lever.co/v0/postings/palantir?mode=json: Error -3 while decompressing data: incorrect header check",
+   "OpenAI (Ashby)": "robots: https://api.ashbyhq.com/posting-api/job-board/openai disallowed by robots.txt"
+  },
+  "sources": {
+   "Anthropic (Greenhouse)": {
+    "found": 0,
+    "new": 0,
+    "updated": 0,
+    "error": "network: robots.txt for boards-api.greenhouse.io could not be fetched (network: https://boards-api.greenhouse.io/robots.txt: Error -3 while decompressing data: incorrect header check); nothing was retrieved"
+   },
+   "Google DeepMind (Greenhouse)": {
+    "found": 0,
+    "new": 0,
+    "updated": 0,
+    "error": "network: robots.txt for boards-api.greenhouse.io could not be fetched (network: https://boards-api.greenhouse.io/robots.txt: Error -3 while decompressing data: incorrect header check); nothing was retrieved"
+   },
+   "SpaceX (Greenhouse)": {
+    "found": 0,
+    "new": 0,
+    "updated": 0,
+    "error": "network: robots.txt for boards-api.greenhouse.io could not be fetched (network: https://boards-api.greenhouse.io/robots.txt: Error -3 while decompressing data: incorrect header check); nothing was retrieved"
+   },
+   "Palantir (Lever)": {
+    "found": 0,
+    "new": 0,
+    "updated": 0,
+    "error": "network: https://api.lever.co/v0/postings/palantir?mode=json: Error -3 while decompressing data: incorrect header check"
+   },
+   "OpenAI (Ashby)": {
+    "found": 0,
+    "new": 0,
+    "updated": 0,
+    "error": "robots: https://api.ashbyhq.com/posting-api/job-board/openai disallowed by robots.txt"
+   }
+  },
+  "finished_at": "2026-12-17T05:15:28.805961+00:00"
+ }
+]
