@@ -1,5 +1,5 @@
 .env
-data/
+/data/
 graphify/
 graphify-out/
 __pycache__/
