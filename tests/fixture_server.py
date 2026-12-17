@@ -67,6 +67,11 @@ def make_server():
                 return self._send(302, "", extra={"Location": f"http://localhost:{self.server.server_port}/site/"})
             if p in self.server.pages:
                 return self._send(200, self.server.pages[p], "text/html")
+            if p == "/gz/v1/boards/gz/jobs":   # real job boards answer gzip-compressed
+                import gzip
+                data = gzip.compress(json.dumps(GH).replace("HOST", f"127.0.0.1:{self.server.server_port}").encode())
+                self.send_response(200); self.send_header("Content-Type", "application/json"); self.send_header("Content-Encoding", "gzip")
+                self.send_header("Content-Length", str(len(data))); self.end_headers(); self.wfile.write(data); return
             if p == "/redir":
                 return self._send(302, "", extra={"Location": "/careers"})
             code, body, ctype = routes.get(p, (404, "nope", "text/plain"))

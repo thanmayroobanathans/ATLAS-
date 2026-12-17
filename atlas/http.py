@@ -104,7 +104,8 @@ class Fetcher:
                             body += chunk
                             if len(body) > (max_bytes or settings.max_response_bytes):
                                 raise FetchError("toolarge", url)
-                        resp = httpx.Response(r.status_code, headers=r.headers, content=body, request=r.request)
+                        hdrs = [(k, v) for k, v in r.headers.multi_items() if k.lower() not in ("content-encoding", "content-length", "transfer-encoding")]
+                        resp = httpx.Response(r.status_code, headers=hdrs, content=body, request=r.request)   # body is already decoded: drop the encoding header or it is gunzipped twice
                     if resp.status_code in (429, 503) and attempt < settings.http_retries:
                         time.sleep(min(2 ** attempt, 5) * (1 if settings.crawl_delay_seconds else 0))
                         continue

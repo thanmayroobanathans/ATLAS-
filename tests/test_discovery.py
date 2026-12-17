@@ -341,3 +341,11 @@ def test_multi_megabyte_board_is_read_and_only_internship_postings_are_stored_as
         att = db.scalar(select(m.FetchAttempt).where(m.FetchAttempt.url.like("%/boards/big/jobs%")))
         assert att.outcome == "ok" and "1301 postings" in att.detail and att.snapshot_id == snap.id
         assert db.scalar(select(func.count()).select_from(m.OpportunityRequirement)) > 0
+
+
+def test_gzip_compressed_board_is_read(srv):
+    """Regression from the first real GitHub Actions run: every real board answers gzip, and ATLAS decoded it twice ('incorrect header check')."""
+    uid = mk_user()
+    add_src(uid, "greenhouse", "gz", {"board": "gz", "api_base": srv.base + "/gz", "company_name": "Gz"})
+    r = run(uid)
+    assert not r["errors"] and r["found"] == 2, r
