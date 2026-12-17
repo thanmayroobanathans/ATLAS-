@@ -48,7 +48,7 @@ class Settings:
     crawl_delay_seconds: float = float(os.getenv("ATLAS_CRAWL_DELAY", "2.0"))
     http_timeout: float = float(os.getenv("ATLAS_HTTP_TIMEOUT", "20"))
     http_retries: int = int(os.getenv("ATLAS_HTTP_RETRIES", "2"))
-    max_board_bytes: int = int(os.getenv("ATLAS_MAX_BOARD_BYTES", str(15_000_000)))   # job-board APIs return every posting of a company (real boards: 3.7-4 MB)
+    max_board_bytes: int = int(os.getenv("ATLAS_MAX_BOARD_BYTES", str(60_000_000)))   # job-board APIs return every posting of a company (real boards: 3.7-4 MB)
     max_response_bytes: int = int(os.getenv("ATLAS_MAX_RESPONSE_BYTES", str(3_000_000)))
 
     # Local LLM (optional). Everything works deterministically without it.

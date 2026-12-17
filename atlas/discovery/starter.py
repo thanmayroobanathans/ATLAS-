@@ -14,10 +14,12 @@ from .. import models as m
 
 STARTER = [
     ("greenhouse", "Anthropic (Greenhouse)", {"board": "anthropic", "company_name": "Anthropic", "website": "https://www.anthropic.com"}),
-    ("greenhouse", "Google DeepMind (Greenhouse)", {"board": "deepmind", "company_name": "Google DeepMind", "website": "https://deepmind.google"}),
     ("greenhouse", "SpaceX (Greenhouse)", {"board": "spacex", "company_name": "SpaceX", "website": "https://www.spacex.com"}),
     ("lever", "Palantir (Lever)", {"company": "palantir", "company_name": "Palantir", "website": "https://www.palantir.com"}),
 ]
+
+# Removed after the first real run: kept in the database for the record, but switched off so they stop failing every day.
+RETIRED = {"Google DeepMind (Greenhouse)": "board token returned HTTP 404", "OpenAI (Ashby)": "robots.txt disallows the Ashby posting API"}
 
 
 def seed_starter(db: Session, user_id: int) -> int:
@@ -28,5 +30,8 @@ def seed_starter(db: Session, user_id: int) -> int:
         if name not in have:
             db.add(m.Source(user_id=user_id, kind=kind, name=name, config=dict(cfg)))
             n += 1
+    for src in db.scalars(select(m.Source).where(m.Source.user_id == user_id, m.Source.name.in_(list(RETIRED)), m.Source.enabled.is_(True))):
+        src.enabled = False
+        src.last_status = f"switched off: {RETIRED[src.name]}"
     db.flush()
     return n
