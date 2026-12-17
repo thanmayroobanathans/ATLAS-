@@ -27,12 +27,17 @@ PUBLIC_EMAIL = "public-discovery@atlas.invalid"
 
 def main() -> int:
     ap = argparse.ArgumentParser()
-    ap.add_argument("--topic", default="", help="free text; finds organisations working on it and reads their official careers pages")
+    ap.add_argument("--topic", action="append", default=[], help="free text; finds organisations working on it and reads their official careers pages")
     ap.add_argument("--db", default="public-data/atlas.db")
     ap.add_argument("--out", default="site/data")
     ap.add_argument("--no-starter", action="store_true", help="do not add the built-in starter job boards")
     ap.add_argument("--export-only", action="store_true")
+    ap.add_argument("--topics-file", default="topics.txt", help="standing topics, one per line, searched when no --topic is given")
     a = ap.parse_args()
+    topics = [t.strip() for t in a.topic if t.strip()]
+    tf = ROOT / a.topics_file
+    if not topics and tf.exists():
+        topics = [ln.strip() for ln in tf.read_text(encoding="utf-8").splitlines() if ln.strip() and not ln.startswith("#")]
 
     db_path = Path(a.db).resolve()
     db_path.parent.mkdir(parents=True, exist_ok=True)
@@ -62,12 +67,18 @@ def main() -> int:
         if not a.no_starter and not a.export_only:
             seed_starter(db, uid)
 
-    run = {"started_at": datetime.now(timezone.utc).isoformat(), "topic": a.topic.strip(), "where": "GitHub Actions" if os.getenv("GITHUB_ACTIONS") else "local"}
+    run = {"started_at": datetime.now(timezone.utc).isoformat(), "topic": "; ".join(topics), "where": "GitHub Actions" if os.getenv("GITHUB_ACTIONS") else "local"}
     if not a.export_only:
-        if a.topic.strip():
+        if topics:
             from atlas.discovery.topic import expand
-            with dbm.session_scope() as db:
-                run["topic_expansion"] = expand(db, uid, parse_instruction(a.topic))
+            agg = {"orgs_found": 0, "sources_added": 0, "no_website": 0, "no_careers_link": 0, "errors": []}
+            for t in topics:
+                with dbm.session_scope() as db:
+                    e = expand(db, uid, parse_instruction(t))
+                for k in ("orgs_found", "sources_added", "no_website", "no_careers_link"):
+                    agg[k] += e[k]
+                agg["errors"] += [f"{t}: {x}" for x in e["errors"]]
+            run["topic_expansion"] = agg
         with dbm.session_scope() as db:
             r = run_discovery(db, uid)
         run.update(found=r["found"], new=r["new"], updated=r["updated"], errors=r["errors"],

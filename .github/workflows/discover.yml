@@ -11,7 +11,7 @@ on:
     - cron: "17 2 * * *"      # daily, 07:47 India time
   push:
     branches: [main]
-    paths: ["atlas/**", "scripts/gh_discover.py", "site/index.html", ".github/workflows/discover.yml"]
+    paths: ["atlas/**", "topics.txt", "scripts/gh_discover.py", "site/index.html", ".github/workflows/discover.yml"]
 
 permissions:
   contents: write
@@ -38,7 +38,7 @@ jobs:
         env:
           TOPIC: ${{ github.event.inputs.topic }}
           ATLAS_DATA_DIR: ${{ runner.temp }}/atlas-data
-        run: python scripts/gh_discover.py --topic "$TOPIC" --db public-data/atlas.db --out site/data
+        run: python scripts/gh_discover.py ${TOPIC:+--topic "$TOPIC"} --db public-data/atlas.db --out site/data
       - name: Save results to the repository (so they persist between runs)
         run: |
           git config user.name "atlas-discovery[bot]"

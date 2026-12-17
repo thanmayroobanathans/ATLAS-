@@ -1,0 +1,3 @@
+# Standing topics: searched on every scheduled run (one per line). A manual run with a typed topic searches only that topic.
+perovskite solar cell research internship
+thin film materials research internship
