@@ -1,5 +1,35 @@
 [
  {
+  "started_at": "2026-12-17T05:26:27.500773+00:00",
+  "topic": "",
+  "where": "GitHub Actions",
+  "found": 69,
+  "new": 21,
+  "updated": 48,
+  "errors": {},
+  "sources": {
+   "Anthropic (Greenhouse)": {
+    "found": 0,
+    "new": 0,
+    "updated": 0,
+    "error": ""
+   },
+   "SpaceX (Greenhouse)": {
+    "found": 21,
+    "new": 21,
+    "updated": 0,
+    "error": ""
+   },
+   "Palantir (Lever)": {
+    "found": 48,
+    "new": 0,
+    "updated": 48,
+    "error": ""
+   }
+  },
+  "finished_at": "2026-12-17T05:27:09.315938+00:00"
+ },
+ {
   "started_at": "2026-12-17T05:22:34.334265+00:00",
   "topic": "",
   "where": "GitHub Actions",
