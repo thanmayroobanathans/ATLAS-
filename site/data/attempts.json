@@ -1,6 +1,6 @@
 [
  {
-  "at": "2026-12-17T05:48:09.081109+00:00",
+  "at": "2026-12-17T06:05:11.303746+00:00",
   "url": "https://www.bam.ac.ir/download_category/student-services/",
   "host": "www.bam.ac.ir",
   "outcome": "ok",
@@ -9,7 +9,7 @@
   "live": true
  },
  {
-  "at": "2026-12-17T05:48:02.732171+00:00",
+  "at": "2026-12-17T06:05:09.325216+00:00",
   "url": "https://www.bam.ac.ir/presidency-and-offices/presidential-and-international-office/",
   "host": "www.bam.ac.ir",
   "outcome": "ok",
@@ -18,7 +18,7 @@
   "live": true
  },
  {
-  "at": "2026-12-17T05:47:15.897505+00:00",
+  "at": "2026-12-17T06:05:06.449288+00:00",
   "url": "https://english.semnan.ac.ir/-Manager-of-International-Scientific-Collaborations-Office",
   "host": "english.semnan.ac.ir",
   "outcome": "ok",
@@ -27,7 +27,7 @@
   "live": true
  },
  {
-  "at": "2026-12-17T05:47:13.841489+00:00",
+  "at": "2026-12-17T06:05:04.462681+00:00",
   "url": "https://english.semnan.ac.ir/Semnan-University-International-Students-Office",
   "host": "english.semnan.ac.ir",
   "outcome": "ok",
@@ -36,7 +36,7 @@
   "live": true
  },
  {
-  "at": "2026-12-17T05:47:10.872077+00:00",
+  "at": "2026-12-17T06:05:01.388739+00:00",
   "url": "https://www.rrcat.gov.in/hrd/ProjectWork_Training_Opper.html",
   "host": "www.rrcat.gov.in",
   "outcome": "ok",
@@ -45,7 +45,7 @@
   "live": true
  },
  {
-  "at": "2026-12-17T05:47:07.878406+00:00",
+  "at": "2026-12-17T06:04:58.484001+00:00",
   "url": "https://www.cict2026.iiitk.ac.in/",
   "host": "www.cict2026.iiitk.ac.in",
   "outcome": "ok",
@@ -54,7 +54,7 @@
   "live": true
  },
  {
-  "at": "2026-12-17T05:47:05.614801+00:00",
+  "at": "2026-12-17T06:04:56.374332+00:00",
   "url": "https://iiitk.ac.in/Project-Recruitments/page",
   "host": "iiitk.ac.in",
   "outcome": "ok",
@@ -63,7 +63,7 @@
   "live": true
  },
  {
-  "at": "2026-12-17T05:47:03.159484+00:00",
+  "at": "2026-12-17T06:04:54.068056+00:00",
   "url": "https://www.taibahu.edu.sa/e-service/e-recruitment-system",
   "host": "www.taibahu.edu.sa",
   "outcome": "ok",
@@ -72,7 +72,7 @@
   "live": true
  },
  {
-  "at": "2026-12-17T05:47:01.525178+00:00",
+  "at": "2026-12-17T06:04:52.241122+00:00",
   "url": "https://www.taibahu.edu.sa/admission-and-study/admission/international-student-admissions",
   "host": "www.taibahu.edu.sa",
   "outcome": "ok",
@@ -81,7 +81,7 @@
   "live": true
  },
  {
-  "at": "2026-12-17T05:46:57.552038+00:00",
+  "at": "2026-12-17T06:04:48.813256+00:00",
   "url": "https://www.upv.es/entidades/vpec/acreditaciones-internacionales/",
   "host": "www.upv.es",
   "outcome": "ok",
@@ -90,7 +90,7 @@
   "live": true
  },
  {
-  "at": "2026-12-17T05:46:55.456526+00:00",
+  "at": "2026-12-17T06:04:46.959637+00:00",
   "url": "https://www.upv.es/admision/internacional/",
   "host": "www.upv.es",
   "outcome": "ok",
@@ -99,7 +99,7 @@
   "live": true
  },
  {
-  "at": "2026-12-17T05:46:36.772225+00:00",
+  "at": "2026-12-17T06:04:28.219600+00:00",
   "url": "https://api.lever.co/v0/postings/palantir?mode=json",
   "host": "api.lever.co",
   "outcome": "ok",
@@ -108,16 +108,16 @@
   "live": true
  },
  {
-  "at": "2026-12-17T05:46:33.267922+00:00",
+  "at": "2026-12-17T06:04:24.579245+00:00",
   "url": "https://boards-api.greenhouse.io/v1/boards/spacex/jobs?content=true",
   "host": "boards-api.greenhouse.io",
   "outcome": "ok",
   "http": 200,
-  "detail": "3545 postings on the board; 21 internship-titled kept",
+  "detail": "3551 postings on the board; 21 internship-titled kept",
   "live": true
  },
  {
-  "at": "2026-12-17T05:46:12.086915+00:00",
+  "at": "2026-12-17T06:03:53.595623+00:00",
   "url": "https://boards-api.greenhouse.io/v1/boards/anthropic/jobs?content=true",
   "host": "boards-api.greenhouse.io",
   "outcome": "ok",
@@ -126,7 +126,7 @@
   "live": true
  },
  {
-  "at": "2026-12-17T05:46:05.288943+00:00",
+  "at": "2026-12-17T06:03:47.038198+00:00",
   "url": "https://www.bam.ac.ir",
   "host": "www.bam.ac.ir",
   "outcome": "ok",
@@ -135,7 +135,7 @@
   "live": true
  },
  {
-  "at": "2026-12-17T05:46:01.346656+00:00",
+  "at": "2026-12-17T06:03:43.835522+00:00",
   "url": "http://www.banasthali.org",
   "host": "www.banasthali.org",
   "outcome": "ok",
@@ -144,7 +144,7 @@
   "live": true
  },
  {
-  "at": "2026-12-17T05:45:58.799321+00:00",
+  "at": "2026-12-17T06:03:41.167208+00:00",
   "url": "https://english.semnan.ac.ir/",
   "host": "english.semnan.ac.ir",
   "outcome": "ok",
@@ -153,7 +153,7 @@
   "live": true
  },
  {
-  "at": "2026-12-17T05:45:55.313899+00:00",
+  "at": "2026-12-17T06:03:38.106783+00:00",
   "url": "https://msu.ru/en/",
   "host": "msu.ru",
   "outcome": "ok",
@@ -162,7 +162,7 @@
   "live": true
  },
  {
-  "at": "2026-12-17T05:45:52.555396+00:00",
+  "at": "2026-12-17T06:03:35.487990+00:00",
   "url": "https://mipt.ru/en/",
   "host": "mipt.ru",
   "outcome": "network",
@@ -171,7 +171,7 @@
   "live": true
  },
  {
-  "at": "2026-12-17T05:45:46.407193+00:00",
+  "at": "2026-12-17T06:03:30.095527+00:00",
   "url": "http://www.tobacco.gov.cn/html/",
   "host": "www.tobacco.gov.cn",
   "outcome": "network",
@@ -180,7 +180,7 @@
   "live": true
  },
  {
-  "at": "2026-12-17T05:45:36.046420+00:00",
+  "at": "2026-12-17T06:03:19.594996+00:00",
   "url": "https://umz.ac.ir",
   "host": "umz.ac.ir",
   "outcome": "network",
@@ -189,7 +189,7 @@
   "live": true
  },
  {
-  "at": "2026-12-17T05:44:30.645709+00:00",
+  "at": "2026-12-17T06:02:15.082672+00:00",
   "url": "https://nahrainuniv.edu.iq/",
   "host": "nahrainuniv.edu.iq",
   "outcome": "ok",
@@ -198,7 +198,7 @@
   "live": true
  },
  {
-  "at": "2026-12-17T05:44:25.503271+00:00",
+  "at": "2026-12-17T06:02:10.410625+00:00",
   "url": "https://www.rrcat.gov.in/",
   "host": "www.rrcat.gov.in",
   "outcome": "ok",
@@ -207,7 +207,7 @@
   "live": true
  },
  {
-  "at": "2026-12-17T05:44:21.872488+00:00",
+  "at": "2026-12-17T06:02:06.806947+00:00",
   "url": "https://iiitk.ac.in",
   "host": "iiitk.ac.in",
   "outcome": "ok",
@@ -216,7 +216,7 @@
   "live": true
  },
  {
-  "at": "2026-12-17T05:44:19.050368+00:00",
+  "at": "2026-12-17T06:02:04.261932+00:00",
   "url": "https://www.taibahu.edu.sa/",
   "host": "www.taibahu.edu.sa",
   "outcome": "ok",
@@ -225,7 +225,7 @@
   "live": true
  },
  {
-  "at": "2026-12-17T05:44:14.427275+00:00",
+  "at": "2026-12-17T06:02:00.612275+00:00",
   "url": "https://nahrainuniv.edu.iq/",
   "host": "nahrainuniv.edu.iq",
   "outcome": "ok",
@@ -234,7 +234,7 @@
   "live": true
  },
  {
-  "at": "2026-12-17T05:44:10.856381+00:00",
+  "at": "2026-12-17T06:01:57.348146+00:00",
   "url": "https://www.upv.es",
   "host": "www.upv.es",
   "outcome": "ok",
@@ -243,7 +243,7 @@
   "live": true
  },
  {
-  "at": "2026-12-17T05:44:07.393372+00:00",
+  "at": "2026-12-17T06:01:54.048225+00:00",
   "url": "https://univ-lome.tg/",
   "host": "univ-lome.tg",
   "outcome": "network",
@@ -252,7 +252,7 @@
   "live": true
  },
  {
-  "at": "2026-12-17T05:43:53.304465+00:00",
+  "at": "2026-12-17T06:01:48.186669+00:00",
   "url": "https://www.uobabylon.edu.iq",
   "host": "www.uobabylon.edu.iq",
   "outcome": "network",
@@ -261,7 +261,7 @@
   "live": true
  },
  {
-  "at": "2026-12-17T05:43:48.589659+00:00",
+  "at": "2026-12-17T06:01:43.582570+00:00",
   "url": "https://www.buet.ac.bd",
   "host": "www.buet.ac.bd",
   "outcome": "network",
