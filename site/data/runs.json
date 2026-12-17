@@ -1,5 +1,51 @@
 [
  {
+  "started_at": "2026-12-17T05:22:34.334265+00:00",
+  "topic": "",
+  "where": "GitHub Actions",
+  "found": 48,
+  "new": 48,
+  "updated": 0,
+  "errors": {
+   "Google DeepMind (Greenhouse)": "http: https://boards-api.greenhouse.io/v1/boards/deepmind/jobs?content=true returned HTTP 404",
+   "SpaceX (Greenhouse)": "toolarge: https://boards-api.greenhouse.io/v1/boards/spacex/jobs?content=true",
+   "OpenAI (Ashby)": "robots: https://api.ashbyhq.com/posting-api/job-board/openai disallowed by robots.txt"
+  },
+  "sources": {
+   "Anthropic (Greenhouse)": {
+    "found": 0,
+    "new": 0,
+    "updated": 0,
+    "error": ""
+   },
+   "Google DeepMind (Greenhouse)": {
+    "found": 0,
+    "new": 0,
+    "updated": 0,
+    "error": "http: https://boards-api.greenhouse.io/v1/boards/deepmind/jobs?content=true returned HTTP 404"
+   },
+   "SpaceX (Greenhouse)": {
+    "found": 0,
+    "new": 0,
+    "updated": 0,
+    "error": "toolarge: https://boards-api.greenhouse.io/v1/boards/spacex/jobs?content=true"
+   },
+   "Palantir (Lever)": {
+    "found": 48,
+    "new": 48,
+    "updated": 0,
+    "error": ""
+   },
+   "OpenAI (Ashby)": {
+    "found": 0,
+    "new": 0,
+    "updated": 0,
+    "error": "robots: https://api.ashbyhq.com/posting-api/job-board/openai disallowed by robots.txt"
+   }
+  },
+  "finished_at": "2026-12-17T05:23:02.337877+00:00"
+ },
+ {
   "started_at": "2026-12-17T05:15:15.833624+00:00",
   "topic": "",
   "where": "GitHub Actions",

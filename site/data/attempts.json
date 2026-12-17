@@ -1,5 +1,50 @@
 [
  {
+  "at": "2026-12-17T05:23:02.336073+00:00",
+  "url": "https://api.ashbyhq.com/posting-api/job-board/openai",
+  "host": "api.ashbyhq.com",
+  "outcome": "robots",
+  "http": null,
+  "detail": "robots: https://api.ashbyhq.com/posting-api/job-board/openai disallowed by robots.txt",
+  "live": true
+ },
+ {
+  "at": "2026-12-17T05:22:46.280035+00:00",
+  "url": "https://api.lever.co/v0/postings/palantir?mode=json",
+  "host": "api.lever.co",
+  "outcome": "ok",
+  "http": 200,
+  "detail": "312 postings on the board; 48 internship-titled kept",
+  "live": true
+ },
+ {
+  "at": "2026-12-17T05:22:43.948471+00:00",
+  "url": "https://boards-api.greenhouse.io/v1/boards/spacex/jobs?content=true",
+  "host": "boards-api.greenhouse.io",
+  "outcome": "toolarge",
+  "http": null,
+  "detail": "toolarge: https://boards-api.greenhouse.io/v1/boards/spacex/jobs?content=true",
+  "live": true
+ },
+ {
+  "at": "2026-12-17T05:22:41.266752+00:00",
+  "url": "https://boards-api.greenhouse.io/v1/boards/deepmind/jobs?content=true",
+  "host": "boards-api.greenhouse.io",
+  "outcome": "http",
+  "http": 404,
+  "detail": "http: https://boards-api.greenhouse.io/v1/boards/deepmind/jobs?content=true returned HTTP 404",
+  "live": true
+ },
+ {
+  "at": "2026-12-17T05:22:41.163991+00:00",
+  "url": "https://boards-api.greenhouse.io/v1/boards/anthropic/jobs?content=true",
+  "host": "boards-api.greenhouse.io",
+  "outcome": "ok",
+  "http": 200,
+  "detail": "719 postings on the board; 0 internship-titled kept",
+  "live": true
+ },
+ {
   "at": "2026-12-17T05:15:28.804832+00:00",
   "url": "https://api.ashbyhq.com/posting-api/job-board/openai",
   "host": "api.ashbyhq.com",
