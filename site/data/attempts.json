@@ -1,5 +1,275 @@
 [
  {
+  "at": "2026-12-17T05:48:09.081109+00:00",
+  "url": "https://www.bam.ac.ir/download_category/student-services/",
+  "host": "www.bam.ac.ir",
+  "outcome": "ok",
+  "http": 200,
+  "detail": "",
+  "live": true
+ },
+ {
+  "at": "2026-12-17T05:48:02.732171+00:00",
+  "url": "https://www.bam.ac.ir/presidency-and-offices/presidential-and-international-office/",
+  "host": "www.bam.ac.ir",
+  "outcome": "ok",
+  "http": 200,
+  "detail": "",
+  "live": true
+ },
+ {
+  "at": "2026-12-17T05:47:15.897505+00:00",
+  "url": "https://english.semnan.ac.ir/-Manager-of-International-Scientific-Collaborations-Office",
+  "host": "english.semnan.ac.ir",
+  "outcome": "ok",
+  "http": 200,
+  "detail": "",
+  "live": true
+ },
+ {
+  "at": "2026-12-17T05:47:13.841489+00:00",
+  "url": "https://english.semnan.ac.ir/Semnan-University-International-Students-Office",
+  "host": "english.semnan.ac.ir",
+  "outcome": "ok",
+  "http": 200,
+  "detail": "",
+  "live": true
+ },
+ {
+  "at": "2026-12-17T05:47:10.872077+00:00",
+  "url": "https://www.rrcat.gov.in/hrd/ProjectWork_Training_Opper.html",
+  "host": "www.rrcat.gov.in",
+  "outcome": "ok",
+  "http": 200,
+  "detail": "",
+  "live": true
+ },
+ {
+  "at": "2026-12-17T05:47:07.878406+00:00",
+  "url": "https://www.cict2026.iiitk.ac.in/",
+  "host": "www.cict2026.iiitk.ac.in",
+  "outcome": "ok",
+  "http": 200,
+  "detail": "",
+  "live": true
+ },
+ {
+  "at": "2026-12-17T05:47:05.614801+00:00",
+  "url": "https://iiitk.ac.in/Project-Recruitments/page",
+  "host": "iiitk.ac.in",
+  "outcome": "ok",
+  "http": 200,
+  "detail": "",
+  "live": true
+ },
+ {
+  "at": "2026-12-17T05:47:03.159484+00:00",
+  "url": "https://www.taibahu.edu.sa/e-service/e-recruitment-system",
+  "host": "www.taibahu.edu.sa",
+  "outcome": "ok",
+  "http": 200,
+  "detail": "",
+  "live": true
+ },
+ {
+  "at": "2026-12-17T05:47:01.525178+00:00",
+  "url": "https://www.taibahu.edu.sa/admission-and-study/admission/international-student-admissions",
+  "host": "www.taibahu.edu.sa",
+  "outcome": "ok",
+  "http": 200,
+  "detail": "",
+  "live": true
+ },
+ {
+  "at": "2026-12-17T05:46:57.552038+00:00",
+  "url": "https://www.upv.es/entidades/vpec/acreditaciones-internacionales/",
+  "host": "www.upv.es",
+  "outcome": "ok",
+  "http": 200,
+  "detail": "",
+  "live": true
+ },
+ {
+  "at": "2026-12-17T05:46:55.456526+00:00",
+  "url": "https://www.upv.es/admision/internacional/",
+  "host": "www.upv.es",
+  "outcome": "ok",
+  "http": 200,
+  "detail": "",
+  "live": true
+ },
+ {
+  "at": "2026-12-17T05:46:36.772225+00:00",
+  "url": "https://api.lever.co/v0/postings/palantir?mode=json",
+  "host": "api.lever.co",
+  "outcome": "ok",
+  "http": 200,
+  "detail": "312 postings on the board; 48 internship-titled kept",
+  "live": true
+ },
+ {
+  "at": "2026-12-17T05:46:33.267922+00:00",
+  "url": "https://boards-api.greenhouse.io/v1/boards/spacex/jobs?content=true",
+  "host": "boards-api.greenhouse.io",
+  "outcome": "ok",
+  "http": 200,
+  "detail": "3545 postings on the board; 21 internship-titled kept",
+  "live": true
+ },
+ {
+  "at": "2026-12-17T05:46:12.086915+00:00",
+  "url": "https://boards-api.greenhouse.io/v1/boards/anthropic/jobs?content=true",
+  "host": "boards-api.greenhouse.io",
+  "outcome": "ok",
+  "http": 200,
+  "detail": "719 postings on the board; 0 internship-titled kept",
+  "live": true
+ },
+ {
+  "at": "2026-12-17T05:46:05.288943+00:00",
+  "url": "https://www.bam.ac.ir",
+  "host": "www.bam.ac.ir",
+  "outcome": "ok",
+  "http": 200,
+  "detail": "",
+  "live": true
+ },
+ {
+  "at": "2026-12-17T05:46:01.346656+00:00",
+  "url": "http://www.banasthali.org",
+  "host": "www.banasthali.org",
+  "outcome": "ok",
+  "http": 200,
+  "detail": "",
+  "live": true
+ },
+ {
+  "at": "2026-12-17T05:45:58.799321+00:00",
+  "url": "https://english.semnan.ac.ir/",
+  "host": "english.semnan.ac.ir",
+  "outcome": "ok",
+  "http": 200,
+  "detail": "",
+  "live": true
+ },
+ {
+  "at": "2026-12-17T05:45:55.313899+00:00",
+  "url": "https://msu.ru/en/",
+  "host": "msu.ru",
+  "outcome": "ok",
+  "http": 200,
+  "detail": "",
+  "live": true
+ },
+ {
+  "at": "2026-12-17T05:45:52.555396+00:00",
+  "url": "https://mipt.ru/en/",
+  "host": "mipt.ru",
+  "outcome": "network",
+  "http": null,
+  "detail": "network: robots.txt for mipt.ru could not be fetched (network: https://mipt.ru/robots.txt: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)); nothing was retrieved",
+  "live": true
+ },
+ {
+  "at": "2026-12-17T05:45:46.407193+00:00",
+  "url": "http://www.tobacco.gov.cn/html/",
+  "host": "www.tobacco.gov.cn",
+  "outcome": "network",
+  "http": null,
+  "detail": "network: robots.txt for www.tobacco.gov.cn could not be fetched (network: cannot resolve www.tobacco.gov.cn: [Errno -3] Temporary failure in name resolution); nothing was retrieved",
+  "live": true
+ },
+ {
+  "at": "2026-12-17T05:45:36.046420+00:00",
+  "url": "https://umz.ac.ir",
+  "host": "umz.ac.ir",
+  "outcome": "network",
+  "http": null,
+  "detail": "network: robots.txt for umz.ac.ir could not be fetched (network: https://umz.ac.ir/robots.txt: timed out); nothing was retrieved",
+  "live": true
+ },
+ {
+  "at": "2026-12-17T05:44:30.645709+00:00",
+  "url": "https://nahrainuniv.edu.iq/",
+  "host": "nahrainuniv.edu.iq",
+  "outcome": "ok",
+  "http": 200,
+  "detail": "",
+  "live": true
+ },
+ {
+  "at": "2026-12-17T05:44:25.503271+00:00",
+  "url": "https://www.rrcat.gov.in/",
+  "host": "www.rrcat.gov.in",
+  "outcome": "ok",
+  "http": 200,
+  "detail": "",
+  "live": true
+ },
+ {
+  "at": "2026-12-17T05:44:21.872488+00:00",
+  "url": "https://iiitk.ac.in",
+  "host": "iiitk.ac.in",
+  "outcome": "ok",
+  "http": 200,
+  "detail": "",
+  "live": true
+ },
+ {
+  "at": "2026-12-17T05:44:19.050368+00:00",
+  "url": "https://www.taibahu.edu.sa/",
+  "host": "www.taibahu.edu.sa",
+  "outcome": "ok",
+  "http": 200,
+  "detail": "",
+  "live": true
+ },
+ {
+  "at": "2026-12-17T05:44:14.427275+00:00",
+  "url": "https://nahrainuniv.edu.iq/",
+  "host": "nahrainuniv.edu.iq",
+  "outcome": "ok",
+  "http": 200,
+  "detail": "",
+  "live": true
+ },
+ {
+  "at": "2026-12-17T05:44:10.856381+00:00",
+  "url": "https://www.upv.es",
+  "host": "www.upv.es",
+  "outcome": "ok",
+  "http": 200,
+  "detail": "",
+  "live": true
+ },
+ {
+  "at": "2026-12-17T05:44:07.393372+00:00",
+  "url": "https://univ-lome.tg/",
+  "host": "univ-lome.tg",
+  "outcome": "network",
+  "http": null,
+  "detail": "network: robots.txt for univ-lome.tg could not be fetched (network: https://univ-lome.tg/robots.txt: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)); nothing was retrieved",
+  "live": true
+ },
+ {
+  "at": "2026-12-17T05:43:53.304465+00:00",
+  "url": "https://www.uobabylon.edu.iq",
+  "host": "www.uobabylon.edu.iq",
+  "outcome": "network",
+  "http": null,
+  "detail": "network: robots.txt for www.uobabylon.edu.iq could not be fetched (network: https://www.uobabylon.edu.iq/robots.txt: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)); nothing was retrieved",
+  "live": true
+ },
+ {
+  "at": "2026-12-17T05:43:48.589659+00:00",
+  "url": "https://www.buet.ac.bd",
+  "host": "www.buet.ac.bd",
+  "outcome": "network",
+  "http": null,
+  "detail": "network: robots.txt for www.buet.ac.bd could not be fetched (network: https://www.buet.ac.bd/robots.txt: illegal header line: bytearray(b'engine X: nginx')); nothing was retrieved",
+  "live": true
+ },
+ {
   "at": "2026-12-17T05:34:37.316688+00:00",
   "url": "https://www.bam.ac.ir/download_category/student-services/",
   "host": "www.bam.ac.ir",

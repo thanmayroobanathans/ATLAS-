@@ -5,7 +5,7 @@
   "url": "anthropic",
   "company": "Anthropic",
   "found_via": "starter set",
-  "last_run_at": "2026-12-17T05:32:39.326305+00:00",
+  "last_run_at": "2026-12-17T05:46:12.089708+00:00",
   "last_status": "ok: 0 found, 0 new"
  },
  {
@@ -23,7 +23,7 @@
   "url": "spacex",
   "company": "SpaceX",
   "found_via": "starter set",
-  "last_run_at": "2026-12-17T05:32:56.223800+00:00",
+  "last_run_at": "2026-12-17T05:46:34.299218+00:00",
   "last_status": "ok: 21 found, 0 new"
  },
  {
@@ -32,7 +32,7 @@
   "url": "palantir",
   "company": "Palantir",
   "found_via": "starter set",
-  "last_run_at": "2026-12-17T05:33:09.865398+00:00",
+  "last_run_at": "2026-12-17T05:46:52.213618+00:00",
   "last_status": "ok: 48 found, 0 new"
  },
  {
@@ -50,7 +50,7 @@
   "url": "https://www.upv.es/admision/internacional/",
   "company": "Universitat Politècnica de València",
   "found_via": "openalex topic search: perovskite solar cell research",
-  "last_run_at": "2026-12-17T05:33:12.846400+00:00",
+  "last_run_at": "2026-12-17T05:46:55.495877+00:00",
   "last_status": "ok: 0 found, 0 new"
  },
  {
@@ -59,7 +59,7 @@
   "url": "https://www.upv.es/entidades/vpec/acreditaciones-internacionales/",
   "company": "Universitat Politècnica de València",
   "found_via": "openalex topic search: perovskite solar cell research",
-  "last_run_at": "2026-12-17T05:33:14.842214+00:00",
+  "last_run_at": "2026-12-17T05:46:57.592115+00:00",
   "last_status": "ok: 0 found, 0 new"
  },
  {
@@ -68,7 +68,7 @@
   "url": "https://www.taibahu.edu.sa/admission-and-study/admission/international-student-admissions",
   "company": "Taibah University",
   "found_via": "openalex topic search: perovskite solar cell research",
-  "last_run_at": "2026-12-17T05:33:18.090486+00:00",
+  "last_run_at": "2026-12-17T05:47:01.592767+00:00",
   "last_status": "ok: 0 found, 0 new"
  },
  {
@@ -77,7 +77,7 @@
   "url": "https://www.taibahu.edu.sa/e-service/e-recruitment-system",
   "company": "Taibah University",
   "found_via": "openalex topic search: perovskite solar cell research",
-  "last_run_at": "2026-12-17T05:33:19.752939+00:00",
+  "last_run_at": "2026-12-17T05:47:03.234764+00:00",
   "last_status": "ok: 0 found, 0 new"
  },
  {
@@ -86,7 +86,7 @@
   "url": "https://iiitk.ac.in/Project-Recruitments/page",
   "company": "Indian Institute of Information Technology Design and Manufacturing, Kurnool",
   "found_via": "openalex topic search: perovskite solar cell research",
-  "last_run_at": "2026-12-17T05:33:22.053178+00:00",
+  "last_run_at": "2026-12-17T05:47:05.728956+00:00",
   "last_status": "ok: 0 found, 0 new"
  },
  {
@@ -95,7 +95,7 @@
   "url": "https://www.cict2026.iiitk.ac.in/",
   "company": "Indian Institute of Information Technology Design and Manufacturing, Kurnool",
   "found_via": "openalex topic search: perovskite solar cell research",
-  "last_run_at": "2026-12-17T05:33:24.141382+00:00",
+  "last_run_at": "2026-12-17T05:47:07.912857+00:00",
   "last_status": "ok: 0 found, 0 new"
  },
  {
@@ -104,8 +104,8 @@
   "url": "https://www.rrcat.gov.in/hrd/ProjectWork_Training_Opper.html",
   "company": "Raja Ramanna Centre for Advanced Technology",
   "found_via": "openalex topic search: perovskite solar cell research",
-  "last_run_at": "2026-12-17T05:33:27.306306+00:00",
-  "last_status": "ok: 2 found, 2 new"
+  "last_run_at": "2026-12-17T05:47:10.963232+00:00",
+  "last_status": "ok: 2 found, 0 new"
  },
  {
   "name": "Topic: Semnan University - International students admission",
@@ -113,7 +113,7 @@
   "url": "https://english.semnan.ac.ir/Semnan-University-International-Students-Office",
   "company": "Semnan University",
   "found_via": "openalex topic search: thin film materials research",
-  "last_run_at": "2026-12-17T05:33:30.333111+00:00",
+  "last_run_at": "2026-12-17T05:47:13.884286+00:00",
   "last_status": "ok: 0 found, 0 new"
  },
  {
@@ -122,7 +122,7 @@
   "url": "https://english.semnan.ac.ir/-Manager-of-International-Scientific-Collaborations-Office",
   "company": "Semnan University",
   "found_via": "openalex topic search: thin film materials research",
-  "last_run_at": "2026-12-17T05:33:32.319979+00:00",
+  "last_run_at": "2026-12-17T05:47:15.939118+00:00",
   "last_status": "ok: 0 found, 0 new"
  },
  {
@@ -131,8 +131,8 @@
   "url": "https://www.bam.ac.ir/presidency-and-offices/presidential-and-international-office/",
   "company": "Higher Education Complex of Bam",
   "found_via": "openalex topic search: thin film materials research",
-  "last_run_at": "2026-12-17T05:34:37.315951+00:00",
-  "last_status": "network: robots.txt for www.bam.ac.ir could not be fetched (network: https://www.bam.ac.ir/robots.txt: _ssl.c:994: The handshake operation timed out); nothing was retrieved"
+  "last_run_at": "2026-12-17T05:48:02.807524+00:00",
+  "last_status": "ok: 0 found, 0 new"
  },
  {
   "name": "Topic: Higher Education Complex of Bam - فرم ها و فایل های راهنما",
@@ -140,7 +140,7 @@
   "url": "https://www.bam.ac.ir/download_category/student-services/",
   "company": "Higher Education Complex of Bam",
   "found_via": "openalex topic search: thin film materials research",
-  "last_run_at": "2026-12-17T05:34:37.316863+00:00",
-  "last_status": "network: robots.txt for www.bam.ac.ir could not be fetched (network: https://www.bam.ac.ir/robots.txt: _ssl.c:994: The handshake operation timed out); nothing was retrieved"
+  "last_run_at": "2026-12-17T05:48:09.177002+00:00",
+  "last_status": "ok: 0 found, 0 new"
  }
 ]
