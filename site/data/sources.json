@@ -5,7 +5,7 @@
   "url": "anthropic",
   "company": "Anthropic",
   "found_via": "starter set",
-  "last_run_at": "2026-12-17T13:11:42.303569+00:00",
+  "last_run_at": "2026-12-18T08:27:48.325052+00:00",
   "last_status": "ok: 0 found, 0 new"
  },
  {
@@ -23,7 +23,7 @@
   "url": "spacex",
   "company": "SpaceX",
   "found_via": "starter set",
-  "last_run_at": "2026-12-17T13:12:03.824362+00:00",
+  "last_run_at": "2026-12-18T08:28:06.444022+00:00",
   "last_status": "ok: 21 found, 0 new"
  },
  {
@@ -32,7 +32,7 @@
   "url": "palantir",
   "company": "Palantir",
   "found_via": "starter set",
-  "last_run_at": "2026-12-17T13:12:20.504127+00:00",
+  "last_run_at": "2026-12-18T08:28:23.788888+00:00",
   "last_status": "ok: 48 found, 0 new"
  },
  {
@@ -50,7 +50,7 @@
   "url": "https://www.upv.es/admision/internacional/",
   "company": "Universitat Politècnica de València",
   "found_via": "openalex topic search: perovskite solar cell research",
-  "last_run_at": "2026-12-17T13:12:23.624230+00:00",
+  "last_run_at": "2026-12-18T08:28:27.062222+00:00",
   "last_status": "ok: 0 found, 0 new"
  },
  {
@@ -59,7 +59,7 @@
   "url": "https://www.upv.es/entidades/vpec/acreditaciones-internacionales/",
   "company": "Universitat Politècnica de València",
   "found_via": "openalex topic search: perovskite solar cell research",
-  "last_run_at": "2026-12-17T13:12:25.548763+00:00",
+  "last_run_at": "2026-12-18T08:28:28.971410+00:00",
   "last_status": "ok: 0 found, 0 new"
  },
  {
@@ -68,7 +68,7 @@
   "url": "https://www.taibahu.edu.sa/admission-and-study/admission/international-student-admissions",
   "company": "Taibah University",
   "found_via": "openalex topic search: perovskite solar cell research",
-  "last_run_at": "2026-12-17T13:12:41.849009+00:00",
+  "last_run_at": "2026-12-18T08:28:45.912655+00:00",
   "last_status": "ok: 0 found, 0 new"
  },
  {
@@ -77,7 +77,7 @@
   "url": "https://www.taibahu.edu.sa/e-service/e-recruitment-system",
   "company": "Taibah University",
   "found_via": "openalex topic search: perovskite solar cell research",
-  "last_run_at": "2026-12-17T13:12:42.743774+00:00",
+  "last_run_at": "2026-12-18T08:29:00.982195+00:00",
   "last_status": "ok: 0 found, 0 new"
  },
  {
@@ -86,7 +86,7 @@
   "url": "https://iiitk.ac.in/Project-Recruitments/page",
   "company": "Indian Institute of Information Technology Design and Manufacturing, Kurnool",
   "found_via": "openalex topic search: perovskite solar cell research",
-  "last_run_at": "2026-12-17T13:12:44.963822+00:00",
+  "last_run_at": "2026-12-18T08:29:03.345075+00:00",
   "last_status": "ok: 0 found, 0 new"
  },
  {
@@ -95,7 +95,7 @@
   "url": "https://www.cict2026.iiitk.ac.in/",
   "company": "Indian Institute of Information Technology Design and Manufacturing, Kurnool",
   "found_via": "openalex topic search: perovskite solar cell research",
-  "last_run_at": "2026-12-17T13:12:47.061143+00:00",
+  "last_run_at": "2026-12-18T08:29:05.485334+00:00",
   "last_status": "ok: 0 found, 0 new"
  },
  {
@@ -104,7 +104,7 @@
   "url": "https://www.rrcat.gov.in/hrd/ProjectWork_Training_Opper.html",
   "company": "Raja Ramanna Centre for Advanced Technology",
   "found_via": "openalex topic search: perovskite solar cell research",
-  "last_run_at": "2026-12-17T13:12:50.170156+00:00",
+  "last_run_at": "2026-12-18T08:29:08.544701+00:00",
   "last_status": "ok: 2 found, 0 new"
  },
  {
@@ -113,7 +113,7 @@
   "url": "https://english.semnan.ac.ir/Semnan-University-International-Students-Office",
   "company": "Semnan University",
   "found_via": "openalex topic search: thin film materials research",
-  "last_run_at": "2026-12-17T13:12:53.092244+00:00",
+  "last_run_at": "2026-12-18T08:29:11.545458+00:00",
   "last_status": "ok: 0 found, 0 new"
  },
  {
@@ -122,7 +122,7 @@
   "url": "https://english.semnan.ac.ir/-Manager-of-International-Scientific-Collaborations-Office",
   "company": "Semnan University",
   "found_via": "openalex topic search: thin film materials research",
-  "last_run_at": "2026-12-17T13:12:55.056505+00:00",
+  "last_run_at": "2026-12-18T08:29:13.479830+00:00",
   "last_status": "ok: 0 found, 0 new"
  },
  {
@@ -131,7 +131,7 @@
   "url": "https://www.bam.ac.ir/presidency-and-offices/presidential-and-international-office/",
   "company": "Higher Education Complex of Bam",
   "found_via": "openalex topic search: thin film materials research",
-  "last_run_at": "2026-12-17T13:12:58.196882+00:00",
+  "last_run_at": "2026-12-18T08:30:03.827764+00:00",
   "last_status": "ok: 0 found, 0 new"
  },
  {
@@ -140,7 +140,7 @@
   "url": "https://www.bam.ac.ir/download_category/student-services/",
   "company": "Higher Education Complex of Bam",
   "found_via": "openalex topic search: thin film materials research",
-  "last_run_at": "2026-12-17T13:13:05.733300+00:00",
+  "last_run_at": "2026-12-18T08:30:09.461770+00:00",
   "last_status": "ok: 0 found, 0 new"
  },
  {
@@ -149,7 +149,7 @@
   "url": "https://www.uibk.ac.at/de/international/",
   "company": "Universität Innsbruck",
   "found_via": "openalex topic search: quant trade",
-  "last_run_at": "2026-12-17T13:13:08.988208+00:00",
+  "last_run_at": "2026-12-18T08:30:12.814907+00:00",
   "last_status": "ok: 0 found, 0 new"
  },
  {
@@ -158,7 +158,7 @@
   "url": "https://www.uibk.ac.at/international/",
   "company": "Universität Innsbruck",
   "found_via": "openalex topic search: quant trade",
-  "last_run_at": "2026-12-17T13:13:12.635767+00:00",
+  "last_run_at": "2026-12-18T08:30:16.283694+00:00",
   "last_status": "ok: 0 found, 0 new"
  },
  {
@@ -167,7 +167,7 @@
   "url": "https://resurseumane.ase.ro/legislatie-interna-asea/",
   "company": "Bucharest University of Economic Studies",
   "found_via": "openalex topic search: quant trade",
-  "last_run_at": "2026-12-17T13:13:15.661963+00:00",
+  "last_run_at": "2026-12-18T08:30:19.391464+00:00",
   "last_status": "ok: 2 found, 0 new"
  },
  {
@@ -176,7 +176,7 @@
   "url": "http://international.ase.ro/",
   "company": "Bucharest University of Economic Studies",
   "found_via": "openalex topic search: quant trade",
-  "last_run_at": "2026-12-17T13:13:26.756432+00:00",
+  "last_run_at": "2026-12-18T08:30:30.401285+00:00",
   "last_status": "ok: 0 found, 0 new"
  },
  {
@@ -185,7 +185,7 @@
   "url": "https://www.unp.ac.id/unp-resmi-tutup-international-pre-service-teaching-program-mahasiswa-the-philippines-normal-university/",
   "company": "Universitas Negeri Padang",
   "found_via": "openalex topic search: mechanical engineering coimbatore",
-  "last_run_at": "2026-12-17T13:13:30.723898+00:00",
+  "last_run_at": "2026-12-18T08:30:34.469143+00:00",
   "last_status": "ok: 0 found, 0 new"
  },
  {
@@ -194,8 +194,8 @@
   "url": "https://io.unp.ac.id/",
   "company": "Universitas Negeri Padang",
   "found_via": "openalex topic search: mechanical engineering coimbatore",
-  "last_run_at": "2026-12-17T13:14:34.276837+00:00",
-  "last_status": "network: robots.txt for io.unp.ac.id could not be fetched (network: https://io.unp.ac.id/robots.txt: timed out); nothing was retrieved"
+  "last_run_at": "2026-12-18T08:30:38.390370+00:00",
+  "last_status": "ok: 0 found, 0 new"
  },
  {
   "name": "Topic: St. Joseph University - Admissions International",
@@ -203,7 +203,7 @@
   "url": "https://admissions.sju.ac.in/",
   "company": "St. Joseph University",
   "found_via": "openalex topic search: mechanical engineering coimbatore",
-  "last_run_at": "2026-12-17T13:14:35.566949+00:00",
+  "last_run_at": "2026-12-18T08:30:39.743786+00:00",
   "last_status": "robots: https://admissions.sju.ac.in/ disallowed by robots.txt"
  },
  {
@@ -212,8 +212,8 @@
   "url": "https://sju.ac.in/career/",
   "company": "St. Joseph University",
   "found_via": "openalex topic search: mechanical engineering coimbatore",
-  "last_run_at": "2026-12-17T13:15:01.093519+00:00",
-  "last_status": "ok: 0 found, 0 new"
+  "last_run_at": "2026-12-18T08:31:44.687262+00:00",
+  "last_status": "network: robots.txt for sju.ac.in could not be fetched (network: https://sju.ac.in/robots.txt: timed out); nothing was retrieved"
  },
  {
   "name": "Topic: PSG College of Arts & Science - Student / Faculty",
@@ -221,7 +221,7 @@
   "url": "https://laudea.psgcas.ac.in",
   "company": "PSG College of Arts & Science",
   "found_via": "openalex topic search: mechanical engineering coimbatore",
-  "last_run_at": "2026-12-17T13:15:03.398756+00:00",
+  "last_run_at": "2026-12-18T08:31:46.995439+00:00",
   "last_status": "ok: 0 found, 0 new"
  },
  {
@@ -230,7 +230,7 @@
   "url": "https://www.psgcas.ac.in/career/",
   "company": "PSG College of Arts & Science",
   "found_via": "openalex topic search: mechanical engineering coimbatore",
-  "last_run_at": "2026-12-17T13:15:05.704129+00:00",
+  "last_run_at": "2026-12-18T08:31:49.305024+00:00",
   "last_status": "ok: 0 found, 0 new"
  },
  {
@@ -239,7 +239,7 @@
   "url": "https://www.vit.edu/international-relations/",
   "company": "Vishwakarma Institute of Technology",
   "found_via": "openalex topic search: mechanical engineering coimbatore",
-  "last_run_at": "2026-12-17T13:15:10.104207+00:00",
+  "last_run_at": "2026-12-18T08:31:55.306499+00:00",
   "last_status": "ok: 0 found, 0 new"
  },
  {
@@ -248,7 +248,7 @@
   "url": "https://www.vit.edu/ICIP2027/",
   "company": "Vishwakarma Institute of Technology",
   "found_via": "openalex topic search: mechanical engineering coimbatore",
-  "last_run_at": "2026-12-17T13:15:11.853964+00:00",
+  "last_run_at": "2026-12-18T08:31:55.576832+00:00",
   "last_status": "ok: 0 found, 0 new"
  },
  {
@@ -257,7 +257,7 @@
   "url": "https://www.chitkara.edu.in/online/online-mba-in-international-finance-accounting-with-acca/",
   "company": "Chitkara University",
   "found_via": "openalex topic search: mechanical engineering coimbatore",
-  "last_run_at": "2026-12-17T13:15:15.303625+00:00",
+  "last_run_at": "2026-12-18T08:31:59.444543+00:00",
   "last_status": "ok: 0 found, 0 new"
  },
  {
@@ -266,7 +266,7 @@
   "url": "https://www.chitkara.edu.in/international/",
   "company": "Chitkara University",
   "found_via": "openalex topic search: mechanical engineering coimbatore",
-  "last_run_at": "2026-12-17T13:15:16.602439+00:00",
+  "last_run_at": "2026-12-18T08:32:00.058398+00:00",
   "last_status": "ok: 0 found, 0 new"
  },
  {
@@ -275,8 +275,8 @@
   "url": "https://maher.ac.in/international-students-cell/",
   "company": "Meenakshi Academy of Higher Education and Research",
   "found_via": "openalex topic search: mechanical engineering coimbatore",
-  "last_run_at": "2026-12-17T13:15:19.856066+00:00",
-  "last_status": "ok: 1 found, 1 new"
+  "last_run_at": "2026-12-18T08:32:03.288710+00:00",
+  "last_status": "ok: 1 found, 0 new"
  },
  {
   "name": "Topic: Meenakshi Academy of Higher Education and Research - International Delegations Visit",
@@ -284,7 +284,7 @@
   "url": "https://maher.ac.in/international-students-cell/international-delegations-visit/",
   "company": "Meenakshi Academy of Higher Education and Research",
   "found_via": "openalex topic search: mechanical engineering coimbatore",
-  "last_run_at": "2026-12-17T13:15:21.823059+00:00",
+  "last_run_at": "2026-12-18T08:32:05.366055+00:00",
   "last_status": "ok: 1 found, 0 new"
  }
 ]
