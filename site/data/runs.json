@@ -1,5 +1,238 @@
 [
  {
+  "started_at": "2026-12-19T08:00:22.204345+00:00",
+  "topic": "perovskite solar cell research internship; thin film materials research internship",
+  "where": "GitHub Actions",
+  "topic_expansion": {
+   "orgs_found": 16,
+   "sources_added": 4,
+   "no_website": 0,
+   "no_careers_link": 4,
+   "errors": [
+    "perovskite solar cell research internship: Bangladesh University of Engineering and Technology: network: robots.txt for www.buet.ac.bd could not be fetched (network: https://www.buet.ac.bd/robots.txt: illegal header line: bytearray(b'engine X: nginx')); nothing was retrieved",
+    "perovskite solar cell research internship: University of Babylon: network: robots.txt for www.uobabylon.edu.iq could not be fetched (network: https://www.uobabylon.edu.iq/robots.txt: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)); nothing was retrieved",
+    "perovskite solar cell research internship: University of Lomé: network: robots.txt for univ-lome.tg could not be fetched (network: https://univ-lome.tg/robots.txt: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)); nothing was retrieved",
+    "thin film materials research internship: University of Mazandaran: network: robots.txt for umz.ac.ir could not be fetched (network: https://umz.ac.ir/robots.txt: timed out); nothing was retrieved",
+    "thin film materials research internship: China Tobacco: network: robots.txt for www.tobacco.gov.cn could not be fetched (network: cannot resolve www.tobacco.gov.cn: [Errno -3] Temporary failure in name resolution); nothing was retrieved",
+    "thin film materials research internship: Moscow Institute of Physics and Technology: network: robots.txt for mipt.ru could not be fetched (network: https://mipt.ru/robots.txt: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)); nothing was retrieved",
+    "thin film materials research internship: Higher Education Complex of Bam: network: robots.txt for www.bam.ac.ir could not be fetched (network: https://www.bam.ac.ir/robots.txt: _ssl.c:994: The handshake operation timed out); nothing was retrieved"
+   ]
+  },
+  "found": 84,
+  "new": 9,
+  "updated": 75,
+  "errors": {
+   "Topic: St. Joseph University - Admissions International": "robots: https://admissions.sju.ac.in/ disallowed by robots.txt"
+  },
+  "sources": {
+   "Anthropic (Greenhouse)": {
+    "found": 0,
+    "new": 0,
+    "updated": 0,
+    "error": ""
+   },
+   "SpaceX (Greenhouse)": {
+    "found": 21,
+    "new": 0,
+    "updated": 21,
+    "error": ""
+   },
+   "Palantir (Lever)": {
+    "found": 48,
+    "new": 1,
+    "updated": 47,
+    "error": ""
+   },
+   "Topic: Universitat Politècnica de València - Internacional (Abre en ventana nueva)": {
+    "found": 0,
+    "new": 0,
+    "updated": 0,
+    "error": ""
+   },
+   "Topic: Universitat Politècnica de València - Más información": {
+    "found": 0,
+    "new": 0,
+    "updated": 0,
+    "error": ""
+   },
+   "Topic: Taibah University - التقديم والقبول": {
+    "found": 0,
+    "new": 0,
+    "updated": 0,
+    "error": ""
+   },
+   "Topic: Taibah University - التوظيف الإلكتروني": {
+    "found": 0,
+    "new": 0,
+    "updated": 0,
+    "error": ""
+   },
+   "Topic: Indian Institute of Information Technology Design and Manufacturing, Kurnool - Advertisement for Interns to work on IKS project “Nyayashaastras for Computer Science Engineers” and “ Finding the": {
+    "found": 0,
+    "new": 0,
+    "updated": 0,
+    "error": ""
+   },
+   "Topic: Indian Institute of Information Technology Design and Manufacturing, Kurnool - 10th IEEE International Conference on Information and Communication 2026": {
+    "found": 0,
+    "new": 0,
+    "updated": 0,
+    "error": ""
+   },
+   "Topic: Raja Ramanna Centre for Advanced Technology - प्रोजेक्ट कार्य एवं प्रशिक्षण अवसर": {
+    "found": 2,
+    "new": 0,
+    "updated": 2,
+    "error": ""
+   },
+   "Topic: Semnan University - International students admission": {
+    "found": 0,
+    "new": 0,
+    "updated": 0,
+    "error": ""
+   },
+   "Topic: Semnan University - Manager of International Scientific Collaborations Office": {
+    "found": 0,
+    "new": 0,
+    "updated": 0,
+    "error": ""
+   },
+   "Topic: Higher Education Complex of Bam - دفتر ریاست و امور بین الملل": {
+    "found": 0,
+    "new": 0,
+    "updated": 0,
+    "error": ""
+   },
+   "Topic: Higher Education Complex of Bam - فرم ها و فایل های راهنما": {
+    "found": 0,
+    "new": 0,
+    "updated": 0,
+    "error": ""
+   },
+   "Topic: Universität Innsbruck - International studieren": {
+    "found": 0,
+    "new": 0,
+    "updated": 0,
+    "error": ""
+   },
+   "Topic: Universität Innsbruck - International": {
+    "found": 0,
+    "new": 0,
+    "updated": 0,
+    "error": ""
+   },
+   "Topic: Bucharest University of Economic Studies - Legislație internă ASE": {
+    "found": 2,
+    "new": 0,
+    "updated": 2,
+    "error": ""
+   },
+   "Topic: Bucharest University of Economic Studies - Relații Internaționale": {
+    "found": 0,
+    "new": 0,
+    "updated": 0,
+    "error": ""
+   },
+   "Topic: Universitas Negeri Padang - UNP Resmi Tutup International Pre-Service Teaching Program Mahasiswa The Philippines Normal University": {
+    "found": 0,
+    "new": 0,
+    "updated": 0,
+    "error": ""
+   },
+   "Topic: Universitas Negeri Padang - International Office": {
+    "found": 0,
+    "new": 0,
+    "updated": 0,
+    "error": ""
+   },
+   "Topic: St. Joseph University - Admissions International": {
+    "found": 0,
+    "new": 0,
+    "updated": 0,
+    "error": "robots: https://admissions.sju.ac.in/ disallowed by robots.txt"
+   },
+   "Topic: St. Joseph University - Careers": {
+    "found": 0,
+    "new": 0,
+    "updated": 0,
+    "error": ""
+   },
+   "Topic: PSG College of Arts & Science - Student / Faculty": {
+    "found": 0,
+    "new": 0,
+    "updated": 0,
+    "error": ""
+   },
+   "Topic: PSG College of Arts & Science - We're Hiring": {
+    "found": 0,
+    "new": 0,
+    "updated": 0,
+    "error": ""
+   },
+   "Topic: Vishwakarma Institute of Technology - International Relations": {
+    "found": 0,
+    "new": 0,
+    "updated": 0,
+    "error": ""
+   },
+   "Topic: Vishwakarma Institute of Technology - International Conference on Information Processing |": {
+    "found": 0,
+    "new": 0,
+    "updated": 0,
+    "error": ""
+   },
+   "Topic: Chitkara University - International \t\t\t\t\tFinance & Accounting": {
+    "found": 0,
+    "new": 0,
+    "updated": 0,
+    "error": ""
+   },
+   "Topic: Chitkara University - Worldwide. and World-class. From global classrooms to international campuses, students gain exposure and insight through": {
+    "found": 0,
+    "new": 0,
+    "updated": 0,
+    "error": ""
+   },
+   "Topic: Meenakshi Academy of Higher Education and Research - International Students Cell": {
+    "found": 1,
+    "new": 0,
+    "updated": 1,
+    "error": ""
+   },
+   "Topic: Meenakshi Academy of Higher Education and Research - International Delegations Visit": {
+    "found": 1,
+    "new": 0,
+    "updated": 1,
+    "error": ""
+   },
+   "Topic: University of Washington - Current students": {
+    "found": 0,
+    "new": 0,
+    "updated": 0,
+    "error": ""
+   },
+   "Topic: University of Washington - Student life": {
+    "found": 3,
+    "new": 3,
+    "updated": 0,
+    "error": ""
+   },
+   "Topic: Humboldt-Universität zu Berlin - Internationale Studierende": {
+    "found": 0,
+    "new": 0,
+    "updated": 0,
+    "error": ""
+   },
+   "Topic: Humboldt-Universität zu Berlin - International": {
+    "found": 6,
+    "new": 5,
+    "updated": 1,
+    "error": ""
+   }
+  },
+  "finished_at": "2026-12-19T08:06:44.409731+00:00"
+ },
+ {
   "started_at": "2026-12-18T08:25:09.446814+00:00",
   "topic": "perovskite solar cell research internship; thin film materials research internship",
   "where": "GitHub Actions",

@@ -1,5 +1,455 @@
 [
  {
+  "at": "2026-12-19T08:06:44.101118+00:00",
+  "url": "https://www.hu-berlin.de/universitaet/international/ueberblick",
+  "host": "www.hu-berlin.de",
+  "outcome": "ok",
+  "http": 200,
+  "detail": "",
+  "live": true
+ },
+ {
+  "at": "2026-12-19T08:06:42.101191+00:00",
+  "url": "https://www.hu-berlin.de/studium/vor-dem-studium/bewerben/internationale-studierende",
+  "host": "www.hu-berlin.de",
+  "outcome": "ok",
+  "http": 200,
+  "detail": "",
+  "live": true
+ },
+ {
+  "at": "2026-12-19T08:06:39.389218+00:00",
+  "url": "https://www.washington.edu/studentlife/",
+  "host": "www.washington.edu",
+  "outcome": "ok",
+  "http": 200,
+  "detail": "",
+  "live": true
+ },
+ {
+  "at": "2026-12-19T08:06:37.388534+00:00",
+  "url": "https://www.washington.edu/students/",
+  "host": "www.washington.edu",
+  "outcome": "ok",
+  "http": 200,
+  "detail": "",
+  "live": true
+ },
+ {
+  "at": "2026-12-19T08:06:34.988971+00:00",
+  "url": "https://maher.ac.in/international-students-cell/international-delegations-visit/",
+  "host": "maher.ac.in",
+  "outcome": "ok",
+  "http": 200,
+  "detail": "",
+  "live": true
+ },
+ {
+  "at": "2026-12-19T08:06:31.403705+00:00",
+  "url": "https://maher.ac.in/international-students-cell/",
+  "host": "maher.ac.in",
+  "outcome": "ok",
+  "http": 200,
+  "detail": "",
+  "live": true
+ },
+ {
+  "at": "2026-12-19T08:06:28.291775+00:00",
+  "url": "https://www.chitkara.edu.in/international/",
+  "host": "www.chitkara.edu.in",
+  "outcome": "ok",
+  "http": 200,
+  "detail": "",
+  "live": true
+ },
+ {
+  "at": "2026-12-19T08:06:27.449312+00:00",
+  "url": "https://www.chitkara.edu.in/online/online-mba-in-international-finance-accounting-with-acca/",
+  "host": "www.chitkara.edu.in",
+  "outcome": "ok",
+  "http": 200,
+  "detail": "",
+  "live": true
+ },
+ {
+  "at": "2026-12-19T08:06:23.788268+00:00",
+  "url": "https://www.vit.edu/ICIP2027/",
+  "host": "www.vit.edu",
+  "outcome": "ok",
+  "http": 200,
+  "detail": "",
+  "live": true
+ },
+ {
+  "at": "2026-12-19T08:06:23.288468+00:00",
+  "url": "https://www.vit.edu/international-relations/",
+  "host": "www.vit.edu",
+  "outcome": "ok",
+  "http": 200,
+  "detail": "",
+  "live": true
+ },
+ {
+  "at": "2026-12-19T08:06:19.096413+00:00",
+  "url": "https://www.psgcas.ac.in/career/",
+  "host": "www.psgcas.ac.in",
+  "outcome": "ok",
+  "http": 200,
+  "detail": "",
+  "live": true
+ },
+ {
+  "at": "2026-12-19T08:06:16.785030+00:00",
+  "url": "https://laudea.psgcas.ac.in",
+  "host": "laudea.psgcas.ac.in",
+  "outcome": "ok",
+  "http": 200,
+  "detail": "",
+  "live": true
+ },
+ {
+  "at": "2026-12-19T08:06:14.481647+00:00",
+  "url": "https://sju.ac.in/career/",
+  "host": "sju.ac.in",
+  "outcome": "ok",
+  "http": 200,
+  "detail": "",
+  "live": true
+ },
+ {
+  "at": "2026-12-19T08:06:07.993365+00:00",
+  "url": "https://admissions.sju.ac.in/",
+  "host": "admissions.sju.ac.in",
+  "outcome": "robots",
+  "http": null,
+  "detail": "robots: https://admissions.sju.ac.in/ disallowed by robots.txt",
+  "live": true
+ },
+ {
+  "at": "2026-12-19T08:06:06.589646+00:00",
+  "url": "https://io.unp.ac.id/",
+  "host": "io.unp.ac.id",
+  "outcome": "ok",
+  "http": 200,
+  "detail": "",
+  "live": true
+ },
+ {
+  "at": "2026-12-19T08:06:02.912852+00:00",
+  "url": "https://www.unp.ac.id/unp-resmi-tutup-international-pre-service-teaching-program-mahasiswa-the-philippines-normal-university/",
+  "host": "www.unp.ac.id",
+  "outcome": "ok",
+  "http": 200,
+  "detail": "",
+  "live": true
+ },
+ {
+  "at": "2026-12-19T08:05:58.793211+00:00",
+  "url": "http://international.ase.ro/",
+  "host": "international.ase.ro",
+  "outcome": "ok",
+  "http": 200,
+  "detail": "",
+  "live": true
+ },
+ {
+  "at": "2026-12-19T08:05:46.772669+00:00",
+  "url": "https://resurseumane.ase.ro/legislatie-interna-asea/",
+  "host": "resurseumane.ase.ro",
+  "outcome": "ok",
+  "http": 200,
+  "detail": "",
+  "live": true
+ },
+ {
+  "at": "2026-12-19T08:05:43.800338+00:00",
+  "url": "https://www.uibk.ac.at/international/",
+  "host": "www.uibk.ac.at",
+  "outcome": "ok",
+  "http": 200,
+  "detail": "",
+  "live": true
+ },
+ {
+  "at": "2026-12-19T08:05:40.970712+00:00",
+  "url": "https://www.uibk.ac.at/de/international/",
+  "host": "www.uibk.ac.at",
+  "outcome": "ok",
+  "http": 200,
+  "detail": "",
+  "live": true
+ },
+ {
+  "at": "2026-12-19T08:05:36.908807+00:00",
+  "url": "https://www.bam.ac.ir/download_category/student-services/",
+  "host": "www.bam.ac.ir",
+  "outcome": "ok",
+  "http": 200,
+  "detail": "",
+  "live": true
+ },
+ {
+  "at": "2026-12-19T08:05:35.000787+00:00",
+  "url": "https://www.bam.ac.ir/presidency-and-offices/presidential-and-international-office/",
+  "host": "www.bam.ac.ir",
+  "outcome": "ok",
+  "http": 200,
+  "detail": "",
+  "live": true
+ },
+ {
+  "at": "2026-12-19T08:05:11.362440+00:00",
+  "url": "https://english.semnan.ac.ir/-Manager-of-International-Scientific-Collaborations-Office",
+  "host": "english.semnan.ac.ir",
+  "outcome": "ok",
+  "http": 200,
+  "detail": "",
+  "live": true
+ },
+ {
+  "at": "2026-12-19T08:05:07.585589+00:00",
+  "url": "https://english.semnan.ac.ir/Semnan-University-International-Students-Office",
+  "host": "english.semnan.ac.ir",
+  "outcome": "ok",
+  "http": 200,
+  "detail": "",
+  "live": true
+ },
+ {
+  "at": "2026-12-19T08:05:02.986156+00:00",
+  "url": "https://www.rrcat.gov.in/hrd/ProjectWork_Training_Opper.html",
+  "host": "www.rrcat.gov.in",
+  "outcome": "ok",
+  "http": 200,
+  "detail": "",
+  "live": true
+ },
+ {
+  "at": "2026-12-19T08:05:00.114843+00:00",
+  "url": "https://www.cict2026.iiitk.ac.in/",
+  "host": "www.cict2026.iiitk.ac.in",
+  "outcome": "ok",
+  "http": 200,
+  "detail": "",
+  "live": true
+ },
+ {
+  "at": "2026-12-19T08:04:57.982156+00:00",
+  "url": "https://iiitk.ac.in/Project-Recruitments/page",
+  "host": "iiitk.ac.in",
+  "outcome": "ok",
+  "http": 200,
+  "detail": "",
+  "live": true
+ },
+ {
+  "at": "2026-12-19T08:04:55.484487+00:00",
+  "url": "https://www.taibahu.edu.sa/e-service/e-recruitment-system",
+  "host": "www.taibahu.edu.sa",
+  "outcome": "ok",
+  "http": 200,
+  "detail": "",
+  "live": true
+ },
+ {
+  "at": "2026-12-19T08:04:53.652436+00:00",
+  "url": "https://www.taibahu.edu.sa/admission-and-study/admission/international-student-admissions",
+  "host": "www.taibahu.edu.sa",
+  "outcome": "ok",
+  "http": 200,
+  "detail": "",
+  "live": true
+ },
+ {
+  "at": "2026-12-19T08:04:50.288982+00:00",
+  "url": "https://www.upv.es/entidades/vpec/acreditaciones-internacionales/",
+  "host": "www.upv.es",
+  "outcome": "ok",
+  "http": 200,
+  "detail": "",
+  "live": true
+ },
+ {
+  "at": "2026-12-19T08:04:48.349444+00:00",
+  "url": "https://www.upv.es/admision/internacional/",
+  "host": "www.upv.es",
+  "outcome": "ok",
+  "http": 200,
+  "detail": "",
+  "live": true
+ },
+ {
+  "at": "2026-12-19T08:04:29.626227+00:00",
+  "url": "https://api.lever.co/v0/postings/palantir?mode=json",
+  "host": "api.lever.co",
+  "outcome": "ok",
+  "http": 200,
+  "detail": "315 postings on the board; 48 internship-titled kept",
+  "live": true
+ },
+ {
+  "at": "2026-12-19T08:04:25.939855+00:00",
+  "url": "https://boards-api.greenhouse.io/v1/boards/spacex/jobs?content=true",
+  "host": "boards-api.greenhouse.io",
+  "outcome": "ok",
+  "http": 200,
+  "detail": "3584 postings on the board; 21 internship-titled kept",
+  "live": true
+ },
+ {
+  "at": "2026-12-19T08:04:04.117848+00:00",
+  "url": "https://boards-api.greenhouse.io/v1/boards/anthropic/jobs?content=true",
+  "host": "boards-api.greenhouse.io",
+  "outcome": "ok",
+  "http": 200,
+  "detail": "726 postings on the board; 0 internship-titled kept",
+  "live": true
+ },
+ {
+  "at": "2026-12-19T08:03:57.503047+00:00",
+  "url": "https://www.bam.ac.ir",
+  "host": "www.bam.ac.ir",
+  "outcome": "network",
+  "http": null,
+  "detail": "network: robots.txt for www.bam.ac.ir could not be fetched (network: https://www.bam.ac.ir/robots.txt: _ssl.c:994: The handshake operation timed out); nothing was retrieved",
+  "live": true
+ },
+ {
+  "at": "2026-12-19T08:02:49.642664+00:00",
+  "url": "http://www.banasthali.org",
+  "host": "www.banasthali.org",
+  "outcome": "ok",
+  "http": 200,
+  "detail": "",
+  "live": true
+ },
+ {
+  "at": "2026-12-19T08:02:47.325725+00:00",
+  "url": "https://english.semnan.ac.ir/",
+  "host": "english.semnan.ac.ir",
+  "outcome": "ok",
+  "http": 200,
+  "detail": "",
+  "live": true
+ },
+ {
+  "at": "2026-12-19T08:02:33.889640+00:00",
+  "url": "https://msu.ru/en/",
+  "host": "msu.ru",
+  "outcome": "ok",
+  "http": 200,
+  "detail": "",
+  "live": true
+ },
+ {
+  "at": "2026-12-19T08:02:31.233917+00:00",
+  "url": "https://mipt.ru/en/",
+  "host": "mipt.ru",
+  "outcome": "network",
+  "http": null,
+  "detail": "network: robots.txt for mipt.ru could not be fetched (network: https://mipt.ru/robots.txt: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)); nothing was retrieved",
+  "live": true
+ },
+ {
+  "at": "2026-12-19T08:02:25.801540+00:00",
+  "url": "http://www.tobacco.gov.cn/html/",
+  "host": "www.tobacco.gov.cn",
+  "outcome": "network",
+  "http": null,
+  "detail": "network: robots.txt for www.tobacco.gov.cn could not be fetched (network: cannot resolve www.tobacco.gov.cn: [Errno -3] Temporary failure in name resolution); nothing was retrieved",
+  "live": true
+ },
+ {
+  "at": "2026-12-19T08:02:15.459497+00:00",
+  "url": "https://umz.ac.ir",
+  "host": "umz.ac.ir",
+  "outcome": "network",
+  "http": null,
+  "detail": "network: robots.txt for umz.ac.ir could not be fetched (network: https://umz.ac.ir/robots.txt: timed out); nothing was retrieved",
+  "live": true
+ },
+ {
+  "at": "2026-12-19T08:01:10.557679+00:00",
+  "url": "https://nahrainuniv.edu.iq/",
+  "host": "nahrainuniv.edu.iq",
+  "outcome": "ok",
+  "http": 200,
+  "detail": "",
+  "live": true
+ },
+ {
+  "at": "2026-12-19T08:01:05.817855+00:00",
+  "url": "https://www.taibahu.edu.sa/",
+  "host": "www.taibahu.edu.sa",
+  "outcome": "ok",
+  "http": 200,
+  "detail": "",
+  "live": true
+ },
+ {
+  "at": "2026-12-19T08:01:00.274391+00:00",
+  "url": "https://nahrainuniv.edu.iq/",
+  "host": "nahrainuniv.edu.iq",
+  "outcome": "ok",
+  "http": 200,
+  "detail": "",
+  "live": true
+ },
+ {
+  "at": "2026-12-19T08:00:56.804300+00:00",
+  "url": "https://www.upv.es",
+  "host": "www.upv.es",
+  "outcome": "ok",
+  "http": 200,
+  "detail": "",
+  "live": true
+ },
+ {
+  "at": "2026-12-19T08:00:53.350759+00:00",
+  "url": "https://univ-lome.tg/",
+  "host": "univ-lome.tg",
+  "outcome": "network",
+  "http": null,
+  "detail": "network: robots.txt for univ-lome.tg could not be fetched (network: https://univ-lome.tg/robots.txt: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)); nothing was retrieved",
+  "live": true
+ },
+ {
+  "at": "2026-12-19T08:00:46.836507+00:00",
+  "url": "https://www.uobabylon.edu.iq",
+  "host": "www.uobabylon.edu.iq",
+  "outcome": "network",
+  "http": null,
+  "detail": "network: robots.txt for www.uobabylon.edu.iq could not be fetched (network: https://www.uobabylon.edu.iq/robots.txt: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)); nothing was retrieved",
+  "live": true
+ },
+ {
+  "at": "2026-12-19T08:00:42.363589+00:00",
+  "url": "https://www.hu-berlin.de/?set_language=en&cl=en",
+  "host": "www.hu-berlin.de",
+  "outcome": "ok",
+  "http": 200,
+  "detail": "",
+  "live": true
+ },
+ {
+  "at": "2026-12-19T08:00:39.142167+00:00",
+  "url": "https://www.washington.edu",
+  "host": "www.washington.edu",
+  "outcome": "ok",
+  "http": 200,
+  "detail": "",
+  "live": true
+ },
+ {
+  "at": "2026-12-19T08:00:36.470780+00:00",
+  "url": "https://www.buet.ac.bd",
+  "host": "www.buet.ac.bd",
+  "outcome": "network",
+  "http": null,
+  "detail": "network: robots.txt for www.buet.ac.bd could not be fetched (network: https://www.buet.ac.bd/robots.txt: illegal header line: bytearray(b'engine X: nginx')); nothing was retrieved",
+  "live": true
+ },
+ {
   "at": "2026-12-18T08:32:05.207537+00:00",
   "url": "https://maher.ac.in/international-students-cell/international-delegations-visit/",
   "host": "maher.ac.in",
