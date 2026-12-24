@@ -1,5 +1,259 @@
 [
  {
+  "started_at": "2026-12-24T08:57:35.752843+00:00",
+  "topic": "perovskite solar cell research internship; thin film materials research internship",
+  "where": "GitHub Actions",
+  "topic_expansion": {
+   "orgs_found": 8,
+   "sources_added": 0,
+   "no_website": 0,
+   "no_careers_link": 1,
+   "errors": [
+    "perovskite solar cell research internship: University of Babylon: network: robots.txt for www.uobabylon.edu.iq could not be fetched (network: https://www.uobabylon.edu.iq/robots.txt: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)); nothing was retrieved",
+    "perovskite solar cell research internship: University of Lomé: network: robots.txt for univ-lome.tg could not be fetched (network: https://univ-lome.tg/robots.txt: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)); nothing was retrieved",
+    "perovskite solar cell research internship: University of Potsdam: network: robots.txt for www.uni-potsdam.de could not be fetched (network: https://www.uni-potsdam.de/robots.txt: timed out); nothing was retrieved",
+    "thin film materials research internship: openalex: HTTPStatusError: Client error '429 Too Many Requests' for url 'https://api.openalex.org/works?search=thin+film+materials+research&per-page=25&sort=publication_date%3Adesc'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429"
+   ]
+  },
+  "found": 84,
+  "new": 0,
+  "updated": 84,
+  "errors": {
+   "Topic: Higher Education Complex of Bam - دفتر ریاست و امور بین الملل": "network: robots.txt for www.bam.ac.ir could not be fetched (network: https://www.bam.ac.ir/robots.txt: _ssl.c:994: The handshake operation timed out); nothing was retrieved",
+   "Topic: Higher Education Complex of Bam - فرم ها و فایل های راهنما": "network: robots.txt for www.bam.ac.ir could not be fetched (network: https://www.bam.ac.ir/robots.txt: _ssl.c:994: The handshake operation timed out); nothing was retrieved",
+   "Topic: Universitas Negeri Padang - UNP Resmi Tutup International Pre-Service Teaching Program Mahasiswa The Philippines Normal University": "blocked: https://www.unp.ac.id/unp-resmi-tutup-international-pre-service-teaching-program-mahasiswa-the-philippines-normal-university/ requires authorisation or blocks bots (HTTP 403); skipped",
+   "Topic: Universitas Negeri Padang - International Office": "robots: https://io.unp.ac.id/ disallowed by robots.txt",
+   "Topic: St. Joseph University - Admissions International": "robots: https://admissions.sju.ac.in/ disallowed by robots.txt",
+   "Topic: National Institute of Technology Meghalaya - Internal Complaints Committee": "robots: https://www.nitm.ac.in/page_details.php?page=internal-complaints-committee disallowed by robots.txt",
+   "Topic: National Institute of Technology Meghalaya - Internal Quality Assurance cell": "robots: https://www.nitm.ac.in/page_details.php?page=internal-quality-assurance-cell-1 disallowed by robots.txt"
+  },
+  "sources": {
+   "Anthropic (Greenhouse)": {
+    "found": 0,
+    "new": 0,
+    "updated": 0,
+    "error": ""
+   },
+   "SpaceX (Greenhouse)": {
+    "found": 21,
+    "new": 0,
+    "updated": 21,
+    "error": ""
+   },
+   "Palantir (Lever)": {
+    "found": 48,
+    "new": 0,
+    "updated": 48,
+    "error": ""
+   },
+   "Topic: Universitat Politècnica de València - Internacional (Abre en ventana nueva)": {
+    "found": 0,
+    "new": 0,
+    "updated": 0,
+    "error": ""
+   },
+   "Topic: Universitat Politècnica de València - Más información": {
+    "found": 0,
+    "new": 0,
+    "updated": 0,
+    "error": ""
+   },
+   "Topic: Taibah University - التقديم والقبول": {
+    "found": 0,
+    "new": 0,
+    "updated": 0,
+    "error": ""
+   },
+   "Topic: Taibah University - التوظيف الإلكتروني": {
+    "found": 0,
+    "new": 0,
+    "updated": 0,
+    "error": ""
+   },
+   "Topic: Indian Institute of Information Technology Design and Manufacturing, Kurnool - Advertisement for Interns to work on IKS project “Nyayashaastras for Computer Science Engineers” and “ Finding the": {
+    "found": 0,
+    "new": 0,
+    "updated": 0,
+    "error": ""
+   },
+   "Topic: Indian Institute of Information Technology Design and Manufacturing, Kurnool - 10th IEEE International Conference on Information and Communication 2026": {
+    "found": 0,
+    "new": 0,
+    "updated": 0,
+    "error": ""
+   },
+   "Topic: Raja Ramanna Centre for Advanced Technology - प्रोजेक्ट कार्य एवं प्रशिक्षण अवसर": {
+    "found": 2,
+    "new": 0,
+    "updated": 2,
+    "error": ""
+   },
+   "Topic: Semnan University - International students admission": {
+    "found": 0,
+    "new": 0,
+    "updated": 0,
+    "error": ""
+   },
+   "Topic: Semnan University - Manager of International Scientific Collaborations Office": {
+    "found": 0,
+    "new": 0,
+    "updated": 0,
+    "error": ""
+   },
+   "Topic: Higher Education Complex of Bam - دفتر ریاست و امور بین الملل": {
+    "found": 0,
+    "new": 0,
+    "updated": 0,
+    "error": "network: robots.txt for www.bam.ac.ir could not be fetched (network: https://www.bam.ac.ir/robots.txt: _ssl.c:994: The handshake operation timed out); nothing was retrieved"
+   },
+   "Topic: Higher Education Complex of Bam - فرم ها و فایل های راهنما": {
+    "found": 0,
+    "new": 0,
+    "updated": 0,
+    "error": "network: robots.txt for www.bam.ac.ir could not be fetched (network: https://www.bam.ac.ir/robots.txt: _ssl.c:994: The handshake operation timed out); nothing was retrieved"
+   },
+   "Topic: Universität Innsbruck - International studieren": {
+    "found": 0,
+    "new": 0,
+    "updated": 0,
+    "error": ""
+   },
+   "Topic: Universität Innsbruck - International": {
+    "found": 0,
+    "new": 0,
+    "updated": 0,
+    "error": ""
+   },
+   "Topic: Bucharest University of Economic Studies - Legislație internă ASE": {
+    "found": 2,
+    "new": 0,
+    "updated": 2,
+    "error": ""
+   },
+   "Topic: Bucharest University of Economic Studies - Relații Internaționale": {
+    "found": 0,
+    "new": 0,
+    "updated": 0,
+    "error": ""
+   },
+   "Topic: Universitas Negeri Padang - UNP Resmi Tutup International Pre-Service Teaching Program Mahasiswa The Philippines Normal University": {
+    "found": 0,
+    "new": 0,
+    "updated": 0,
+    "error": "blocked: https://www.unp.ac.id/unp-resmi-tutup-international-pre-service-teaching-program-mahasiswa-the-philippines-normal-university/ requires authorisation or blocks bots (HTTP 403); skipped"
+   },
+   "Topic: Universitas Negeri Padang - International Office": {
+    "found": 0,
+    "new": 0,
+    "updated": 0,
+    "error": "robots: https://io.unp.ac.id/ disallowed by robots.txt"
+   },
+   "Topic: St. Joseph University - Admissions International": {
+    "found": 0,
+    "new": 0,
+    "updated": 0,
+    "error": "robots: https://admissions.sju.ac.in/ disallowed by robots.txt"
+   },
+   "Topic: St. Joseph University - Careers": {
+    "found": 0,
+    "new": 0,
+    "updated": 0,
+    "error": ""
+   },
+   "Topic: PSG College of Arts & Science - Student / Faculty": {
+    "found": 0,
+    "new": 0,
+    "updated": 0,
+    "error": ""
+   },
+   "Topic: PSG College of Arts & Science - We're Hiring": {
+    "found": 0,
+    "new": 0,
+    "updated": 0,
+    "error": ""
+   },
+   "Topic: Vishwakarma Institute of Technology - International Relations": {
+    "found": 0,
+    "new": 0,
+    "updated": 0,
+    "error": ""
+   },
+   "Topic: Vishwakarma Institute of Technology - International Conference on Information Processing |": {
+    "found": 0,
+    "new": 0,
+    "updated": 0,
+    "error": ""
+   },
+   "Topic: Chitkara University - International \t\t\t\t\tFinance & Accounting": {
+    "found": 0,
+    "new": 0,
+    "updated": 0,
+    "error": ""
+   },
+   "Topic: Chitkara University - Worldwide. and World-class. From global classrooms to international campuses, students gain exposure and insight through": {
+    "found": 0,
+    "new": 0,
+    "updated": 0,
+    "error": ""
+   },
+   "Topic: Meenakshi Academy of Higher Education and Research - International Students Cell": {
+    "found": 1,
+    "new": 0,
+    "updated": 1,
+    "error": ""
+   },
+   "Topic: Meenakshi Academy of Higher Education and Research - International Delegations Visit": {
+    "found": 1,
+    "new": 0,
+    "updated": 1,
+    "error": ""
+   },
+   "Topic: University of Washington - Current students": {
+    "found": 0,
+    "new": 0,
+    "updated": 0,
+    "error": ""
+   },
+   "Topic: University of Washington - Student life": {
+    "found": 3,
+    "new": 0,
+    "updated": 3,
+    "error": ""
+   },
+   "Topic: Humboldt-Universität zu Berlin - Internationale Studierende": {
+    "found": 0,
+    "new": 0,
+    "updated": 0,
+    "error": ""
+   },
+   "Topic: Humboldt-Universität zu Berlin - International": {
+    "found": 6,
+    "new": 0,
+    "updated": 6,
+    "error": ""
+   },
+   "Topic: National Institute of Technology Meghalaya - Internal Complaints Committee": {
+    "found": 0,
+    "new": 0,
+    "updated": 0,
+    "error": "robots: https://www.nitm.ac.in/page_details.php?page=internal-complaints-committee disallowed by robots.txt"
+   },
+   "Topic: National Institute of Technology Meghalaya - Internal Quality Assurance cell": {
+    "found": 0,
+    "new": 0,
+    "updated": 0,
+    "error": "robots: https://www.nitm.ac.in/page_details.php?page=internal-quality-assurance-cell-1 disallowed by robots.txt"
+   },
+   "Topic: Universitat Politècnica de València - Los investigadores José Alfonso Antonino Daviu y Miguel Ferrando Bataller reciben el máximo reconocimiento internacional": {
+    "found": 0,
+    "new": 0,
+    "updated": 0,
+    "error": ""
+   }
+  },
+  "finished_at": "2026-12-24T09:03:08.307410+00:00"
+ },
+ {
   "started_at": "2026-12-23T08:52:29.690591+00:00",
   "topic": "perovskite solar cell research internship; thin film materials research internship",
   "where": "GitHub Actions",
