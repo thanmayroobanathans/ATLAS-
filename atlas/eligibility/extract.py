@@ -21,7 +21,7 @@ from datetime import date, datetime
 
 from . import lexicon as lx
 
-EXTRACTOR_VERSION = 1
+EXTRACTOR_VERSION = 2
 
 # commitments the student must be able to confirm (the profile cannot decide them): workload, minimum age, language, time zone
 HOURS_RE = re.compile(r"(?:at least|minimum(?: of)?|min\.?)?\s*(\d{1,2})(?:\s*[-–]\s*(\d{1,2}))?\s*\+?\s*hours?\s*(?:per|a|/|each)\s*week", re.I)
@@ -196,9 +196,18 @@ PCT_RE = re.compile(r"(\d{2}(?:\.\d+)?)\s*%", re.I)
 EXP_RE = re.compile(r"(\d+)\+?(?:\s*(?:-|–|to)\s*(\d+))?\s*(?:\+\s*)?years?(?:['’]s?)?(?: of)?(?: (?:relevant|professional|prior|industry|work|hands-on|practical))*\s+(?:experience|work experience)", re.I)
 NO_EXP_RE = re.compile(r"\bno (?:prior |previous |relevant |professional |industry )*experience(?: is)?(?: (?:required|necessary|needed))?|\bexperience (?:is )?not (?:required|necessary|needed)|\bno prior (?:knowledge|background) (?:is )?(?:required|necessary|needed)|\bfreshers? (?:are )?(?:welcome|eligible|can apply)", re.I)
 SENIOR_RE = re.compile(r"\b(senior|sr\.?|lead|principal|staff|manager|director|head of)\b", re.I)
-LEVELS = {"undergraduate": r"undergrad\w*|bachelor\w*|b\.?\s?tech|b\.?\s?e\b|b\.?\s?sc|bsc|b\.?a\b|first degree",
+LEVELS = {"undergraduate": r"undergrad\w*|bachelor\w*|b\.?\s?tech|b\.?\s?e\b|b\.?\s?sc|bsc|b\.?a\b|first degree|bs[- ]ms|dual[- ]degree|integrated (?:b|m)\.?\s?\w+",
+          "diploma": r"diploma (?:students?|holders?|course|program(?:me)?|in)|polytechnic",
           "masters": r"master\w*|m\.?\s?tech|m\.?\s?sc|msc|mba|postgraduate|post-graduate|graduate (?:students?|degree|programs?|programmes?)",
           "phd": r"ph\.?\s?d|doctoral|doctorate"}
+# Indian academic conventions
+_ORDNUM = {w: i for i, w in enumerate(["first", "second", "third", "fourth", "fifth", "sixth", "seventh", "eighth"], 1)}
+_SEM_N = r"(?P<n>\d|" + "|".join(["one", "two", "three", "four", "five", "six", "seven", "eight", *_ORDNUM]) + r")(?:st|nd|rd|th)?"
+SEMESTER_RE = re.compile(rf"\b(?:complet\w*|finish\w*|pass(?:ed|ing)|after)\b[^.;\n]{{0,40}}?\b{_SEM_N}\s+(?:\w+\s+)?semesters?\b", re.I)
+_CARD = {w: i for i, w in enumerate(["one", "two", "three", "four", "five", "six", "seven", "eight"], 1)}
+# a CGPA cut-off that applies only to students of some institutions ("> 7.5 for IITs, > 8.5 for other institutes")
+INST_RE = re.compile(r"\b(IITs?|IISc|NITs?|IISERs?|NISER|IIITs?|IIEST|CFTIs?|centrally funded|(?:all )?other (?:institut\w+|universit\w+|colleges?))\b", re.I)
+GPA_TIER_RE = re.compile(r"(?:c?gpa)?\s*(?:>=?|≥|above|at least|minimum|of)?\s*(\d(?:\.\d+)?)\s*(?:/\s*10|out of 10)?\s*(?:\([^)]*\)\s*)?(?:for|in case of)\s+(?P<who>[^;,.]*)", re.I)
 STUDENT_WORDS = re.compile(r"\b(students?|enrolled|pursuing|studying|candidates?|applicants?|undergraduates?|postgraduates?|degree|majors?|majoring)\b", re.I)
 GRADUATED_RE = re.compile(r"\b(recent graduates?|graduates? only|graduated|have (?:completed|obtained|earned|received) (?:a|an|their|your) (?:bachelor|master|degree)|completed (?:a|an|their|your) (?:bachelor|master|degree)|fresh graduates?)\b", re.I)
 ENROLLED_RE = re.compile(r"\b(currently|presently)?\s*(enrolled|pursuing|studying|registered)\b|\bcurrent students?\b", re.I)
@@ -224,7 +233,7 @@ TERM_RE2 = re.compile(r"\b(summer|winter)\s+(?:vacation|break|intern\w*)", re.I)
 UNPAID_RE = re.compile(r"\bunpaid\b|\bvolunteer(?:ing)? (?:position|role|basis)\b|\bno (?:stipend|pay|compensation)\b|\bwithout (?:pay|a stipend|compensation)\b", re.I)
 PAY_RE = re.compile(r"(?:stipend|salary|compensation|paid|pay|remuneration|honorarium)[^.\n]{0,40}?(?P<amt>(?:₹|rs\.?|inr|\$|€|£|usd|eur|gbp)\s?[\d,]+(?:\.\d+)?(?:\s?[kK])?(?:\s*(?:-|–|to)\s*(?:₹|rs\.?|inr|\$|€|£)?\s?[\d,]+(?:\.\d+)?(?:\s?[kK])?)?)(?:\s*(?:/|per|a)\s*(?P<per>hour|hr|week|month|day|year|annum))?", re.I)
 PAID_RE = re.compile(r"\bpaid (?:internship|position|role|opportunity|placement)|\b(?:stipend|salary|compensation) (?:is |will be )?(?:provided|offered|included|available)|\bwe pay\b|\bwith (?:a )?stipend", re.I)
-DOC_RE = re.compile(r"\b(r[ée]sum[ée]|cv|curriculum vitae|cover letter|transcripts?|portfolio|references?|letters? of recommendation|statement of purpose|writing sample|github)\b", re.I)
+DOC_RE = re.compile(r"\b(r[ée]sum[ée]|cv|curriculum vitae|cover letter|transcripts?|portfolio|references?|letters? of recommendation|statement of purpose|writing sample|github|no[- ]objection certificate|noc|bonafide(?: certificate)?|sponsorship letter)\b", re.I)
 DOC_CTX = re.compile(r"submit|include|attach|upload|provide|send|apply|application|must|please", re.I)
 ROLLING_RE = re.compile(r"rolling (?:basis|admissions?|applications?|review|deadline)|reviewed on a rolling|until (?:the )?(?:position|role|internship) is filled|year[- ]round|no (?:fixed )?deadline|open until filled|applications? (?:are )?accepted on an ongoing", re.I)
 MONTHS = {m: i for i, m in enumerate(["jan", "feb", "mar", "apr", "may", "jun", "jul", "aug", "sep", "oct", "nov", "dec"], 1)}
@@ -371,8 +380,16 @@ def extract(text: str, *, title: str = "", location: str = "", remote_mode: str 
                     add("graduation_year", lv, v, sent, _conf(lv, sent, strong_elig), "graduation-phrase")
                     break
 
+        if (sm := SEMESTER_RE.search(sent)):
+            n = sm.group("n").lower()
+            add("semesters", level, {"completed_min": int(n) if n.isdigit() else _CARD.get(n) or _ORDNUM[n]}, sent, _conf(level, sent, strong_elig), "semester-phrase")
+
         m = CGPA_RE.search(sent) or CGPA_RE2.search(sent)
-        if m:
+        tiers = [t for t in GPA_TIER_RE.finditer(sent) if INST_RE.search(t.group("who"))] if m else []
+        if tiers:       # different cut-offs for different institutions: keep each with whom it applies to; none decides eligibility by itself
+            for t in tiers:
+                add("cgpa", level, {"min": float(t.group(1)), "scale": 10.0, "scale_inferred": True, "applies_to": t.group("who").strip()}, sent, "medium", "cgpa-by-institution")
+        elif m:
             x, s_ = float(m.group(1)), (float(m.group(2)) if m.group(2) else None)
             inferred_scale = s_ is None
             if s_ is None and x > 4.5:

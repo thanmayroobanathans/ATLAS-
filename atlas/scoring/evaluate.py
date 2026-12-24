@@ -15,7 +15,7 @@ from . import student as S
 
 ELIGIBILITY_KINDS = ["academic_year", "graduation_year", "cgpa", "experience", "education_level", "enrolment", "discipline",
                      "residency", "citizenship", "work_authorisation",
-                     "workload", "age", "language", "timezone"]
+                     "workload", "age", "language", "timezone", "semesters"]
 CLASSES = {"A": "eligible", "B": "potentially_eligible", "C": "ineligible", "D": "unverified", "E": "speculative"}
 CLASS_MEANING = {
     "A": "Eligible: every verified mandatory requirement is satisfied and none is unmet.",
@@ -105,6 +105,8 @@ def _grad(st: S.Student, r: dict) -> Check:
 
 def _cgpa(st: S.Student, r: dict) -> Check:
     v = r["value"]
+    if v.get("applies_to"):
+        return _mk(r, "unclear", f"minimum {v['min']}/{v['scale']:g} applies to students of: {v['applies_to']}. Confirm which group your institution is in")
     if st.cgpa is None or not st.cgpa_scale:
         return _mk(r, "unclear", "your CGPA and its scale are not in the profile")
     need, mine = v["min"] / v["scale"], st.cgpa / st.cgpa_scale
@@ -192,7 +194,7 @@ def _confirm(st: S.Student, r: dict) -> Check:
     return _mk(r, "unclear", f"needs your confirmation ({r['kind']}): {r['excerpt'][:120]}")
 
 
-EVAL = {"workload": _confirm, "age": _confirm, "language": _confirm, "timezone": _confirm, "graduation_year": _grad, "cgpa": _cgpa, "experience": _exp, "education_level": _edu, "enrolment": _enrol, "discipline": _disc,
+EVAL = {"semesters": _confirm, "workload": _confirm, "age": _confirm, "language": _confirm, "timezone": _confirm, "graduation_year": _grad, "cgpa": _cgpa, "experience": _exp, "education_level": _edu, "enrolment": _enrol, "discipline": _disc,
         "residency": _resid, "citizenship": _cit, "work_authorisation": _auth}
 # kinds where two mandatory rows can contradict each other
 CONFLICT_KINDS = {"academic_year", "graduation_year", "education_level", "discipline", "residency", "citizenship", "work_authorisation", "enrolment"}

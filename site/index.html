@@ -28,20 +28,23 @@
   blockquote { margin:6px 0; padding:4px 10px; border-left:3px solid var(--line); color:var(--muted); font-size:13px; }
   details summary { cursor:pointer; color:var(--accent); margin-top:6px; }
   table { width:100%; border-collapse:collapse; font-size:13px; } td, th { padding:6px; border-bottom:1px solid var(--line); text-align:left; vertical-align:top; word-break:break-word; }
+  .stats { display:flex; gap:8px; flex-wrap:wrap; margin:12px 0; } .stats div { background:var(--card); border:1px solid var(--line); border-radius:10px; padding:8px 12px; min-width:110px; font-size:13px; color:var(--muted); } .stats b { display:block; font-size:20px; color:var(--ink); }
   .empty { text-align:center; padding:30px 10px; color:var(--muted); }
   ol li { margin:4px 0; }
 </style>
 </head>
 <body>
 <header>
-  <h1>ATLAS</h1>
-  <p>Internship and research opportunities retrieved from official public sources. Every record shows where it came from and when. Nothing here is invented.</p>
+  <h1>ATLAS India</h1>
+  <p>Internship and research opportunities retrieved from official public sources, India first. Every record shows where it came from and when. Nothing here is invented.</p>
   <div class="bar">
     <a class="btn" id="runlink" href="#" target="_blank" rel="noopener">Search a topic</a>
     <span class="muted small" id="lastrun"></span>
   </div>
   <div class="tabs" role="tablist">
     <button role="tab" data-t="opps" aria-selected="true">Opportunities</button>
+    <button role="tab" data-t="orgs" aria-selected="false">Organisations</button>
+    <button role="tab" data-t="excluded" aria-selected="false">Filtered out</button>
     <button role="tab" data-t="runs" aria-selected="false">Runs</button>
     <button role="tab" data-t="sources" aria-selected="false">Sources</button>
     <button role="tab" data-t="attempts" aria-selected="false">Retrieval log</button>
@@ -50,13 +53,18 @@
 </header>
 <main>
   <section id="opps">
+    <div class="stats" id="stats"></div>
     <div class="bar">
       <input type="search" id="q" placeholder="Filter: title, organisation, location, requirement…">
-      <select id="cat"><option value="">All kinds</option><option value="confirmed">Advertised vacancy</option><option value="interest">Open application</option><option value="research">Research enquiry</option><option value="speculative">Speculative</option></select>
-      <select id="mode"><option value="">Any work mode</option><option>remote</option><option>hybrid</option><option>onsite</option></select>
+      <select id="where" aria-label="Location"><option value="">Anywhere</option><option value="in_india">In India</option><option value="notrestricted">Not restricted to other citizens</option></select>
+      <select id="opening" aria-label="Status"><option value="">Any status</option><option value="open">Open</option><option value="upcoming">Upcoming</option><option value="unconfirmed">Not confirmed open</option><option value="lead">Lead only</option><option value="not_seen">Not seen recently</option><option value="closed">Closed</option></select>
+      <select id="type" aria-label="Type"><option value="">All types</option><option value="internship">Internship</option><option value="research">Research</option><option value="fellowship">Fellowship</option><option value="training">Training</option><option value="apprenticeship">Apprenticeship</option></select>
+      <select id="mode" aria-label="Work mode"><option value="">Any work mode</option><option>remote</option><option>hybrid</option><option>onsite</option></select>
     </div>
     <div id="opplist"></div>
   </section>
+  <section id="orgs" hidden></section>
+  <section id="excluded" hidden></section>
   <section id="runs" hidden></section>
   <section id="sources" hidden></section>
   <section id="attempts" hidden></section>
@@ -68,7 +76,7 @@
         <li>Tap <strong>Run workflow</strong>, type a topic such as <em>perovskite solar cell research internship</em>, and confirm.</li>
         <li>After a few minutes, reload this page. The <strong>Runs</strong> tab shows what was searched, what was found and what failed.</li>
       </ol>
-      <p class="muted small">How it works: the topic is searched in OpenAlex to find institutions publishing on it; their official websites come from OpenAlex/ROR; only careers or internship links on the same official domain are followed. Starter job boards (Greenhouse, Lever, Ashby) are read too. robots.txt and rate limits are respected, logins and blocks are never bypassed, and every attempt is logged. A posting is kept only if its title says it is an internship (or the page invites student applications), and requirements are shown with the exact text they were read from.</p>
+      <p class="muted small">How it works: the topic is searched in OpenAlex to find institutions publishing on it; their official websites come from OpenAlex/ROR; only careers or internship links on the same official domain are followed. Starter job boards (Greenhouse, Lever, Ashby) are read too. robots.txt and rate limits are respected, logins and blocks are never bypassed, and every attempt is logged. A posting is kept only if its title says it is an internship, traineeship or student programme (or the page invites student applications); it is called <strong>open</strong> only when the official source shows a current deadline or a live application listing, and requirements are shown with the exact text they were read from.</p>
       <p class="muted small">Discovery also runs once a day on its own. This page is public: it holds only public postings and fetch logs, never your profile.</p>
     </div>
   </section>
@@ -80,7 +88,9 @@ const $ = (id) => document.getElementById(id);
 const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;" }[c]));
 const when = (d) => d ? new Date(d).toLocaleString() : "—";
 const safeUrl = (u) => /^https?:\/\//i.test(u || "") ? u : "#";
-const KIND = { confirmed:"Advertised vacancy", interest:"Open application (no specific vacancy)", research:"Research enquiry (not a vacancy)", speculative:"Speculative (no vacancy listed)" };
+const OPENING = { open:"Open", upcoming:"Upcoming", unconfirmed:"Not confirmed open", lead:"Lead only, no opening", not_seen:"Not seen recently", closed:"Closed" };
+const ACCESS = { in_india:"In India", restricted:"Restricted to other citizens", check:"Outside India or unknown" };
+const BASIS = { atlas_live:"read by ATLAS", "web_search_2026-12-24":"address found by web search", supplied_unchecked:"address not checked yet" };
 async function load(name) { try { const r = await fetch(`data/${name}.json`, { cache:"no-store" }); return r.ok ? r.json() : []; } catch { return []; } }
 
 document.querySelectorAll(".tabs button").forEach((b) => b.onclick = () => {
@@ -90,17 +100,20 @@ document.querySelectorAll(".tabs button").forEach((b) => b.onclick = () => {
 
 let OPPS = [];
 function renderOpps() {
-  const q = $("q").value.toLowerCase().trim(), cat = $("cat").value, mode = $("mode").value;
-  const list = OPPS.filter((o) => (!cat || o.category === cat) && (!mode || o.remote_mode === mode) &&
-    (!q || JSON.stringify([o.title, o.company, o.location, o.description, o.requirements.map((r) => r.excerpt)]).toLowerCase().includes(q)));
+  const q = $("q").value.toLowerCase().trim(), where = $("where").value, opening = $("opening").value, type = $("type").value, mode = $("mode").value;
+  const list = OPPS.filter((o) => (!where || (where === "in_india" ? o.quality.india_access === where : o.quality.india_access !== "restricted")) &&
+    (!opening || o.quality.opening === opening) && (!type || o.quality.type === type) && (!mode || o.remote_mode === mode) &&
+    (!q || JSON.stringify([o.title, o.company, o.places.map((p) => p.location), o.description, o.requirements.map((r) => r.excerpt)]).toLowerCase().includes(q)));
   $("opplist").innerHTML = list.length ? list.map((o) => `
     <article class="card">
       <h3><a href="${esc(safeUrl(o.url))}" target="_blank" rel="noopener">${esc(o.title)}</a></h3>
-      <div>${esc(o.company)}${o.location ? " · " + esc(o.location) : ""}${o.remote_mode ? " · " + esc(o.remote_mode) : ""}</div>
+      <div>${esc(o.company)}${o.places.some((p) => p.location) ? " · " + o.places.filter((p) => p.location).map((p) => o.places.length > 1 ? `<a href="${esc(safeUrl(p.url))}" target="_blank" rel="noopener">${esc(p.location)}</a>` : esc(p.location)).join("; ") : ""}${o.remote_mode ? " · " + esc(o.remote_mode) : ""}</div>
       <div class="small" style="margin-top:4px">
+        <span class="chip ${o.quality.opening === "open" ? "live" : "notlive"}">${esc(OPENING[o.quality.opening])}</span><span class="chip">${esc(o.quality.type)}</span><span class="chip">${esc(ACCESS[o.quality.india_access])}</span>
         <span class="chip ${o.live ? "live" : "notlive"}">${o.live ? "retrieved live" : "not live-retrieved"}</span>
-        <span class="chip">${esc(KIND[o.category] || o.category)}</span><span class="chip">${esc(o.source)}</span>
+        <span class="chip" title="${esc(o.quality.evidence.missing.length ? "Missing: " + o.quality.evidence.missing.join("; ") : "Nothing missing")}">evidence ${o.quality.evidence.score}/100</span>
       </div>
+      <div class="small muted" style="margin-top:4px">Status: ${esc(o.quality.opening_reason)}${o.quality.india_access === "restricted" ? "<br>Access: " + esc(o.quality.india_access_reason) : ""}</div>
       <div class="small muted" style="margin-top:4px">Official source: <a href="${esc(safeUrl(o.source_url))}" target="_blank" rel="noopener">${esc(o.source_url)}</a><br>
         Retrieved ${when(o.retrieved_at)} · first seen ${when(o.first_seen_at)} · last seen ${when(o.last_seen_at)}${o.posted_at ? " · posted " + when(o.posted_at) : ""}</div>
       ${o.apply_url ? `<div class="small" style="margin-top:4px"><a href="${esc(safeUrl(o.apply_url))}" target="_blank" rel="noopener">Apply on the official page</a> (ATLAS never applies for you)</div>` : ""}
@@ -113,12 +126,18 @@ function renderOpps() {
     </article>`).join("")
     : `<div class="empty">${OPPS.length ? "Nothing matches these filters." : "No opportunities stored yet. Run a search (see “How to search”), or wait for the daily run. The Runs and Retrieval log tabs show what was tried and why anything failed."}</div>`;
 }
-["q", "cat", "mode"].forEach((id) => $(id).oninput = renderOpps);
+["q", "where", "opening", "type", "mode"].forEach((id) => $(id).oninput = renderOpps);
 
 (async () => {
-  const [opps, runs, sources, attempts] = await Promise.all(["opportunities", "runs", "sources", "attempts"].map(load));
+  const [opps, runs, sources, attempts, orgs, excluded, summary] = await Promise.all(["opportunities", "runs", "sources", "attempts", "organisations", "excluded", "summary"].map(load));
   OPPS = opps; renderOpps();
   $("lastrun").textContent = runs[0] ? `Last run ${when(runs[0].finished_at || runs[0].started_at)} · ${opps.length} opportunities stored` : "No discovery run yet";
+  if (summary.opening) $("stats").innerHTML = [[summary.opening.open, "open"], [summary.india_access.in_india, "in India"], [summary.opening.unconfirmed + summary.opening.upcoming, "to confirm"], [summary.filtered_out, "filtered out"]].map(([n, t]) => `<div><b>${n}</b>${t}</div>`).join("");
+  $("orgs").innerHTML = `<p class="muted small">Organisations ATLAS knows about in India. Being listed here does <strong>not</strong> mean there is an opening.</p>` + orgs.map((o) => `<div class="card"><h3><a href="${esc(safeUrl(o.website))}" target="_blank" rel="noopener">${esc(o.organisation)}</a></h3>
+      <div class="small muted">${esc(o.category.replace(/_/g, " "))}${o.city ? " · " + esc(o.city) : ""} · ${esc(o.fields.join(", "))}</div>
+      <div class="small">${o.watched ? (o.opportunities ? `${o.opportunities} programme(s) found, ${o.open} confirmed open` : "Checked daily; nothing found so far") : "Not checked automatically yet; visit the official website"}</div>
+      ${o.pages.map((p) => `<div class="small"><a href="${esc(safeUrl(p.url))}" target="_blank" rel="noopener">${esc(p.name)}</a> <span class="muted">(${esc(BASIS[p.url_basis] || p.url_basis)})${p.note ? " " + esc(p.note) : ""}</span></div>`).join("")}</div>`).join("");
+  $("excluded").innerHTML = `<p class="muted small">Records that matched an internship word but are not student opportunities. They are kept here with the reason so mistakes can be spotted.</p>` + (excluded.length ? `<div class="card"><table><tr><th>Title</th><th>Why it was removed</th></tr>${excluded.map((e) => `<tr><td><a href="${esc(safeUrl(e.url))}" target="_blank" rel="noopener">${esc(e.title)}</a><br><span class="muted">${esc(e.company)}</span></td><td>${esc(e.reason)}</td></tr>`).join("")}</table></div>` : `<div class="empty">Nothing filtered out.</div>`);
   $("runs").innerHTML = runs.length ? runs.map((r) => `<div class="card">
       <h3>${r.topic ? "Topic: " + esc(r.topic) : "Scheduled run (all sources)"}</h3>
       <div class="small muted">${when(r.started_at)} → ${when(r.finished_at)} · ${esc(r.where)}</div>

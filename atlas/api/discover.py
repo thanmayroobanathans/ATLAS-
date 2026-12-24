@@ -15,6 +15,7 @@ from ..audit import audit
 from ..db import get_db
 from ..discovery.query import matches_spec, parse_instruction
 from ..discovery.runner import validate_source
+from ..discovery.india import organisations, seed_india
 from ..discovery.starter import STARTER, seed_starter
 from ..discovery.sources import SOURCES
 from ..tasks import enqueue
@@ -63,6 +64,14 @@ def add_starter_sources(u: m.User = Depends(current_user), db: Session = Depends
     n = seed_starter(db, u.id)
     audit(db, "source.starter", user_id=u.id, added=n)
     return {"added": n, "starter": [{"kind": k, "name": nm} for k, nm, _ in STARTER]}
+
+
+@router.post("/sources/india")
+def add_india_sources(u: m.User = Depends(current_user), db: Session = Depends(get_db)):
+    """Add the India registry's official programme pages (idempotent). They only say where to look; they are not results."""
+    n = seed_india(db, u.id)
+    audit(db, "source.india", user_id=u.id, added=n)
+    return {"added": n, "organisations": organisations()}
 
 
 @router.delete("/sources/{sid}", status_code=204)

@@ -89,3 +89,19 @@
 33. **Harness honesty.** Gold labels are written from the page text, not from extractor output. The harness reports FP and FN separately, lists every
     one with its excerpt, and states `live_validated: false` unless a case has provenance `live-fetch`. One discrepancy is documented and pinned in a test:
     "unable to sponsor visas" inherits the posting location's country.
+
+## ATLAS India v1.1 (2026-12-24)
+34. **"intern" is a whole word.** As a prefix it matched "International" and "Internal Complaints Committee", and those links used both slots per university
+    in the topic search. Affected sources are switched off with a reason, not deleted.
+35. **Excluded, with a reason, never silently.** Titles where "intern" means "internal" (Romanian etc.), graduate/management trainee jobs, and office, policy or
+    result pages are not opportunities. Stored records that fail this today are published under "Filtered out", so mistakes are visible. No record is deleted.
+36. **`open` needs evidence.** A record is open only with a future or rolling deadline on the official page, or a live listing on the employer's own job board.
+    A programme page without a current date is "not confirmed open". An organisation in the registry is never an opening.
+37. **The page behind a link is read** (same official domain, at most `follow` pages per source, menus removed), so requirements come from the posting itself.
+    PDF adverts are recorded as not read.
+38. **Bodies of pages that produced nothing are not stored.** They were 34 of 42 MB in the published database, which was growing about 5 MB a day towards
+    GitHub's 100 MB file limit. The attempt and its result are still logged. Existing rows were left alone.
+39. **CGPA cut-offs that depend on the applicant's institution** ("7.5 for IITs, 8.5 for others") are stored separately with whom they apply to, and stay
+    "needs confirmation". Taking the first number gave a wrong verdict for everyone else.
+40. **No new tables.** Status, type, access and evidence score are computed from stored facts at export. A graph schema can wait until there is data for it.
+    Eligibility, relevance and readiness depend on a person, so they stay in the private app; the public site shows only status, access and evidence.

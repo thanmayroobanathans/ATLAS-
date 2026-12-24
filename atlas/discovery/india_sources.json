@@ -1,0 +1,376 @@
+{
+ "about": "Where ATLAS looks in India. An entry is an organisation or a page to check, never a claim that an opening exists. url_basis: atlas_live = ATLAS has already read it; web_search_2026-12-24 = the official page appeared in a web search that day, not yet read by ATLAS; supplied_unchecked = address supplied by the user, not checked. Organisations are listed from general knowledge and are not crawled.",
+ "collection": {
+  "method": "career_page",
+  "frequency": "daily",
+  "policy": "robots.txt obeyed, same official domain only, no login, at most 6 linked pages per source, page text and quotes kept as evidence"
+ },
+ "sources": [
+  {
+   "id": "isro",
+   "organisation": "ISRO / Department of Space",
+   "name": "ISRO / Department of Space",
+   "category": "government_research",
+   "website": "https://www.isro.gov.in",
+   "url": "https://www.isro.gov.in/InternshipAndProjects.html",
+   "programme": "ISRO Internship and Student Project Trainee Schemes",
+   "follow": 6,
+   "priority": 1,
+   "fields": [
+    "aerospace",
+    "engineering",
+    "physics"
+   ],
+   "city": "Bengaluru",
+   "url_basis": "web_search_2026-12-24",
+   "note": "Applications go to the individual centre, not to one central form."
+  },
+  {
+   "id": "drdo",
+   "organisation": "DRDO",
+   "name": "DRDO",
+   "category": "government_research",
+   "website": "https://www.drdo.gov.in",
+   "url": "https://www.drdo.gov.in/scheme-internship-students",
+   "programme": "DRDO Scheme of Internship of Students",
+   "follow": 6,
+   "priority": 1,
+   "fields": [
+    "aerospace",
+    "engineering",
+    "materials"
+   ],
+   "city": "New Delhi",
+   "url_basis": "web_search_2026-12-24",
+   "note": "Laboratories publish their own advertisements, often as PDF files, which ATLAS does not read yet."
+  },
+  {
+   "id": "csir-igib",
+   "organisation": "CSIR-IGIB",
+   "name": "CSIR-IGIB",
+   "category": "government_research",
+   "website": "https://www.igib.res.in",
+   "url": "https://www.igib.res.in/ResearchTrainee",
+   "programme": "CSIR-IGIB Research Trainees",
+   "follow": 6,
+   "priority": 1,
+   "fields": [
+    "life sciences"
+   ],
+   "city": "New Delhi",
+   "url_basis": "web_search_2026-12-24",
+   "note": ""
+  },
+  {
+   "id": "csir-ccmb",
+   "organisation": "CSIR-CCMB",
+   "name": "CSIR-CCMB",
+   "category": "government_research",
+   "website": "https://ccmb.res.in",
+   "url": "https://ccmb.res.in/dissertation-research-training-program/",
+   "programme": "CSIR-CCMB Dissertation / Research Training Programme",
+   "follow": 6,
+   "priority": 1,
+   "fields": [
+    "life sciences"
+   ],
+   "city": "Hyderabad",
+   "url_basis": "web_search_2026-12-24",
+   "note": ""
+  },
+  {
+   "id": "rrcat",
+   "organisation": "Raja Ramanna Centre for Advanced Technology",
+   "name": "Raja Ramanna Centre for Advanced Technology",
+   "category": "government_research",
+   "website": "https://www.rrcat.gov.in",
+   "url": "https://www.rrcat.gov.in/hrd/ProjectWork_Training_Opper.html",
+   "programme": null,
+   "follow": 6,
+   "priority": 1,
+   "fields": [
+    "physics",
+    "engineering"
+   ],
+   "city": "Indore",
+   "url_basis": "atlas_live",
+   "note": ""
+  },
+  {
+   "id": "jncasr",
+   "organisation": "JNCASR",
+   "name": "JNCASR",
+   "category": "government_research",
+   "website": "https://www.jncasr.ac.in",
+   "url": "https://www.jncasr.ac.in/fandeprogrammes",
+   "programme": "JNCASR Fellowships and Extension Programmes",
+   "follow": 6,
+   "priority": 1,
+   "fields": [
+    "materials",
+    "chemistry",
+    "physics"
+   ],
+   "city": "Bengaluru",
+   "url_basis": "web_search_2026-12-24",
+   "note": ""
+  },
+  {
+   "id": "iitb-ircc",
+   "organisation": "IIT Bombay (IRCC)",
+   "name": "IIT Bombay (IRCC)",
+   "category": "academic_research",
+   "website": "https://ircc.iitb.ac.in",
+   "url": "https://ircc.iitb.ac.in/IRCC-Webpage/IITBInternship/",
+   "programme": "IIT Bombay Research Internship",
+   "follow": 6,
+   "priority": 1,
+   "fields": [
+    "engineering",
+    "science"
+   ],
+   "city": "Mumbai",
+   "url_basis": "web_search_2026-12-24",
+   "note": ""
+  },
+  {
+   "id": "iitr-spark",
+   "organisation": "IIT Roorkee",
+   "name": "IIT Roorkee SPARK",
+   "category": "academic_research",
+   "website": "https://spark.iitr.ac.in",
+   "url": "https://spark.iitr.ac.in/",
+   "programme": "IIT Roorkee SPARK Summer Internship",
+   "follow": 6,
+   "priority": 1,
+   "fields": [
+    "engineering",
+    "science"
+   ],
+   "city": "Roorkee",
+   "url_basis": "supplied_unchecked",
+   "note": "CGPA cut-offs differ by the type of institution the applicant studies at."
+  },
+  {
+   "id": "iitgn-srip",
+   "organisation": "IIT Gandhinagar",
+   "name": "IIT Gandhinagar SRIP",
+   "category": "academic_research",
+   "website": "https://srip.iitgn.ac.in",
+   "url": "https://srip.iitgn.ac.in/info/",
+   "programme": "IIT Gandhinagar Summer Research Internship Program (SRIP)",
+   "follow": 6,
+   "priority": 1,
+   "fields": [
+    "engineering",
+    "science"
+   ],
+   "city": "Gandhinagar",
+   "url_basis": "web_search_2026-12-24",
+   "note": ""
+  },
+  {
+   "id": "iitm-ed",
+   "organisation": "IIT Madras",
+   "name": "IIT Madras Engineering Design",
+   "category": "academic_research",
+   "website": "https://ed.iitm.ac.in",
+   "url": "https://ed.iitm.ac.in/summerfellowship.html",
+   "programme": "IIT Madras Summer Fellowship (Engineering Design)",
+   "follow": 6,
+   "priority": 1,
+   "fields": [
+    "mechanical engineering",
+    "robotics"
+   ],
+   "city": "Chennai",
+   "url_basis": "web_search_2026-12-24",
+   "note": ""
+  },
+  {
+   "id": "iitkgp-grishma",
+   "organisation": "IIT Kharagpur",
+   "name": "IIT Kharagpur GRISHMA",
+   "category": "academic_research",
+   "website": "https://kriti.iitkgp.ac.in",
+   "url": "https://kriti.iitkgp.ac.in/programs/grishma",
+   "programme": "IIT Kharagpur GRISHMA UG Internship",
+   "follow": 6,
+   "priority": 1,
+   "fields": [
+    "engineering",
+    "science"
+   ],
+   "city": "Kharagpur",
+   "url_basis": "web_search_2026-12-24",
+   "note": ""
+  },
+  {
+   "id": "iiserpune",
+   "organisation": "IISER Pune",
+   "name": "IISER Pune",
+   "category": "academic_research",
+   "website": "https://www.iiserpune.ac.in",
+   "url": "https://www.iiserpune.ac.in/SummerStudentProgrammes",
+   "programme": "IISER Pune Summer Student Programme",
+   "follow": 6,
+   "priority": 1,
+   "fields": [
+    "physics",
+    "chemistry",
+    "life sciences",
+    "mathematics"
+   ],
+   "city": "Pune",
+   "url_basis": "web_search_2026-12-24",
+   "note": ""
+  },
+  {
+   "id": "nptel",
+   "organisation": "NPTEL",
+   "name": "NPTEL",
+   "category": "academic_research",
+   "website": "https://nptel.ac.in",
+   "url": "https://nptel.ac.in/internship",
+   "programme": "NPTEL Internship",
+   "follow": 6,
+   "priority": 2,
+   "fields": [
+    "engineering",
+    "science"
+   ],
+   "city": "",
+   "url_basis": "web_search_2026-12-24",
+   "note": "Aimed at NPTEL course toppers and high scorers; check the page for the current rule."
+  },
+  {
+   "id": "anrf-vritika",
+   "organisation": "ANRF / SERB Abhyaas (VRITIKA)",
+   "name": "ANRF / SERB Abhyaas (VRITIKA)",
+   "category": "national_programme",
+   "website": "https://serb.gov.in",
+   "url": "https://serb.gov.in/index.php/page/abhyaas",
+   "programme": "SERB Abhyaas: VRITIKA Research Internship",
+   "follow": 6,
+   "priority": 2,
+   "fields": [
+    "science",
+    "engineering"
+   ],
+   "city": "New Delhi",
+   "url_basis": "supplied_unchecked",
+   "note": "Primarily for postgraduate students."
+  },
+  {
+   "id": "aicte",
+   "organisation": "AICTE National Internship Portal",
+   "name": "AICTE National Internship Portal",
+   "category": "national_programme",
+   "website": "https://internship.aicte-india.org",
+   "url": "https://internship.aicte-india.org/",
+   "programme": null,
+   "follow": 6,
+   "priority": 1,
+   "fields": [
+    "engineering",
+    "management"
+   ],
+   "city": "New Delhi",
+   "url_basis": "supplied_unchecked",
+   "note": "An aggregator: check each posting with the organisation offering it."
+  }
+ ],
+ "organisations": [
+  {
+   "organisation": "Tata Motors",
+   "category": "industry",
+   "sector": "automotive",
+   "website": "https://www.tatamotors.com",
+   "city": "Mumbai"
+  },
+  {
+   "organisation": "Mahindra & Mahindra",
+   "category": "industry",
+   "sector": "automotive",
+   "website": "https://www.mahindra.com",
+   "city": "Mumbai"
+  },
+  {
+   "organisation": "TVS Motor Company",
+   "category": "industry",
+   "sector": "automotive",
+   "website": "https://www.tvsmotor.com",
+   "city": "Chennai"
+  },
+  {
+   "organisation": "Ashok Leyland",
+   "category": "industry",
+   "sector": "automotive",
+   "website": "https://www.ashokleyland.com",
+   "city": "Chennai"
+  },
+  {
+   "organisation": "Hindustan Aeronautics Limited",
+   "category": "industry",
+   "sector": "aerospace",
+   "website": "https://hal-india.co.in",
+   "city": "Bengaluru"
+  },
+  {
+   "organisation": "Larsen & Toubro",
+   "category": "industry",
+   "sector": "manufacturing",
+   "website": "https://www.larsentoubro.com",
+   "city": "Mumbai"
+  },
+  {
+   "organisation": "Bharat Forge",
+   "category": "industry",
+   "sector": "manufacturing",
+   "website": "https://www.bharatforge.com",
+   "city": "Pune"
+  },
+  {
+   "organisation": "Godrej Enterprises Group",
+   "category": "industry",
+   "sector": "manufacturing",
+   "website": "https://www.godrejenterprises.com",
+   "city": "Mumbai"
+  },
+  {
+   "organisation": "NTPC",
+   "category": "industry",
+   "sector": "energy",
+   "website": "https://ntpc.co.in",
+   "city": "New Delhi"
+  },
+  {
+   "organisation": "BHEL",
+   "category": "industry",
+   "sector": "energy",
+   "website": "https://www.bhel.com",
+   "city": "New Delhi"
+  },
+  {
+   "organisation": "Tata Power",
+   "category": "industry",
+   "sector": "energy",
+   "website": "https://www.tatapower.com",
+   "city": "Mumbai"
+  },
+  {
+   "organisation": "Tata Electronics",
+   "category": "industry",
+   "sector": "semiconductors",
+   "website": "https://www.tataelectronics.com",
+   "city": ""
+  },
+  {
+   "organisation": "CG Power and Industrial Solutions",
+   "category": "industry",
+   "sector": "semiconductors",
+   "website": "https://www.cgglobal.com",
+   "city": "Mumbai"
+  }
+ ]
+}

@@ -30,7 +30,7 @@ def main() -> int:
     ap.add_argument("--topic", action="append", default=[], help="free text; finds organisations working on it and reads their official careers pages")
     ap.add_argument("--db", default="public-data/atlas.db")
     ap.add_argument("--out", default="site/data")
-    ap.add_argument("--no-starter", action="store_true", help="do not add the built-in starter job boards")
+    ap.add_argument("--no-starter", action="store_true", help="do not add the built-in starter job boards or the India registry")
     ap.add_argument("--export-only", action="store_true")
     ap.add_argument("--topics-file", default="topics.txt", help="standing topics, one per line, searched when no --topic is given")
     a = ap.parse_args()
@@ -49,9 +49,11 @@ def main() -> int:
 
     from atlas import db as dbm
     from atlas import models as m
+    from atlas.discovery.india import seed_india
     from atlas.discovery.query import parse_instruction
     from atlas.discovery.runner import run_discovery
     from atlas.discovery.starter import seed_starter
+    from atlas.discovery.topic import retire_mislinked
     from atlas.migrate import run_migrations
     from atlas.security import hash_password
 
@@ -66,6 +68,8 @@ def main() -> int:
         uid = u.id
         if not a.no_starter and not a.export_only:
             seed_starter(db, uid)
+            seed_india(db, uid)
+            retire_mislinked(db, uid)
 
     run = {"started_at": datetime.now(timezone.utc).isoformat(), "topic": "; ".join(topics), "where": "GitHub Actions" if os.getenv("GITHUB_ACTIONS") else "local"}
     if not a.export_only:
@@ -94,22 +98,42 @@ def export(out: Path, run: dict | None) -> None:
 
     from atlas import db as dbm
     from atlas import models as m
+    from atlas.discovery import quality
+    from atlas.discovery.india import organisations
 
+    today = datetime.now(timezone.utc).date()
     out.mkdir(parents=True, exist_ok=True)
     iso = lambda d: d.isoformat() if d else None  # noqa: E731
     with dbm.session_scope() as db:
-        opps = []
+        opps, excluded = [], []
         for o in db.scalars(select(m.Opportunity).order_by(m.Opportunity.first_seen_at.desc())):
             snap = db.get(m.OpportunitySnapshot, o.snapshot_id) if o.snapshot_id else None
             reqs = [{"kind": r.kind, "level": r.level, "value": r.value, "status": r.status, "confidence": r.confidence,
                      "excerpt": r.excerpt, "source_url": r.source_url}
                     for r in db.scalars(select(m.OpportunityRequirement).where(m.OpportunityRequirement.opportunity_id == o.id).order_by(m.OpportunityRequirement.id))]
-            opps.append({"id": o.id, "title": o.title, "company": o.company.name, "website": o.company.website, "category": o.category,
+            rec = {"id": o.id, "title": o.title, "company": o.company.name, "website": o.company.website, "category": o.category,
                          "location": o.location, "remote_mode": o.remote_mode, "url": o.url, "apply_url": o.apply_url, "source": o.source,
                          "source_url": o.source_url, "posted_at": iso(o.posted_at), "first_seen_at": iso(o.first_seen_at),
                          "last_seen_at": iso(o.last_seen_at), "description": (o.description or "")[:6000],
                          "live": bool(snap and snap.is_live), "retrieved_at": iso(snap.fetched_at) if snap else None,
-                         "snapshot_hash": snap.content_hash if snap else None, "requirements": reqs})
+                         "snapshot_hash": snap.content_hash if snap else None, "requirements": reqs}
+            q = quality.assess({"title": o.title, "category": o.category, "source": o.source, "last_seen": o.last_seen_at.date(), "description": o.description,
+                                "location": o.location, "url": o.url, "apply_url": o.apply_url, "live": rec["live"]}, reqs, today)
+            if q["excluded"]:       # kept in the database and shown under "Filtered out" with the reason, so a wrong exclusion can be seen
+                excluded.append({"id": o.id, "title": o.title, "company": o.company.name, "url": o.url, "source_url": o.source_url, "reason": q["excluded"]})
+            else:
+                opps.append({**rec, "quality": q})
+        records = len(opps)
+        opps = quality.group(opps)
+        names = {}
+        for g in opps:
+            names.setdefault(g["company"], []).append(g["quality"]["opening"])
+        orgs = [{**x, "opportunities": len(names.get(x["organisation"], [])), "open": names.get(x["organisation"], []).count("open")} for x in organisations()]
+        count = lambda f, v: sum(g["quality"][f] == v for g in opps)  # noqa: E731
+        top = max(((len(v), k) for k, v in names.items()), default=(0, ""))
+        summary = {"generated_at": datetime.now(timezone.utc).isoformat(), "opportunities": len(opps), "records": records, "filtered_out": len(excluded),
+                   "opening": {k: count("opening", k) for k in quality.OPENING}, "india_access": {k: count("india_access", k) for k in ("in_india", "check", "restricted")},
+                   "largest_organisation": {"name": top[1], "opportunities": top[0]}}
         attempts = [{"at": iso(x.attempted_at), "url": x.url, "host": x.host, "outcome": x.outcome, "http": x.http_status,
                      "detail": x.detail, "live": x.is_live}
                     for x in db.scalars(select(m.FetchAttempt).order_by(m.FetchAttempt.id.desc()).limit(500))]
@@ -121,7 +145,7 @@ def export(out: Path, run: dict | None) -> None:
     runs = json.loads(runs_f.read_text()) if runs_f.exists() else []
     if run:
         runs = [run, *runs][:100]
-    for name, data in (("opportunities.json", opps), ("attempts.json", attempts), ("sources.json", sources), ("runs.json", runs)):
+    for name, data in (("opportunities.json", opps), ("excluded.json", excluded), ("organisations.json", orgs), ("summary.json", summary), ("attempts.json", attempts), ("sources.json", sources), ("runs.json", runs)):
         (out / name).write_text(json.dumps(data, indent=1, ensure_ascii=False, default=str), encoding="utf-8")
 
 
