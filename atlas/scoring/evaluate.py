@@ -15,7 +15,7 @@ from . import student as S
 
 ELIGIBILITY_KINDS = ["academic_year", "graduation_year", "cgpa", "experience", "education_level", "enrolment", "discipline",
                      "residency", "citizenship", "work_authorisation",
-                     "workload", "age", "language", "timezone"]
+                     "workload", "age", "language", "timezone", "semesters"]
 CLASSES = {"A": "eligible", "B": "potentially_eligible", "C": "ineligible", "D": "unverified", "E": "speculative"}
 CLASS_MEANING = {
     "A": "Eligible: every verified mandatory requirement is satisfied and none is unmet.",
@@ -192,7 +192,7 @@ def _confirm(st: S.Student, r: dict) -> Check:
     return _mk(r, "unclear", f"needs your confirmation ({r['kind']}): {r['excerpt'][:120]}")
 
 
-EVAL = {"workload": _confirm, "age": _confirm, "language": _confirm, "timezone": _confirm, "graduation_year": _grad, "cgpa": _cgpa, "experience": _exp, "education_level": _edu, "enrolment": _enrol, "discipline": _disc,
+EVAL = {"semesters": _confirm, "workload": _confirm, "age": _confirm, "language": _confirm, "timezone": _confirm, "graduation_year": _grad, "cgpa": _cgpa, "experience": _exp, "education_level": _edu, "enrolment": _enrol, "discipline": _disc,
         "residency": _resid, "citizenship": _cit, "work_authorisation": _auth}
 # kinds where two mandatory rows can contradict each other
 CONFLICT_KINDS = {"academic_year", "graduation_year", "education_level", "discipline", "residency", "citizenship", "work_authorisation", "enrolment"}
@@ -205,7 +205,9 @@ def evaluate(st: S.Student, reqs: list[dict]) -> list[Check]:
             start = _d(r["value"]["date"]) if start is None else min(start, _d(r["value"]["date"]))
     checks: list[Check] = []
     for r in reqs:
-        if r["kind"] == "academic_year":
+        if r["value"].get("applies_to"):         # stated for one group of applicants only: never decides for everyone
+            checks.append(_mk(r, "unclear", f"this condition applies only to: {r['value']['applies_to']}. Confirm whether that is you: {r['excerpt'][:120]}"))
+        elif r["kind"] == "academic_year":
             checks.append(_year(st, r, start))
         elif r["kind"] in EVAL:
             checks.append(EVAL[r["kind"]](st, r))

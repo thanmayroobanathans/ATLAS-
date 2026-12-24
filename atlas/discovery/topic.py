@@ -25,7 +25,10 @@ from ..outreach.discovery import HttpJsonClient, openalex, ror_website
 from ..sources.recorder import DbRecorder
 
 log = logging.getLogger("atlas.discovery.topic")
-CAREER_RE = re.compile(r"career|intern|student|opportunit|vacanc|recruit|fellowship|training|visiting|join[- ]us|work[- ]with[- ]us|jobs?\b|apply", re.I)
+# "intern" must be the whole word: as a prefix it matched "International" and "Internal Complaints Committee", which used up both links per organisation
+INTERN_WORD = r"(?<![a-z])intern(?:s|ships?|ship[-_ ]?\w*)?(?![a-z])"
+CAREER_RE = re.compile(INTERN_WORD + r"|career|summer[-_ ]?(?:research|programme|program|fellow)|student[-_ ]?(?:project|opportunit|research)|research[-_ ]?trainee|opportunit|vacanc|recruit|fellowship|training|visiting|join[- ]us|work[- ]with[- ]us|jobs?\b", re.I)
+NOT_CAREER_RE = re.compile(r"international|internal\b|admission|conference|workshop|alumni|complaint|grievance|tender|visiting (?:hours|faculty)|online[-_ ]?(?:mba|degree)|faculty training", re.I)
 SKIP_RE = re.compile(r"\.(pdf|jpg|png|zip)$|mailto:|tel:|javascript:|#$|login|signin|privacy|cookie", re.I)
 
 
@@ -61,7 +64,10 @@ def career_links(html: str, page_url: str, limit: int = 2) -> list[tuple[str, st
         text_hit, path_hit = bool(CAREER_RE.search(label)), bool(CAREER_RE.search(pu.path))
         if not (text_hit or path_hit):
             continue
-        score = (3 if re.search(r"intern", label + pu.path, re.I) else 0) + (2 if text_hit else 0) + (1 if path_hit else 0)
+        intern_hit = bool(re.search(INTERN_WORD, f"{label} {pu.path}", re.I))
+        if NOT_CAREER_RE.search(f"{label} {pu.path}") and not intern_hit:
+            continue
+        score = (3 if intern_hit else 0) + (2 if text_hit else 0) + (1 if path_hit else 0)
         if url not in scored or score > scored[url][0]:
             scored[url] = (score, label or pu.path)
     ranked = sorted(scored.items(), key=lambda kv: -kv[1][0])
@@ -102,7 +108,8 @@ def expand(db: Session, user_id: int, spec: dict, max_orgs: int = 8, links_per_o
                 stats["no_website"] += 1
                 continue
             try:
-                home = fetcher.get(site)
+                home = fetcher.get(site, defer_record=True)
+                fetcher.record_ok(site, home, "", "homepage read only to find careers links; body not kept")   # a navigation step, not evidence
             except FetchError as e:
                 stats["errors"].append(f"{f['name']}: {e}"[:300])
                 continue
@@ -115,10 +122,25 @@ def expand(db: Session, user_id: int, spec: dict, max_orgs: int = 8, links_per_o
                 if name in have:
                     continue
                 db.add(m.Source(user_id=user_id, kind="career_page", name=name,
-                                config={"url": url, "company_name": f["name"], "website": site, "found_via": f"openalex topic search: {topic}"}))
+                                config={"url": url, "company_name": f["name"], "website": site, "follow": 4, "found_via": f"openalex topic search: {topic}"}))
                 have.add(name)
                 stats["sources_added"] += 1
             db.commit()
     finally:
         fetcher.close()
     return stats
+
+
+def retire_mislinked(db: Session, user_id: int) -> int:
+    """Switch off (never delete) topic sources that were only added because 'intern' matched 'International'/'Internal'."""
+    n = 0
+    for src in db.scalars(select(m.Source).where(m.Source.user_id == user_id, m.Source.kind == "career_page", m.Source.enabled.is_(True),
+                                                 m.Source.name.like("Topic: %"))):
+        text = f"{src.name.split(' - ', 1)[-1]} {urlparse(src.config.get('url', '')).path}"
+        hit = re.search(INTERN_WORD, text, re.I)
+        if not hit and (NOT_CAREER_RE.search(text) or not CAREER_RE.search(text)):
+            src.enabled = False
+            src.last_status = "switched off: the link is not a careers or internship page (matched 'International'/'Internal' by mistake)"
+            n += 1
+    db.flush()
+    return n

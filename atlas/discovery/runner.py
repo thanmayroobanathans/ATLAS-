@@ -52,8 +52,8 @@ def run_source(db: Session, src: Source, fetcher: Fetcher) -> dict:
                 db, company, title=j.title, url=j.url or j.source_url, source=src.kind, source_url=j.source_url,
                 category=j.category, description=j.description, location=j.location, apply_url=j.apply_url,
                 posted_at=j.posted_at, remote_mode=remote_mode(j.title, j.location, j.description))
-            if rec.snapshots.get(j.source_url):
-                opp.snapshot_id = rec.snapshots[j.source_url]
+            if snap := rec.snapshots.get(j.evidence_url or j.source_url):
+                opp.snapshot_id = snap
             stats["found"] += 1
             stats["new" if created else "updated"] += 1
             try:   # extract requirements + their evidence now, so a discovered posting is inspectable without anyone opening it first

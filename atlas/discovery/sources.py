@@ -11,7 +11,7 @@ import json
 import re
 from dataclasses import dataclass
 from datetime import datetime, timezone
-from urllib.parse import urljoin
+from urllib.parse import urljoin, urlparse
 
 import feedparser
 from bs4 import BeautifulSoup
@@ -20,7 +20,7 @@ from ..http import FetchError
 from ..sources.render import needs_javascript
 from ..config import settings
 from ..http import Fetcher
-from .signals import INTEREST_RE, RESEARCH_RE, classify_category, is_internship, remote_mode
+from .signals import INTERN_RE, INTEREST_RE, RESEARCH_RE, classify_category, is_internship, remote_mode
 
 
 @dataclass
@@ -33,6 +33,7 @@ class RawJob:
     apply_url: str = ""
     posted_at: datetime | None = None
     category: str = "confirmed"
+    evidence_url: str = ""          # page whose snapshot backs this record, when it is not source_url
 
 
 _BLOCKS = ["p", "div", "li", "ul", "ol", "br", "tr", "section", "article", "h1", "h2", "h3", "h4", "h5", "h6"]
@@ -166,12 +167,58 @@ def _jsonld_jobs(soup: BeautifulSoup) -> list[dict]:
     return found
 
 
+MAX_PAGE_TEXT = 12000
+
+
+def _main_text(markup: str) -> str:
+    """Visible text of a page without its menus, so a sidebar link cannot be read as a requirement."""
+    soup = BeautifulSoup(markup or "", "html.parser")
+    for t in soup(["script", "style", "noscript", "nav", "header", "footer", "form", "aside"]):
+        t.decompose()
+    return _text(str(soup.find("main") or soup.body or soup))[:MAX_PAGE_TEXT]
+
+
+def _site(url: str) -> str:
+    from .topic import _base_domain
+    return _base_domain(urlparse(url).hostname or "")
+
+
+def _follow(jobs: list[RawJob], page_url: str, f: Fetcher, limit: int) -> None:
+    """Read the official page behind each internship link, so the record holds the posting's own text, dates and requirements rather than
+    a bare link. Same official domain only, at most `limit` pages; a page that cannot be read leaves the record as a link, never a guess."""
+    for j in [j for j in jobs if not j.description and j.url != page_url and _site(j.url) == _site(page_url)][:limit]:
+        if re.search(r"\.(pdf|docx?|xlsx?|zip|jpe?g|png)$", urlparse(j.url).path, re.I):
+            f.note(j.url, "unrenderable", "linked document (not a web page); not read")
+            continue
+        try:
+            r = f.get(j.url, defer_record=True)
+        except FetchError:
+            continue                                   # already recorded by the fetcher
+        ctype = r.headers.get("content-type", "")
+        text = _main_text(r.text) if "html" in ctype or not ctype else ""
+        if len(text) < 80 or needs_javascript(r.text, False):
+            f.record_ok(j.url, r, "", "no readable posting text on the linked page")
+            continue
+        f.record_ok(j.url, r, r.text, "posting page read")
+        j.description, j.evidence_url = text, j.url
+
+
 def career_page(cfg: dict, f: Fetcher) -> list[RawJob]:
+    """Read an official page (see _career_page) and keep its body as evidence only if it produced a record: storing every unused page
+    daily grew the published database by 5 MB a day."""
+    url = cfg["url"]
+    r = f.get(url, defer_record=True)
+    out = _career_page(cfg, f, r.text)
+    f.record_ok(url, r, r.text if out else "", "" if out else "no student opportunity found on the page; body not kept")
+    _follow(out, url, f, int(cfg.get("follow", 0)))
+    return out
+
+
+def _career_page(cfg: dict, f: Fetcher, page_html: str) -> list[RawJob]:
     """Official careers/labs page: structured JobPosting data first, then intern-looking links.
     No guessing: a page without an explicit internship posting yields at most one honest 'interest'/'research'
     lead (or a speculative lead only if the user flagged the organisation as relevant)."""
     page_url = cfg["url"]
-    page_html = f.get(page_url).text
     soup = BeautifulSoup(page_html, "html.parser")
     out: list[RawJob] = []
     jobs_ld = list(_jsonld_jobs(soup))
@@ -190,9 +237,15 @@ def career_page(cfg: dict, f: Fetcher) -> list[RawJob]:
             place = (place + " (Remote)").strip()
         out.append(RawJob(title, d.get("url") or page_url, page_url, _text(d.get("description", "")), place,
                           d.get("url") or page_url, _dt(d.get("datePosted")), classify_category(title, "")))
-    if not out:
-        seen = set()
+    if cfg.get("programme"):      # a registered official programme page: the page itself is the posting (title from the registry, text from the page)
+        text = _main_text(page_html)
+        if INTERN_RE.search(text):
+            out.append(RawJob(cfg["programme"], page_url, page_url, text, "", page_url, None, "confirmed"))
+    if not jobs_ld or not out:
+        seen = {j.url for j in out}
         for a in soup.find_all("a", href=True):
+            if a.find_parent(["nav", "header", "footer"]):
+                continue                               # site menus repeat on every page; they are not postings
             label = a.get_text(" ", strip=True)
             if label and _keep(label) and len(label) < 200:
                 link = urljoin(page_url, a["href"])

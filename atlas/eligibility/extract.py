@@ -21,7 +21,7 @@ from datetime import date, datetime
 
 from . import lexicon as lx
 
-EXTRACTOR_VERSION = 1
+EXTRACTOR_VERSION = 2
 
 # commitments the student must be able to confirm (the profile cannot decide them): workload, minimum age, language, time zone
 HOURS_RE = re.compile(r"(?:at least|minimum(?: of)?|min\.?)?\s*(\d{1,2})(?:\s*[-–]\s*(\d{1,2}))?\s*\+?\s*hours?\s*(?:per|a|/|each)\s*week", re.I)
@@ -196,9 +196,22 @@ PCT_RE = re.compile(r"(\d{2}(?:\.\d+)?)\s*%", re.I)
 EXP_RE = re.compile(r"(\d+)\+?(?:\s*(?:-|–|to)\s*(\d+))?\s*(?:\+\s*)?years?(?:['’]s?)?(?: of)?(?: (?:relevant|professional|prior|industry|work|hands-on|practical))*\s+(?:experience|work experience)", re.I)
 NO_EXP_RE = re.compile(r"\bno (?:prior |previous |relevant |professional |industry )*experience(?: is)?(?: (?:required|necessary|needed))?|\bexperience (?:is )?not (?:required|necessary|needed)|\bno prior (?:knowledge|background) (?:is )?(?:required|necessary|needed)|\bfreshers? (?:are )?(?:welcome|eligible|can apply)", re.I)
 SENIOR_RE = re.compile(r"\b(senior|sr\.?|lead|principal|staff|manager|director|head of)\b", re.I)
-LEVELS = {"undergraduate": r"undergrad\w*|bachelor\w*|b\.?\s?tech|b\.?\s?e\b|b\.?\s?sc|bsc|b\.?a\b|first degree",
-          "masters": r"master\w*|m\.?\s?tech|m\.?\s?sc|msc|mba|postgraduate|post-graduate|graduate (?:students?|degree|programs?|programmes?)",
+LEVELS = {"undergraduate": r"undergrad\w*|bachelor\w*|b\.?\s?tech|b\.\s?e\b|(?-i:BE|UG)\b|b\.?\s?sc|bsc|b\.?a\b|first degree|bs[- ]ms|dual[- ]degree|integrated (?:b|m)\.?\s?\w+",
+          "diploma": r"diploma (?:students?|holders?|course|program(?:me)?|in)|polytechnic",
+          "masters": r"master\w*|(?-i:PG)\b|m\.?\s?tech|m\.?\s?sc|msc|mba|postgraduate|post-graduate|graduate (?:students?|degree|programs?|programmes?)",
           "phd": r"ph\.?\s?d|doctoral|doctorate"}
+# Indian academic conventions
+_ORDNUM = {w: i for i, w in enumerate(["first", "second", "third", "fourth", "fifth", "sixth", "seventh", "eighth"], 1)}
+_SEM_N = r"(?P<n>\d|" + "|".join(["one", "two", "three", "four", "five", "six", "seven", "eight", *_ORDNUM]) + r")(?:st|nd|rd|th)?"
+SEMESTER_RE = re.compile(rf"\b(?:complet\w*|finish\w*|pass(?:ed|ing)|after)\b[^.;\n]{{0,40}}?\b{_SEM_N}\s+(?:\w+\s+)?semesters?\b", re.I)
+_CARD = {w: i for i, w in enumerate(["one", "two", "three", "four", "five", "six", "seven", "eight"], 1)}
+# a CGPA cut-off that applies only to students of some institutions ("> 7.5 for IITs, > 8.5 for other institutes")
+INST_RE = re.compile(r"\b(IITs?|IISc|NITs?|IISERs?|NISER|IIITs?|IIEST|CFTIs?|centrally funded|(?:all )?other (?:institut\w+|universit\w+|colleges?))\b", re.I)
+GPA_TIER_RE = re.compile(r"(?:c?gpa)?\s*(?:>=?|≥|above|at least|minimum|of)?\s*(\d(?:\.\d+)?)\s*(?:/\s*10|out of 10)?\s*(?:\([^)]*\)\s*)?(?:for|in case of)\s+(?P<who>[^;,.]*)", re.I)
+# a table row such as "BSc/ Diploma | Only final-year students": the condition belongs to that degree, not to every applicant
+_DEG = r"(?:engineering|b\.?\s?e|b\.?\s?tech|m\.?\s?e|m\.?\s?tech|b\.?\s?sc|m\.?\s?sc|b\.?\s?a|m\.?\s?a|bca|mca|mba|diploma|ph\.?\s?d|bs[- ]ms|dual[- ]degree|ug|pg|undergraduates?|postgraduates?)\.?"
+DEGREE_ROW_RE = re.compile(rf"^{_DEG}(?:[\s,/&()+-]+(?:(?:and|or)\s+)?{_DEG})*[\s():]*$", re.I)
+URL_RE = re.compile(r"https?://\S+|\bwww\.\S+")
 STUDENT_WORDS = re.compile(r"\b(students?|enrolled|pursuing|studying|candidates?|applicants?|undergraduates?|postgraduates?|degree|majors?|majoring)\b", re.I)
 GRADUATED_RE = re.compile(r"\b(recent graduates?|graduates? only|graduated|have (?:completed|obtained|earned|received) (?:a|an|their|your) (?:bachelor|master|degree)|completed (?:a|an|their|your) (?:bachelor|master|degree)|fresh graduates?)\b", re.I)
 ENROLLED_RE = re.compile(r"\b(currently|presently)?\s*(enrolled|pursuing|studying|registered)\b|\bcurrent students?\b", re.I)
@@ -217,14 +230,14 @@ WORKAUTH_RES = [
     re.compile(r"(?:valid\s+)?work\s+(?:permit|visa|authori[sz]ation)\s+(?:for|in)\s+(?P<p>[^.;,]{2,60})", re.I),
 ]
 NOSPONSOR_RE = re.compile(r"(?:do(?:es)? not|cannot|can ?not|unable to|will not|not able to|won(?:'|’)t)\s+(?:offer|provide|sponsor|support)[^.;]{0,30}(?:visa|sponsorship)|no (?:visa )?sponsorship", re.I)
-DURATION_RE = re.compile(r"(\d+)(?:\s*(?:-|–|to)\s*(\d+))?[\s-]*(weeks?|months?)\b", re.I)
+DURATION_RE = re.compile(r"(\d+)(?:\s*(?:-|–|to)\s*(\d+))?[\s-]*(days?|weeks?|months?)\b", re.I)
 DURATION_CTX = re.compile(r"intern|duration|programme|program|lasts?|lasting|period|long|runs? for|term", re.I)
 TERM_RE = re.compile(r"\b(summer|winter|spring|fall|autumn)\s+(?:intern\w*\s+|programme\s+|program\s+|session\s+|term\s+|cohort\s+)?(?:of\s+)?(20\d\d)(?:\s*[-–/]\s*(?:20)?(\d\d))?", re.I)
 TERM_RE2 = re.compile(r"\b(summer|winter)\s+(?:vacation|break|intern\w*)", re.I)
-UNPAID_RE = re.compile(r"\bunpaid\b|\bvolunteer(?:ing)? (?:position|role|basis)\b|\bno (?:stipend|pay|compensation)\b|\bwithout (?:pay|a stipend|compensation)\b", re.I)
+UNPAID_RE = re.compile(r"\bunpaid\b|\bvolunteer(?:ing)? (?:position|role|basis)\b|\bno (?:stipend|pay|compensation)\b|\bwithout (?:pay|a stipend|compensation)\b|\bnot (?:be )?(?:eligible|entitled) (?:for|to) (?:any )?(?:stipend|remuneration|financial)", re.I)
 PAY_RE = re.compile(r"(?:stipend|salary|compensation|paid|pay|remuneration|honorarium)[^.\n]{0,40}?(?P<amt>(?:₹|rs\.?|inr|\$|€|£|usd|eur|gbp)\s?[\d,]+(?:\.\d+)?(?:\s?[kK])?(?:\s*(?:-|–|to)\s*(?:₹|rs\.?|inr|\$|€|£)?\s?[\d,]+(?:\.\d+)?(?:\s?[kK])?)?)(?:\s*(?:/|per|a)\s*(?P<per>hour|hr|week|month|day|year|annum))?", re.I)
 PAID_RE = re.compile(r"\bpaid (?:internship|position|role|opportunity|placement)|\b(?:stipend|salary|compensation) (?:is |will be )?(?:provided|offered|included|available)|\bwe pay\b|\bwith (?:a )?stipend", re.I)
-DOC_RE = re.compile(r"\b(r[ée]sum[ée]|cv|curriculum vitae|cover letter|transcripts?|portfolio|references?|letters? of recommendation|statement of purpose|writing sample|github)\b", re.I)
+DOC_RE = re.compile(r"\b(r[ée]sum[ée]|cv|curriculum vitae|cover letter|transcripts?|portfolio|references?|letters? of recommendation|statement of purpose|writing sample|github|no[- ]objection certificate|noc|bonafide(?: certificate)?|sponsorship letter)\b", re.I)
 DOC_CTX = re.compile(r"submit|include|attach|upload|provide|send|apply|application|must|please", re.I)
 ROLLING_RE = re.compile(r"rolling (?:basis|admissions?|applications?|review|deadline)|reviewed on a rolling|until (?:the )?(?:position|role|internship) is filled|year[- ]round|no (?:fixed )?deadline|open until filled|applications? (?:are )?accepted on an ongoing", re.I)
 MONTHS = {m: i for i, m in enumerate(["jan", "feb", "mar", "apr", "may", "jun", "jul", "aug", "sep", "oct", "nov", "dec"], 1)}
@@ -316,8 +329,11 @@ def _end_of_month(d: date) -> date:
 def extract(text: str, *, title: str = "", location: str = "", remote_mode: str = "", reference: date | None = None) -> list[Req]:
     reqs: list[Req] = []
     seen: set[tuple] = set()
+    scope = ""                                         # the degree row we are inside, if any
 
     def add(kind, level, value, sent, conf, method):
+        if scope and kind in ("academic_year", "semesters", "cgpa", "graduation_year", "experience", "enrolment"):
+            value, conf = {**value, "applies_to": scope}, "medium" if conf == "high" else conf
         r = Req(kind, level, value, sent[:300], conf, method)
         k = (kind, level, r.hash())
         if k not in seen:
@@ -330,6 +346,11 @@ def extract(text: str, *, title: str = "", location: str = "", remote_mode: str 
     ctx_country = lx.country_of(location)
 
     for section, sent in units(text):
+        if DEGREE_ROW_RE.match(sent):
+            scope = sent.strip(" :")
+            continue
+        if len(sent) > 80:
+            scope = ""                                 # a full sentence ends the table
         if section == "about" and not re.search(r"\b(must|required|eligible|only)\b", sent, re.I):
             # promotional text yields no requirements, but a stated date or rolling flag is a fact wherever it appears
             for kind, d, prec, assumed, _ in _dates(sent, reference):
@@ -371,8 +392,16 @@ def extract(text: str, *, title: str = "", location: str = "", remote_mode: str 
                     add("graduation_year", lv, v, sent, _conf(lv, sent, strong_elig), "graduation-phrase")
                     break
 
+        if (sm := SEMESTER_RE.search(sent)):
+            n = sm.group("n").lower()
+            add("semesters", level, {"completed_min": int(n) if n.isdigit() else _CARD.get(n) or _ORDNUM[n]}, sent, _conf(level, sent, strong_elig), "semester-phrase")
+
         m = CGPA_RE.search(sent) or CGPA_RE2.search(sent)
-        if m:
+        tiers = [t for t in GPA_TIER_RE.finditer(sent) if INST_RE.search(t.group("who"))] if m else []
+        if tiers:       # different cut-offs for different institutions: keep each with whom it applies to; none decides eligibility by itself
+            for t in tiers:
+                add("cgpa", level, {"min": float(t.group(1)), "scale": 10.0, "scale_inferred": True, "applies_to": t.group("who").strip()}, sent, "medium", "cgpa-by-institution")
+        elif m:
             x, s_ = float(m.group(1)), (float(m.group(2)) if m.group(2) else None)
             inferred_scale = s_ is None
             if s_ is None and x > 4.5:
@@ -435,7 +464,7 @@ def extract(text: str, *, title: str = "", location: str = "", remote_mode: str 
 
         # skills
         if section != "about":
-            ss = lx.skills_in(sent)
+            ss = lx.skills_in(URL_RE.sub(" ", sent))
             if ss:
                 skill_sents.append((section, sent, level))
                 alt = len(ss) >= 2 and re.search(r"\bor\b|one of|any of|either|such as|e\.g\.", sent, re.I) and level != "inferred"
@@ -492,8 +521,9 @@ def extract(text: str, *, title: str = "", location: str = "", remote_mode: str 
             m = DURATION_RE.search(sent)
             if m:
                 lo = int(m.group(1)); hi = int(m.group(2)) if m.group(2) else lo
-                k = 4.33 if m.group(3).lower().startswith("month") else 1
-                add("duration", "fact", {"weeks_min": round(lo * k), "weeks_max": round(hi * k)}, sent, "high", "duration-phrase")
+                k = {"m": 4.33, "d": 1 / 7}.get(m.group(3)[0].lower(), 1)
+                if m.group(3)[0].lower() != "d" or lo >= 14:             # "within 5 days" is not a programme length
+                    add("duration", "fact", {"weeks_min": round(lo * k), "weeks_max": round(hi * k)}, sent, "high", "duration-phrase")
         if UNPAID_RE.search(sent):
             add("compensation", "fact", {"paid": False}, sent, "high", "pay-phrase")
         elif (m := PAY_RE.search(sent)):

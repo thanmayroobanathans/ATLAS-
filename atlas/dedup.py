@@ -68,6 +68,12 @@ def upsert_opportunity(db: Session, company: Company, *, title: str, url: str, s
     fp = fingerprint(company.id, title, fields.get("location", ""))
     sighting = {"source": source, "url": source_url, "at": now().isoformat()}
     o = db.scalar(select(Opportunity).where(Opportunity.fingerprint == fp))
+    if o is None and source in ("greenhouse", "lever", "ashby") and url:
+        # a job board gives every posting its own permanent address: same address and place = the same posting with an edited title
+        o = db.scalar(select(Opportunity).where(Opportunity.company_id == company.id, Opportunity.source == source, Opportunity.url == url,
+                                                Opportunity.location == fields.get("location", "")).order_by(Opportunity.id.desc()))
+        if o is not None:
+            o.title, o.fingerprint = title.strip(), fp
     created = o is None
     if created:
         try:
