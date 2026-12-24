@@ -8,7 +8,7 @@ import re
 
 # canonical skill -> regex alternatives (matched case-insensitively unless the pattern starts with (?-i:))
 SKILLS: dict[str, str] = {
-    "python": r"python", "r": r"(?-i:(?<![\w.&])R(?![\w+#&\-])(?!\.\w))|\br programming\b|\br language\b|rstudio",
+    "python": r"python", "r": r"(?-i:(?<![\w.&])(?<![A-Z] )R(?![\w+#&\-])(?!\.\w)(?! [A-Z][a-z]))|\br programming\b|\br language\b|rstudio",
     "matlab": r"matlab", "c++": r"c\+\+", "c": r"c programming|c language|embedded c", "java": r"java(?!script)",
     "javascript": r"javascript|\bjs\b|node\.?js|react(?:\.js)?", "typescript": r"typescript",
     "sql": r"\bsql\b|postgres(?:ql)?|mysql", "rust": r"\brust\b",
@@ -20,7 +20,7 @@ SKILLS: dict[str, str] = {
     "statistics": r"statistic(?:s|al)|hypothesis testing|regression", "probability": r"probability|stochastic",
     "linear algebra": r"linear algebra", "calculus": r"calculus|differential equations?", "mathematics": r"\bmathematics\b|\bmaths?\b|mathematical",
     "econometrics": r"econometrics?", "economics": r"\beconomics\b|economic (?:modelling|analysis)",
-    "financial modelling": r"financial model+ing|valuation|\bdcf\b", "quantitative research": r"quantitative (?:research|analysis|finance|methods)|\bquant\b",
+    "financial modelling": r"financial model+ing|\bvaluation|\bdcf\b", "quantitative research": r"quantitative (?:research|analysis|finance|methods)|\bquant\b",
     "accounting": r"accounting|bookkeeping", "derivatives": r"derivatives|options pricing|stochastic calculus",
     "git": r"\bgit\b|github", "linux": r"linux|unix|bash scripting", "docker": r"docker|kubernetes",
     "cad": r"solidworks|autocad|catia|fusion ?360|\bcad\b|creo|siemens nx", "fea": r"\bfea\b|finite element|ansys|abaqus",
@@ -74,7 +74,7 @@ DISCIPLINES: dict[str, str] = {
     "civil engineering": r"civil|structural|construction|architecture",
     "chemical engineering": r"chemical engineering|process engineering|materials (?:science|engineering)|metallurgy",
     "aerospace engineering": r"aerospace|aeronautical|aviation",
-    "engineering": r"engineering|\bb\.?tech\b|\bb\.?e\.?\b",
+    "engineering": r"engineering|\bb\.?tech\b|\bb\.e\b|\b(?-i:BE)\b",
     "economics": r"economics|econometrics", "finance": r"finance|financial|accounting|banking|actuarial",
     "business": r"business|management|commerce|\bmba\b|marketing|entrepreneurship|operations",
     "humanities": r"humanities|social sciences?|psychology|sociology|political science|history|literature|law",

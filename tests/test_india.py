@@ -210,3 +210,43 @@ def test_grouping_keeps_every_place_and_puts_india_first():
                          g(4, "Q", "Intern", "Berlin", "check"), g(5, "I", "Trainee", "", "in_india", "unconfirmed")])
     assert [x["company"] for x in out] == ["I", "Q", "P", "P"] or [x["company"] for x in out] == ["I", "P", "Q", "P"]
     assert sum(len(x["places"]) for x in out) == 5
+
+
+# REAL: text of https://www.isro.gov.in/InternshipAndProjects.html as read by ATLAS on 2026-12-24 (shortened)
+ISRO = """1. INTERNSHIP SCHEME
+Eligibility Conditions & Duration:
+- Internship opportunity shall be extended for UG/ PG/ PhD students (a Citizen of India) pursuing from a recognized University/ Institution (India/Abroad) in the disciplines of Science/Technology or have completed within six months of the application.
+- The duration of the Internship work will be a maximum period of 45 days.
+- The student should possess an aggregate of a minimum of 60% or a CGPA of 6.32 on a scale of 10.
+2. STUDENT PROJECT TRAINEE SCHEME
+Eligibility Conditions & Duration:
+Opportunity shall be extended for the following category of students, in offline mode, with prescribed educational eligibility as stated below:
+Degree
+Eligibility Criteria
+Engineering (BE/ BTech)
+Should have completed 6th semester
+ME/ MTech
+Should have completed 1st semester
+BSc/ Diploma
+Only final-year students
+All the students wanting to pursue academic project work in DoS/ISRO shall possess an aggregate of Min. 60% or CGPA 6.32 on a scale of 10.
+- The Project Trainees/ Interns shall not be eligible for any stipend/ remuneration/ financial assistance.
+U R Rao Satellite Centre, Bengaluru
+https://www.lpsc.gov.in/Internship.html"""
+
+
+def test_real_isro_page_does_not_disqualify_a_first_year_engineering_student():
+    rs = reqs_of(ISRO)
+    by = {}
+    for r in rs:
+        by.setdefault(r["kind"], []).append(r["value"])
+    assert by["academic_year"] == [{"allowed": [4], "applies_to": "BSc/ Diploma"}]
+    assert [(v["completed_min"], v["applies_to"]) for v in by["semesters"]] == [(6, "Engineering (BE/ BTech)"), (1, "ME/ MTech")]
+    assert by["education_level"] == [{"allowed": ["masters", "phd", "undergraduate"]}]
+    assert by["cgpa"] == [{"min": 6.32, "scale": 10.0, "scale_inferred": False}] and by["citizenship"][0]["countries"] == ["india"]
+    assert by["compensation"] == [{"paid": False}] and by["duration"] == [{"weeks_min": 6, "weeks_max": 6}]
+    assert "skill" not in by and "discipline" not in by            # "U R Rao" is not the language R; "shall be" is not a BE degree
+    st = Student(today=TODAY, degree="B.Tech", level="undergraduate", graduation_year=2030, citizenship="india", cgpa=9, cgpa_scale=10)
+    checks = ev.evaluate(st, rs)
+    assert not [c for c in checks if c.result == "violated"]
+    assert ev.classify("confirmed", checks, 3000)[0] == "B"

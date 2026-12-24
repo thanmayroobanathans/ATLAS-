@@ -105,8 +105,6 @@ def _grad(st: S.Student, r: dict) -> Check:
 
 def _cgpa(st: S.Student, r: dict) -> Check:
     v = r["value"]
-    if v.get("applies_to"):
-        return _mk(r, "unclear", f"minimum {v['min']}/{v['scale']:g} applies to students of: {v['applies_to']}. Confirm which group your institution is in")
     if st.cgpa is None or not st.cgpa_scale:
         return _mk(r, "unclear", "your CGPA and its scale are not in the profile")
     need, mine = v["min"] / v["scale"], st.cgpa / st.cgpa_scale
@@ -207,7 +205,9 @@ def evaluate(st: S.Student, reqs: list[dict]) -> list[Check]:
             start = _d(r["value"]["date"]) if start is None else min(start, _d(r["value"]["date"]))
     checks: list[Check] = []
     for r in reqs:
-        if r["kind"] == "academic_year":
+        if r["value"].get("applies_to"):         # stated for one group of applicants only: never decides for everyone
+            checks.append(_mk(r, "unclear", f"this condition applies only to: {r['value']['applies_to']}. Confirm whether that is you: {r['excerpt'][:120]}"))
+        elif r["kind"] == "academic_year":
             checks.append(_year(st, r, start))
         elif r["kind"] in EVAL:
             checks.append(EVAL[r["kind"]](st, r))

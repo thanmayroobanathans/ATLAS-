@@ -105,3 +105,5 @@
     "needs confirmation". Taking the first number gave a wrong verdict for everyone else.
 40. **No new tables.** Status, type, access and evidence score are computed from stored facts at export. A graph schema can wait until there is data for it.
     Eligibility, relevance and readiness depend on a person, so they stay in the private app; the public site shows only status, access and evidence.
+41. **A condition in a degree table belongs to that degree.** ISRO's live page has "BSc/ Diploma | Only final-year students"; read as a rule for everyone it
+    made a first-year B.Tech student ineligible. Such rows now carry `applies_to` and are always "needs confirmation".

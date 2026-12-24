@@ -22,7 +22,7 @@
     "physics"
    ],
    "city": "Bengaluru",
-   "url_basis": "web_search_2026-12-24",
+   "url_basis": "atlas_live",
    "note": "Applications go to the individual centre, not to one central form."
   },
   {
@@ -149,7 +149,7 @@
    ],
    "city": "Roorkee",
    "url_basis": "supplied_unchecked",
-   "note": "CGPA cut-offs differ by the type of institution the applicant studies at."
+   "note": "CGPA cut-offs differ by the type of institution the applicant studies at. On 2026-12-24 the site presented an expired security certificate, so ATLAS did not read it."
   },
   {
    "id": "iitgn-srip",
