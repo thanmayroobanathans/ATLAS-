@@ -5,7 +5,7 @@
   "url": "anthropic",
   "company": "Anthropic",
   "found_via": "starter set",
-  "last_run_at": "2026-12-30T09:31:41.411719+00:00",
+  "last_run_at": "2026-12-31T09:37:19.448024+00:00",
   "last_status": "ok: 0 found, 0 new"
  },
  {
@@ -23,7 +23,7 @@
   "url": "spacex",
   "company": "SpaceX",
   "found_via": "starter set",
-  "last_run_at": "2026-12-30T09:31:58.928950+00:00",
+  "last_run_at": "2026-12-31T09:37:33.860011+00:00",
   "last_status": "ok: 21 found, 0 new"
  },
  {
@@ -32,7 +32,7 @@
   "url": "palantir",
   "company": "Palantir",
   "found_via": "starter set",
-  "last_run_at": "2026-12-30T09:32:12.463094+00:00",
+  "last_run_at": "2026-12-31T09:37:45.865724+00:00",
   "last_status": "ok: 48 found, 0 new"
  },
  {
@@ -50,7 +50,7 @@
   "url": "https://www.upv.es/admision/internacional/",
   "company": "Universitat Politècnica de València",
   "found_via": "openalex topic search: perovskite solar cell research",
-  "last_run_at": "2026-12-30T09:32:15.459323+00:00",
+  "last_run_at": "2026-12-31T09:37:53.043071+00:00",
   "last_status": "ok: 0 found, 0 new"
  },
  {
@@ -59,7 +59,7 @@
   "url": "https://www.upv.es/entidades/vpec/acreditaciones-internacionales/",
   "company": "Universitat Politècnica de València",
   "found_via": "openalex topic search: perovskite solar cell research",
-  "last_run_at": "2026-12-30T09:32:17.354907+00:00",
+  "last_run_at": "2026-12-31T09:37:53.755098+00:00",
   "last_status": "ok: 0 found, 0 new"
  },
  {
@@ -68,7 +68,7 @@
   "url": "https://www.taibahu.edu.sa/admission-and-study/admission/international-student-admissions",
   "company": "Taibah University",
   "found_via": "openalex topic search: perovskite solar cell research",
-  "last_run_at": "2026-12-30T09:32:20.474243+00:00",
+  "last_run_at": "2026-12-31T09:37:57.760168+00:00",
   "last_status": "ok: 0 found, 0 new"
  },
  {
@@ -77,7 +77,7 @@
   "url": "https://www.taibahu.edu.sa/e-service/e-recruitment-system",
   "company": "Taibah University",
   "found_via": "openalex topic search: perovskite solar cell research",
-  "last_run_at": "2026-12-30T09:32:22.293089+00:00",
+  "last_run_at": "2026-12-31T09:37:59.554042+00:00",
   "last_status": "ok: 0 found, 0 new"
  },
  {
@@ -86,7 +86,7 @@
   "url": "https://iiitk.ac.in/Project-Recruitments/page",
   "company": "Indian Institute of Information Technology Design and Manufacturing, Kurnool",
   "found_via": "openalex topic search: perovskite solar cell research",
-  "last_run_at": "2026-12-30T09:32:24.644684+00:00",
+  "last_run_at": "2026-12-31T09:38:01.775354+00:00",
   "last_status": "ok: 0 found, 0 new"
  },
  {
@@ -95,7 +95,7 @@
   "url": "https://www.cict2026.iiitk.ac.in/",
   "company": "Indian Institute of Information Technology Design and Manufacturing, Kurnool",
   "found_via": "openalex topic search: perovskite solar cell research",
-  "last_run_at": "2026-12-30T09:32:26.732530+00:00",
+  "last_run_at": "2026-12-31T09:38:03.829000+00:00",
   "last_status": "ok: 0 found, 0 new"
  },
  {
@@ -104,7 +104,7 @@
   "url": "https://www.rrcat.gov.in/hrd/ProjectWork_Training_Opper.html",
   "company": "Raja Ramanna Centre for Advanced Technology",
   "found_via": "openalex topic search: perovskite solar cell research",
-  "last_run_at": "2026-12-30T09:32:29.609029+00:00",
+  "last_run_at": "2026-12-31T09:38:06.960853+00:00",
   "last_status": "ok: 2 found, 0 new"
  },
  {
@@ -113,7 +113,7 @@
   "url": "https://english.semnan.ac.ir/Semnan-University-International-Students-Office",
   "company": "Semnan University",
   "found_via": "openalex topic search: thin film materials research",
-  "last_run_at": "2026-12-30T09:32:32.751332+00:00",
+  "last_run_at": "2026-12-31T09:38:09.576649+00:00",
   "last_status": "ok: 0 found, 0 new"
  },
  {
@@ -122,7 +122,7 @@
   "url": "https://english.semnan.ac.ir/-Manager-of-International-Scientific-Collaborations-Office",
   "company": "Semnan University",
   "found_via": "openalex topic search: thin film materials research",
-  "last_run_at": "2026-12-30T09:32:34.822389+00:00",
+  "last_run_at": "2026-12-31T09:38:11.720842+00:00",
   "last_status": "ok: 0 found, 0 new"
  },
  {
@@ -131,7 +131,7 @@
   "url": "https://www.bam.ac.ir/presidency-and-offices/presidential-and-international-office/",
   "company": "Higher Education Complex of Bam",
   "found_via": "openalex topic search: thin film materials research",
-  "last_run_at": "2026-12-30T09:32:37.637415+00:00",
+  "last_run_at": "2026-12-31T09:38:14.690421+00:00",
   "last_status": "ok: 0 found, 0 new"
  },
  {
@@ -140,7 +140,7 @@
   "url": "https://www.bam.ac.ir/download_category/student-services/",
   "company": "Higher Education Complex of Bam",
   "found_via": "openalex topic search: thin film materials research",
-  "last_run_at": "2026-12-30T09:32:39.663531+00:00",
+  "last_run_at": "2026-12-31T09:38:16.754969+00:00",
   "last_status": "ok: 0 found, 0 new"
  },
  {
@@ -149,7 +149,7 @@
   "url": "https://www.uibk.ac.at/de/international/",
   "company": "Universität Innsbruck",
   "found_via": "openalex topic search: quant trade",
-  "last_run_at": "2026-12-30T09:32:42.783497+00:00",
+  "last_run_at": "2026-12-31T09:39:16.116602+00:00",
   "last_status": "ok: 0 found, 0 new"
  },
  {
@@ -158,7 +158,7 @@
   "url": "https://www.uibk.ac.at/international/",
   "company": "Universität Innsbruck",
   "found_via": "openalex topic search: quant trade",
-  "last_run_at": "2026-12-30T09:32:46.459608+00:00",
+  "last_run_at": "2026-12-31T09:39:57.710284+00:00",
   "last_status": "ok: 0 found, 0 new"
  },
  {
@@ -167,7 +167,7 @@
   "url": "https://resurseumane.ase.ro/legislatie-interna-asea/",
   "company": "Bucharest University of Economic Studies",
   "found_via": "openalex topic search: quant trade",
-  "last_run_at": "2026-12-30T09:32:49.516181+00:00",
+  "last_run_at": "2026-12-31T09:40:00.541293+00:00",
   "last_status": "ok: 2 found, 0 new"
  },
  {
@@ -176,7 +176,7 @@
   "url": "http://international.ase.ro/",
   "company": "Bucharest University of Economic Studies",
   "found_via": "openalex topic search: quant trade",
-  "last_run_at": "2026-12-30T09:33:00.529548+00:00",
+  "last_run_at": "2026-12-31T09:40:11.430335+00:00",
   "last_status": "ok: 0 found, 0 new"
  },
  {
@@ -185,8 +185,8 @@
   "url": "https://www.unp.ac.id/unp-resmi-tutup-international-pre-service-teaching-program-mahasiswa-the-philippines-normal-university/",
   "company": "Universitas Negeri Padang",
   "found_via": "openalex topic search: mechanical engineering coimbatore",
-  "last_run_at": "2026-12-30T09:33:04.350951+00:00",
-  "last_status": "ok: 0 found, 0 new"
+  "last_run_at": "2026-12-31T09:40:14.502723+00:00",
+  "last_status": "blocked: https://www.unp.ac.id/unp-resmi-tutup-international-pre-service-teaching-program-mahasiswa-the-philippines-normal-university/ requires authorisation or blocks bots (HTTP 403); skipped"
  },
  {
   "name": "Topic: Universitas Negeri Padang - International Office",
@@ -194,8 +194,8 @@
   "url": "https://io.unp.ac.id/",
   "company": "Universitas Negeri Padang",
   "found_via": "openalex topic search: mechanical engineering coimbatore",
-  "last_run_at": "2026-12-30T09:33:08.063577+00:00",
-  "last_status": "ok: 0 found, 0 new"
+  "last_run_at": "2026-12-31T09:40:15.262845+00:00",
+  "last_status": "robots: https://io.unp.ac.id/ disallowed by robots.txt"
  },
  {
   "name": "Topic: St. Joseph University - Admissions International",
@@ -203,7 +203,7 @@
   "url": "https://admissions.sju.ac.in/",
   "company": "St. Joseph University",
   "found_via": "openalex topic search: mechanical engineering coimbatore",
-  "last_run_at": "2026-12-30T09:33:09.299703+00:00",
+  "last_run_at": "2026-12-31T09:40:16.738037+00:00",
   "last_status": "robots: https://admissions.sju.ac.in/ disallowed by robots.txt"
  },
  {
@@ -212,8 +212,8 @@
   "url": "https://sju.ac.in/career/",
   "company": "St. Joseph University",
   "found_via": "openalex topic search: mechanical engineering coimbatore",
-  "last_run_at": "2026-12-30T09:34:13.323254+00:00",
-  "last_status": "network: robots.txt for sju.ac.in could not be fetched (network: https://sju.ac.in/robots.txt: timed out); nothing was retrieved"
+  "last_run_at": "2026-12-31T09:40:21.195828+00:00",
+  "last_status": "ok: 0 found, 0 new"
  },
  {
   "name": "Topic: PSG College of Arts & Science - Student / Faculty",
@@ -221,7 +221,7 @@
   "url": "https://laudea.psgcas.ac.in",
   "company": "PSG College of Arts & Science",
   "found_via": "openalex topic search: mechanical engineering coimbatore",
-  "last_run_at": "2026-12-30T09:34:15.657668+00:00",
+  "last_run_at": "2026-12-31T09:40:23.481177+00:00",
   "last_status": "ok: 0 found, 0 new"
  },
  {
@@ -230,7 +230,7 @@
   "url": "https://www.psgcas.ac.in/career/",
   "company": "PSG College of Arts & Science",
   "found_via": "openalex topic search: mechanical engineering coimbatore",
-  "last_run_at": "2026-12-30T09:34:17.919455+00:00",
+  "last_run_at": "2026-12-31T09:40:25.768924+00:00",
   "last_status": "ok: 0 found, 0 new"
  },
  {
@@ -239,7 +239,7 @@
   "url": "https://www.vit.edu/international-relations/",
   "company": "Vishwakarma Institute of Technology",
   "found_via": "openalex topic search: mechanical engineering coimbatore",
-  "last_run_at": "2026-12-30T09:34:21.768035+00:00",
+  "last_run_at": "2026-12-31T09:40:29.014245+00:00",
   "last_status": "ok: 0 found, 0 new"
  },
  {
@@ -248,7 +248,7 @@
   "url": "https://www.vit.edu/ICIP2027/",
   "company": "Vishwakarma Institute of Technology",
   "found_via": "openalex topic search: mechanical engineering coimbatore",
-  "last_run_at": "2026-12-30T09:34:22.199243+00:00",
+  "last_run_at": "2026-12-31T09:40:30.016111+00:00",
   "last_status": "ok: 0 found, 0 new"
  },
  {
@@ -257,7 +257,7 @@
   "url": "https://www.chitkara.edu.in/online/online-mba-in-international-finance-accounting-with-acca/",
   "company": "Chitkara University",
   "found_via": "openalex topic search: mechanical engineering coimbatore",
-  "last_run_at": "2026-12-30T09:34:27.894796+00:00",
+  "last_run_at": "2026-12-31T09:40:33.155225+00:00",
   "last_status": "ok: 0 found, 0 new"
  },
  {
@@ -266,7 +266,7 @@
   "url": "https://www.chitkara.edu.in/international/",
   "company": "Chitkara University",
   "found_via": "openalex topic search: mechanical engineering coimbatore",
-  "last_run_at": "2026-12-30T09:34:28.596767+00:00",
+  "last_run_at": "2026-12-31T09:40:34.625024+00:00",
   "last_status": "ok: 0 found, 0 new"
  },
  {
@@ -275,7 +275,7 @@
   "url": "https://maher.ac.in/international-students-cell/",
   "company": "Meenakshi Academy of Higher Education and Research",
   "found_via": "openalex topic search: mechanical engineering coimbatore",
-  "last_run_at": "2026-12-30T09:34:31.787332+00:00",
+  "last_run_at": "2026-12-31T09:40:37.943812+00:00",
   "last_status": "ok: 1 found, 0 new"
  },
  {
@@ -284,7 +284,7 @@
   "url": "https://maher.ac.in/international-students-cell/international-delegations-visit/",
   "company": "Meenakshi Academy of Higher Education and Research",
   "found_via": "openalex topic search: mechanical engineering coimbatore",
-  "last_run_at": "2026-12-30T09:34:33.785365+00:00",
+  "last_run_at": "2026-12-31T09:40:39.683498+00:00",
   "last_status": "ok: 1 found, 0 new"
  },
  {
@@ -293,7 +293,7 @@
   "url": "https://www.washington.edu/students/",
   "company": "University of Washington",
   "found_via": "openalex topic search: perovskite solar cell research",
-  "last_run_at": "2026-12-30T09:34:36.595776+00:00",
+  "last_run_at": "2026-12-31T09:40:42.048910+00:00",
   "last_status": "ok: 0 found, 0 new"
  },
  {
@@ -302,7 +302,7 @@
   "url": "https://www.washington.edu/studentlife/",
   "company": "University of Washington",
   "found_via": "openalex topic search: perovskite solar cell research",
-  "last_run_at": "2026-12-30T09:34:38.640373+00:00",
+  "last_run_at": "2026-12-31T09:40:44.162153+00:00",
   "last_status": "ok: 3 found, 0 new"
  },
  {
@@ -311,7 +311,7 @@
   "url": "https://www.hu-berlin.de/studium/vor-dem-studium/bewerben/internationale-studierende",
   "company": "Humboldt-Universität zu Berlin",
   "found_via": "openalex topic search: perovskite solar cell research",
-  "last_run_at": "2026-12-30T09:34:41.397808+00:00",
+  "last_run_at": "2026-12-31T09:40:46.703349+00:00",
   "last_status": "ok: 0 found, 0 new"
  },
  {
@@ -320,7 +320,7 @@
   "url": "https://www.hu-berlin.de/universitaet/international/ueberblick",
   "company": "Humboldt-Universität zu Berlin",
   "found_via": "openalex topic search: perovskite solar cell research",
-  "last_run_at": "2026-12-30T09:34:43.453918+00:00",
+  "last_run_at": "2026-12-31T09:40:48.776205+00:00",
   "last_status": "ok: 6 found, 0 new"
  },
  {
@@ -329,8 +329,8 @@
   "url": "https://www.nitm.ac.in/page_details.php?page=internal-complaints-committee",
   "company": "National Institute of Technology Meghalaya",
   "found_via": "openalex topic search: thin film materials research",
-  "last_run_at": "2026-12-30T09:34:46.153008+00:00",
-  "last_status": "ok: 0 found, 0 new"
+  "last_run_at": "2026-12-31T09:40:49.474864+00:00",
+  "last_status": "robots: https://www.nitm.ac.in/page_details.php?page=internal-complaints-committee disallowed by robots.txt"
  },
  {
   "name": "Topic: National Institute of Technology Meghalaya - Internal Quality Assurance cell",
@@ -338,8 +338,8 @@
   "url": "https://www.nitm.ac.in/page_details.php?page=internal-quality-assurance-cell-1",
   "company": "National Institute of Technology Meghalaya",
   "found_via": "openalex topic search: thin film materials research",
-  "last_run_at": "2026-12-30T09:34:47.997542+00:00",
-  "last_status": "ok: 0 found, 0 new"
+  "last_run_at": "2026-12-31T09:40:49.475756+00:00",
+  "last_status": "robots: https://www.nitm.ac.in/page_details.php?page=internal-quality-assurance-cell-1 disallowed by robots.txt"
  },
  {
   "name": "Topic: Universitat Politècnica de València - Los investigadores José Alfonso Antonino Daviu y Miguel Ferrando Bataller reciben el máximo reconocimiento internacional",
@@ -347,7 +347,7 @@
   "url": "https://www.upv.es/noticias-upv/noticia-16240-la-upv-suma-do-es.html",
   "company": "Universitat Politècnica de València",
   "found_via": "openalex topic search: perovskite solar cell research",
-  "last_run_at": "2026-12-30T09:34:48.756944+00:00",
+  "last_run_at": "2026-12-31T09:40:50.121148+00:00",
   "last_status": "ok: 0 found, 0 new"
  },
  {
@@ -356,7 +356,7 @@
   "url": "https://www.univr.it/en/international",
   "company": "University of Verona",
   "found_via": "openalex topic search: robot",
-  "last_run_at": "2026-12-30T09:34:51.643023+00:00",
+  "last_run_at": "2026-12-31T09:40:53.170320+00:00",
   "last_status": "ok: 0 found, 0 new"
  },
  {
@@ -365,7 +365,7 @@
   "url": "https://www.univr.it/en/university/equal-opportunities-commission",
   "company": "University of Verona",
   "found_via": "openalex topic search: robot",
-  "last_run_at": "2026-12-30T09:34:53.726948+00:00",
+  "last_run_at": "2026-12-31T09:40:55.055880+00:00",
   "last_status": "ok: 0 found, 0 new"
  },
  {
@@ -374,7 +374,7 @@
   "url": "https://web.ua.es/es/ua-internacional/cooperacion.html",
   "company": "University of Alicante",
   "found_via": "openalex topic search: robot",
-  "last_run_at": "2026-12-30T09:34:56.034486+00:00",
+  "last_run_at": "2026-12-31T09:40:57.255909+00:00",
   "last_status": "ok: 0 found, 0 new"
  },
  {
@@ -383,7 +383,7 @@
   "url": "https://web.ua.es/es/ua-internacional/estudiantes-internacionales.html",
   "company": "University of Alicante",
   "found_via": "openalex topic search: robot",
-  "last_run_at": "2026-12-30T09:34:57.990619+00:00",
+  "last_run_at": "2026-12-31T09:40:59.267839+00:00",
   "last_status": "ok: 0 found, 0 new"
  },
  {
@@ -392,7 +392,7 @@
   "url": "https://www.unipd.it/it/news/australia-sempre-piu-vicina-unipd",
   "company": "University of Padua",
   "found_via": "openalex topic search: robot",
-  "last_run_at": "2026-12-30T09:35:02.664339+00:00",
+  "last_run_at": "2026-12-31T09:41:04.457154+00:00",
   "last_status": "ok: 0 found, 0 new"
  },
  {
@@ -401,7 +401,7 @@
   "url": "https://www.unipd.it/ammissione-studenti-internazionali",
   "company": "University of Padua",
   "found_via": "openalex topic search: robot",
-  "last_run_at": "2026-12-30T09:35:05.769446+00:00",
+  "last_run_at": "2026-12-31T09:41:05.792253+00:00",
   "last_status": "ok: 0 found, 0 new"
  },
  {
@@ -410,7 +410,7 @@
   "url": "https://www.unive.it/web/it/17452/informativa-trattamento-dati-personali-degli-utenti-del-sito-internet",
   "company": "Ca' Foscari University of Venice",
   "found_via": "openalex topic search: robot",
-  "last_run_at": "2026-12-30T09:35:08.409593+00:00",
+  "last_run_at": "2026-12-31T09:41:08.419930+00:00",
   "last_status": "ok: 0 found, 0 new"
  },
  {
@@ -419,7 +419,7 @@
   "url": "https://www.unive.it/pag/11618/",
   "company": "Ca' Foscari University of Venice",
   "found_via": "openalex topic search: robot",
-  "last_run_at": "2026-12-30T09:35:10.445968+00:00",
+  "last_run_at": "2026-12-31T09:41:10.400836+00:00",
   "last_status": "ok: 1 found, 0 new"
  },
  {
@@ -428,7 +428,7 @@
   "url": "https://www.uevora.pt/internacionalizar",
   "company": "University of Évora",
   "found_via": "openalex topic search: robot",
-  "last_run_at": "2026-12-30T09:35:12.949962+00:00",
+  "last_run_at": "2026-12-31T09:41:12.933966+00:00",
   "last_status": "ok: 0 found, 0 new"
  },
  {
@@ -437,7 +437,7 @@
   "url": "https://www.uevora.pt/universidade/transparencia/prevencao-de-riscos-de-corrupcao/canal-denuncia-interno",
   "company": "University of Évora",
   "found_via": "openalex topic search: robot",
-  "last_run_at": "2026-12-30T09:35:14.907328+00:00",
+  "last_run_at": "2026-12-31T09:41:14.941742+00:00",
   "last_status": "ok: 0 found, 0 new"
  },
  {
@@ -446,7 +446,7 @@
   "url": "https://irest.pantheonsorbonne.fr/actualite/nouvelle-date-butuoir-concours-photo-international-irest-2026-tourisme-et-changement",
   "company": "Université Paris 1 Panthéon-Sorbonne",
   "found_via": "openalex topic search: robot",
-  "last_run_at": "2026-12-30T09:35:17.435664+00:00",
+  "last_run_at": "2026-12-31T09:41:17.492647+00:00",
   "last_status": "ok: 0 found, 0 new"
  },
  {
@@ -455,7 +455,7 @@
   "url": "https://international.pantheonsorbonne.fr/",
   "company": "Université Paris 1 Panthéon-Sorbonne",
   "found_via": "openalex topic search: robot",
-  "last_run_at": "2026-12-30T09:35:20.142169+00:00",
+  "last_run_at": "2026-12-31T09:41:20.063544+00:00",
   "last_status": "ok: 0 found, 0 new"
  },
  {
@@ -464,7 +464,7 @@
   "url": "https://www.ippri.unesp.br",
   "company": "Universidade Estadual Paulista (Unesp)",
   "found_via": "openalex topic search: robot",
-  "last_run_at": "2026-12-30T09:35:23.081748+00:00",
+  "last_run_at": "2026-12-31T09:41:22.555880+00:00",
   "last_status": "ok: 0 found, 0 new"
  },
  {
@@ -473,7 +473,7 @@
   "url": "https://www2.unesp.br/portal",
   "company": "Universidade Estadual Paulista (Unesp)",
   "found_via": "openalex topic search: robot",
-  "last_run_at": "2026-12-30T09:35:25.404107+00:00",
+  "last_run_at": "2026-12-31T09:41:24.836492+00:00",
   "last_status": "ok: 0 found, 0 new"
  },
  {
@@ -482,7 +482,7 @@
   "url": "https://www.unsrat.ac.id/internasional.html",
   "company": "Sam Ratulangi University",
   "found_via": "openalex topic search: robot",
-  "last_run_at": "2026-12-30T09:35:29.755261+00:00",
+  "last_run_at": "2026-12-31T09:41:27.826226+00:00",
   "last_status": "ok: 0 found, 0 new"
  },
  {
@@ -491,7 +491,7 @@
   "url": "https://www.unsrat.ac.id/en/international-office/",
   "company": "Sam Ratulangi University",
   "found_via": "openalex topic search: robot",
-  "last_run_at": "2026-12-30T09:35:31.773025+00:00",
+  "last_run_at": "2026-12-31T09:41:29.177758+00:00",
   "last_status": "ok: 0 found, 0 new"
  },
  {
@@ -500,8 +500,8 @@
   "url": "https://www.uni-potsdam.de/en/international/",
   "company": "University of Potsdam",
   "found_via": "openalex topic search: perovskite solar cell research",
-  "last_run_at": "2026-12-30T09:35:40.093740+00:00",
-  "last_status": "ok: 3 found, 0 new"
+  "last_run_at": "2026-12-31T09:42:32.349069+00:00",
+  "last_status": "network: robots.txt for www.uni-potsdam.de could not be fetched (network: https://www.uni-potsdam.de/robots.txt: timed out); nothing was retrieved"
  },
  {
   "name": "Topic: University of Potsdam - International Profile",
@@ -509,8 +509,8 @@
   "url": "https://www.uni-potsdam.de/en/international/profile/overview",
   "company": "University of Potsdam",
   "found_via": "openalex topic search: perovskite solar cell research",
-  "last_run_at": "2026-12-30T09:35:42.136635+00:00",
-  "last_status": "ok: 2 found, 0 new"
+  "last_run_at": "2026-12-31T09:42:32.349978+00:00",
+  "last_status": "network: robots.txt for www.uni-potsdam.de could not be fetched (network: https://www.uni-potsdam.de/robots.txt: timed out); nothing was retrieved"
  },
  {
   "name": "Topic: University of Swat - Department of Education and Staff Training",
@@ -518,8 +518,8 @@
   "url": "https://uswat.edu.pk/department_of_education_and_staff_training/",
   "company": "University of Swat",
   "found_via": "openalex topic search: perovskite solar cell research",
-  "last_run_at": "2026-12-30T09:35:46.574165+00:00",
-  "last_status": "ok: 0 found, 0 new"
+  "last_run_at": "2026-12-31T09:42:32.885781+00:00",
+  "last_status": "robots: https://uswat.edu.pk/department_of_education_and_staff_training/ disallowed by robots.txt"
  },
  {
   "name": "Topic: University of Swat - Students Facilitation Centre",
@@ -527,8 +527,8 @@
   "url": "https://uswat.edu.pk/students-facilitation-centre/",
   "company": "University of Swat",
   "found_via": "openalex topic search: perovskite solar cell research",
-  "last_run_at": "2026-12-30T09:35:48.793870+00:00",
-  "last_status": "ok: 0 found, 0 new"
+  "last_run_at": "2026-12-31T09:42:32.886603+00:00",
+  "last_status": "robots: https://uswat.edu.pk/students-facilitation-centre/ disallowed by robots.txt"
  },
  {
   "name": "Topic: Abdul Wali Khan University Mardan - Guide For International Students",
@@ -536,7 +536,7 @@
   "url": "https://awkum.edu.pk/for-international-students/",
   "company": "Abdul Wali Khan University Mardan",
   "found_via": "openalex topic search: perovskite solar cell research",
-  "last_run_at": "2026-12-30T09:35:52.547638+00:00",
+  "last_run_at": "2026-12-31T09:42:36.868802+00:00",
   "last_status": "ok: 0 found, 0 new"
  },
  {
@@ -545,7 +545,7 @@
   "url": "https://awkum.edu.pk/faculties-colleges/faculty-of-social-sciences/ir/",
   "company": "Abdul Wali Khan University Mardan",
   "found_via": "openalex topic search: perovskite solar cell research",
-  "last_run_at": "2026-12-30T09:35:53.166153+00:00",
+  "last_run_at": "2026-12-31T09:42:37.327889+00:00",
   "last_status": "ok: 0 found, 0 new"
  },
  {
@@ -554,7 +554,7 @@
   "url": "https://www.kiu.edu.pk/page/international-examinations",
   "company": "Karakoram International University",
   "found_via": "openalex topic search: perovskite solar cell research",
-  "last_run_at": "2026-12-30T09:35:56.369461+00:00",
+  "last_run_at": "2026-12-31T09:42:40.495103+00:00",
   "last_status": "ok: 1 found, 0 new"
  },
  {
@@ -563,7 +563,7 @@
   "url": "https://www.kiu.edu.pk/news/international-project-experts-visit-kiu-department-of-psychology-and-human-development",
   "company": "Karakoram International University",
   "found_via": "openalex topic search: perovskite solar cell research",
-  "last_run_at": "2026-12-30T09:35:57.728176+00:00",
+  "last_run_at": "2026-12-31T09:42:41.816134+00:00",
   "last_status": "ok: 1 found, 0 new"
  },
  {
@@ -572,7 +572,7 @@
   "url": "https://sujo.usindh.edu.pk/index.php/IRJAH",
   "company": "University of Sindh",
   "found_via": "openalex topic search: perovskite solar cell research",
-  "last_run_at": "2026-12-30T09:36:00.140803+00:00",
+  "last_run_at": "2026-12-31T09:42:44.159946+00:00",
   "last_status": "ok: 0 found, 0 new"
  },
  {
@@ -581,7 +581,7 @@
   "url": "https://usindh.edu.pk/page/46",
   "company": "University of Sindh",
   "found_via": "openalex topic search: perovskite solar cell research",
-  "last_run_at": "2026-12-30T09:36:02.449321+00:00",
+  "last_run_at": "2026-12-31T09:42:46.357665+00:00",
   "last_status": "ok: 0 found, 0 new"
  }
 ]
